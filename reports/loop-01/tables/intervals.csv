@@ -1,0 +1,4 @@
+comparison,method,estimate_percent_or_pp,low_98.333,high_98.333
+B3-A3,Tango,15.500000,10.864326,20.101009
+B8-A8,Tango,22.300000,18.887582,25.892509
+interaction,paired_t,6.800000,1.770926,11.829074

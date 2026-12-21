@@ -1,0 +1,12 @@
+INPUTS 56 files, every sha as the CHECK printed; CORE 1000, I0 100 per arm
+PAIRING ok on every item: arm B = arm A with the filler block moved; fields follow from the passage
+REGRADE rows whose own strict grade differs from the stored one: {'A3': 0, 'A8': 0, 'B3': 0, 'B8': 0, 'r3replay': 0}
+REGRADE rows by (stored bin, my bin) where the names differ: []
+CELL A3 right=551/1000=0.5510 aprime=0.5211 I0=100/100
+CELL A8 right=695/1000=0.6950 aprime=0.6747 I0=100/100
+CELL B3 right=706/1000=0.7060 aprime=0.6864 I0=100/100
+CELL B8 right=918/1000=0.9180 aprime=0.9125 I0=100/100
+4 T6 REPLAY r=3 arm A n=400: gained=0 lost=0 both=201 neither=199 changed outputs=0 delta=+0.0000 [-0.0095, +0.0095] (95%)
+C1 r=3 B-A cells=(431, 275, 120, 174) delta=+0.155000 ci=[+0.108643, +0.201010] word=higher with the filler before the lockers | flipping share=0.3950 smallest difference at 80% power=0.0643
+C2 r=8 B-A cells=(675, 243, 20, 62) delta=+0.223000 ci=[+0.188876, +0.258925] word=higher with the filler before the lockers | flipping share=0.2630 smallest difference at 80% power=0.0525
+C3 (B8-B3)-(A8-A3) mean=+0.068000 ci=[+0.017709, +0.118291] t=2.3980 word=larger gain with the filler before the lockers | sd=0.6632 d counts={-2: 2, -1: 169, 0: 601, 1: 215, 2: 13} smallest difference at 80% power=0.0679

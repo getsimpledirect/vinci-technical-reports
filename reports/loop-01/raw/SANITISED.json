@@ -1,0 +1,519 @@
+{
+ "rule": "Only filesystem paths, GPU UUIDs and internal job identifiers were replaced with [removed]; no key, number or other value changed. Serialised with json.dumps(indent=1, ensure_ascii=False) plus newline.",
+ "files": {
+  "shard0/results.json": {
+   "original_sha256": "f6d6da0a0c4d4286668bc986a110fb1a1a77f9c3f434831a142c1ee16868dca6",
+   "derivative_sha256": "2be1276387a34916110ed5db13f0c25ba47b373ec3e522e1ba08bb2c72627d29"
+  },
+  "shard1/results.json": {
+   "original_sha256": "12168f96b7a5fcb9fef77f3ca42d0d80f239e3ed98a66cab35606443eb3fb9e1",
+   "derivative_sha256": "add6c0158a80623dd25dd53b00c11103fd2855ca4696fab1d76fff137542f75a"
+  },
+  "shard2/results.json": {
+   "original_sha256": "ddbde08671dcdca436ade4ae7a3ff142d8acbc22f2288f3009ed96ea227f1a75",
+   "derivative_sha256": "f1a499854581c050f846b2620a3ed61193a7c6cfa22b3fd4e55e5a57e7d50442"
+  },
+  "shard3/results.json": {
+   "original_sha256": "7ac0df4d91f472a336c599bb619077a6ec8b757bc370fb5e96b01c09a7fca721",
+   "derivative_sha256": "094cbf203fffdbf031ae8e152c800fc4c79634cf189516e892140d6ba4a335f4"
+  },
+  "shard4/results.json": {
+   "original_sha256": "7a0127ed6c61f60ddb619d3cbd9dc0a2b23b646f4d7916bb3f20859c99ebd405",
+   "derivative_sha256": "b8c17ed9c1d42c44f862e90fab9977ee4c1b3350efa72193878e6fcd1f9c86c8"
+  },
+  "shard5/results.json": {
+   "original_sha256": "740c981cd5fc03106bff9277d872d8acccec5609e423da5c28a4295b68e9f5af",
+   "derivative_sha256": "e8af49ea5133183888c9a9a72b9ec5851902e36ddffe196046651f458942082e"
+  },
+  "shard6/results.json": {
+   "original_sha256": "4995fc1a59e0e6e19d320e3f95e4761c2eb2b690838c545abfc098d18bb7caea",
+   "derivative_sha256": "be6db9cc139fa489261c0b08aa657c964f5350906f7fbf105e8e5457540480d5"
+  },
+  "shard7/results.json": {
+   "original_sha256": "a02b01abf22279ae3f3fd1871df5527baf7ec06b20d13ef987a20121cf6aa4fd",
+   "derivative_sha256": "cbdd9edd1c44b9ec008833545b4b7969b5774adb739b2c12e1ce170f69dfcf8b"
+  }
+ },
+ "changes": [
+  {
+   "file": "shard0/results.json",
+   "json_path": "$.job_token",
+   "removed": "internal-id",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard0/results.json",
+   "json_path": "$.loads.A3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard0/results.json",
+   "json_path": "$.loads.A8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard0/results.json",
+   "json_path": "$.loads.B3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard0/results.json",
+   "json_path": "$.loads.B8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard0/results.json",
+   "json_path": "$.loads.r3replay.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard0/results.json",
+   "json_path": "$.gate_files[0]",
+   "removed": "path",
+   "replacement": "[removed]:0d519f64f1635a1a0812a7e4acf4556c63c30a33650b0256c6a8839ec07cd20d"
+  },
+  {
+   "file": "shard0/results.json",
+   "json_path": "$.gate_files[1]",
+   "removed": "path",
+   "replacement": "[removed]:8d4a739f7145166aaebec3b98bb8c142035409833d069c62a764d3626b7f3e93"
+  },
+  {
+   "file": "shard0/results.json",
+   "json_path": "$.h1_start.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  },
+  {
+   "file": "shard0/results.json",
+   "json_path": "$.h1_end.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  },
+  {
+   "file": "shard1/results.json",
+   "json_path": "$.job_token",
+   "removed": "internal-id",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard1/results.json",
+   "json_path": "$.loads.A3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard1/results.json",
+   "json_path": "$.loads.A8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard1/results.json",
+   "json_path": "$.loads.B3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard1/results.json",
+   "json_path": "$.loads.B8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard1/results.json",
+   "json_path": "$.loads.r3replay.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard1/results.json",
+   "json_path": "$.gate_files[0]",
+   "removed": "path",
+   "replacement": "[removed]:0d519f64f1635a1a0812a7e4acf4556c63c30a33650b0256c6a8839ec07cd20d"
+  },
+  {
+   "file": "shard1/results.json",
+   "json_path": "$.gate_files[1]",
+   "removed": "path",
+   "replacement": "[removed]:8d4a739f7145166aaebec3b98bb8c142035409833d069c62a764d3626b7f3e93"
+  },
+  {
+   "file": "shard1/results.json",
+   "json_path": "$.h1_start.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  },
+  {
+   "file": "shard1/results.json",
+   "json_path": "$.h1_end.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  },
+  {
+   "file": "shard2/results.json",
+   "json_path": "$.job_token",
+   "removed": "internal-id",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard2/results.json",
+   "json_path": "$.loads.A3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard2/results.json",
+   "json_path": "$.loads.A8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard2/results.json",
+   "json_path": "$.loads.B3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard2/results.json",
+   "json_path": "$.loads.B8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard2/results.json",
+   "json_path": "$.loads.r3replay.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard2/results.json",
+   "json_path": "$.gate_files[0]",
+   "removed": "path",
+   "replacement": "[removed]:0d519f64f1635a1a0812a7e4acf4556c63c30a33650b0256c6a8839ec07cd20d"
+  },
+  {
+   "file": "shard2/results.json",
+   "json_path": "$.gate_files[1]",
+   "removed": "path",
+   "replacement": "[removed]:8d4a739f7145166aaebec3b98bb8c142035409833d069c62a764d3626b7f3e93"
+  },
+  {
+   "file": "shard2/results.json",
+   "json_path": "$.h1_start.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  },
+  {
+   "file": "shard2/results.json",
+   "json_path": "$.h1_end.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  },
+  {
+   "file": "shard3/results.json",
+   "json_path": "$.job_token",
+   "removed": "internal-id",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard3/results.json",
+   "json_path": "$.loads.A3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard3/results.json",
+   "json_path": "$.loads.A8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard3/results.json",
+   "json_path": "$.loads.B3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard3/results.json",
+   "json_path": "$.loads.B8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard3/results.json",
+   "json_path": "$.loads.r3replay.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard3/results.json",
+   "json_path": "$.gate_files[0]",
+   "removed": "path",
+   "replacement": "[removed]:0d519f64f1635a1a0812a7e4acf4556c63c30a33650b0256c6a8839ec07cd20d"
+  },
+  {
+   "file": "shard3/results.json",
+   "json_path": "$.gate_files[1]",
+   "removed": "path",
+   "replacement": "[removed]:8d4a739f7145166aaebec3b98bb8c142035409833d069c62a764d3626b7f3e93"
+  },
+  {
+   "file": "shard3/results.json",
+   "json_path": "$.h1_start.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  },
+  {
+   "file": "shard3/results.json",
+   "json_path": "$.h1_end.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  },
+  {
+   "file": "shard4/results.json",
+   "json_path": "$.job_token",
+   "removed": "internal-id",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard4/results.json",
+   "json_path": "$.loads.A3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard4/results.json",
+   "json_path": "$.loads.A8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard4/results.json",
+   "json_path": "$.loads.B3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard4/results.json",
+   "json_path": "$.loads.B8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard4/results.json",
+   "json_path": "$.loads.r3replay.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard4/results.json",
+   "json_path": "$.gate_files[0]",
+   "removed": "path",
+   "replacement": "[removed]:0d519f64f1635a1a0812a7e4acf4556c63c30a33650b0256c6a8839ec07cd20d"
+  },
+  {
+   "file": "shard4/results.json",
+   "json_path": "$.gate_files[1]",
+   "removed": "path",
+   "replacement": "[removed]:8d4a739f7145166aaebec3b98bb8c142035409833d069c62a764d3626b7f3e93"
+  },
+  {
+   "file": "shard4/results.json",
+   "json_path": "$.h1_start.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  },
+  {
+   "file": "shard4/results.json",
+   "json_path": "$.h1_end.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  },
+  {
+   "file": "shard5/results.json",
+   "json_path": "$.job_token",
+   "removed": "internal-id",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard5/results.json",
+   "json_path": "$.loads.A3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard5/results.json",
+   "json_path": "$.loads.A8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard5/results.json",
+   "json_path": "$.loads.B3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard5/results.json",
+   "json_path": "$.loads.B8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard5/results.json",
+   "json_path": "$.loads.r3replay.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard5/results.json",
+   "json_path": "$.gate_files[0]",
+   "removed": "path",
+   "replacement": "[removed]:0d519f64f1635a1a0812a7e4acf4556c63c30a33650b0256c6a8839ec07cd20d"
+  },
+  {
+   "file": "shard5/results.json",
+   "json_path": "$.gate_files[1]",
+   "removed": "path",
+   "replacement": "[removed]:8d4a739f7145166aaebec3b98bb8c142035409833d069c62a764d3626b7f3e93"
+  },
+  {
+   "file": "shard5/results.json",
+   "json_path": "$.h1_start.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  },
+  {
+   "file": "shard5/results.json",
+   "json_path": "$.h1_end.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  },
+  {
+   "file": "shard6/results.json",
+   "json_path": "$.job_token",
+   "removed": "internal-id",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard6/results.json",
+   "json_path": "$.loads.A3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard6/results.json",
+   "json_path": "$.loads.A8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard6/results.json",
+   "json_path": "$.loads.B3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard6/results.json",
+   "json_path": "$.loads.B8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard6/results.json",
+   "json_path": "$.loads.r3replay.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard6/results.json",
+   "json_path": "$.gate_files[0]",
+   "removed": "path",
+   "replacement": "[removed]:0d519f64f1635a1a0812a7e4acf4556c63c30a33650b0256c6a8839ec07cd20d"
+  },
+  {
+   "file": "shard6/results.json",
+   "json_path": "$.gate_files[1]",
+   "removed": "path",
+   "replacement": "[removed]:8d4a739f7145166aaebec3b98bb8c142035409833d069c62a764d3626b7f3e93"
+  },
+  {
+   "file": "shard6/results.json",
+   "json_path": "$.h1_start.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  },
+  {
+   "file": "shard6/results.json",
+   "json_path": "$.h1_end.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  },
+  {
+   "file": "shard7/results.json",
+   "json_path": "$.job_token",
+   "removed": "internal-id",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard7/results.json",
+   "json_path": "$.loads.A3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard7/results.json",
+   "json_path": "$.loads.A8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard7/results.json",
+   "json_path": "$.loads.B3.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard7/results.json",
+   "json_path": "$.loads.B8.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard7/results.json",
+   "json_path": "$.loads.r3replay.probe.loop_file",
+   "removed": "path",
+   "replacement": "[removed]"
+  },
+  {
+   "file": "shard7/results.json",
+   "json_path": "$.gate_files[0]",
+   "removed": "path",
+   "replacement": "[removed]:0d519f64f1635a1a0812a7e4acf4556c63c30a33650b0256c6a8839ec07cd20d"
+  },
+  {
+   "file": "shard7/results.json",
+   "json_path": "$.gate_files[1]",
+   "removed": "path",
+   "replacement": "[removed]:8d4a739f7145166aaebec3b98bb8c142035409833d069c62a764d3626b7f3e93"
+  },
+  {
+   "file": "shard7/results.json",
+   "json_path": "$.h1_start.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  },
+  {
+   "file": "shard7/results.json",
+   "json_path": "$.h1_end.gpu",
+   "removed": "gpu-uuid",
+   "replacement": "[removed], NVIDIA H200, 580.196.11"
+  }
+ ]
+}

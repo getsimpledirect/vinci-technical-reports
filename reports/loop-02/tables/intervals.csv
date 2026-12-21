@@ -1,0 +1,5 @@
+comparison,method,estimate_percent_or_pp,low_98.333,high_98.333
+X8-X3,paired_t,7.085714,4.214163,9.957265
+X3_last,Clopper-Pearson,42.888889,37.281211,48.630789
+X8_last,Clopper-Pearson,37.371134,31.526896,43.492348
+X8_accuracy_descriptive,Clopper-Pearson,55.657143,51.560046,59.699611

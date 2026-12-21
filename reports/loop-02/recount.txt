@@ -1,0 +1,10 @@
+INPUTS 56 files, every sha as in the manifest; CORE 1000 (k = 125), I0 100 per arm; lost loads: none; replay cut in shards: none
+PAIRING ok: same lines, steps and golds in both arms, only the order differs; golds and stale follow from the passages
+CELL O3 CORE 748/1000=0.7480 stratum 650/875=0.7429 a'=0.7061 gold-last 98/125=0.7840 I0 100/100=1.0000
+CELL O8 CORE 986/1000=0.9860 stratum 861/875=0.9840 a'=0.9817 gold-last 125/125=1.0000 I0 100/100=1.0000
+CELL X3 CORE 547/1000=0.5470 stratum 425/875=0.4857 a'=0.4122 gold-last 122/125=0.9760 I0 100/100=1.0000
+CELL X8 CORE 611/1000=0.6110 stratum 487/875=0.5566 a'=0.4932 gold-last 124/125=0.9920 I0 100/100=1.0000
+4 T6 REPLAY X r=3 n=400: gained=0 lost=0 both=222 neither=178 changed outputs=0 delta=+0.000000 [-0.009512, +0.009512] (95%)
+K1 X gain r3->r8 +0.070857 [+0.042142, +0.099573] t=2.3986 sd=0.3541 gained=88 lost=26 word=higher at r = 8 in shuffled order | smallest gain at 80% power=0.0387
+K2 r=3 L/s=193/450=0.428889 CP=[0.372812, 0.486308] chance .1429 exact two-sided p=1.44e-48 word=stale answers pulled to the last-placed tag at r = 3 | 80% power to/away at L/s 0.202/0.092; rejects at L >= 84 or <= 46
+K3 r=8 L/s=145/388=0.373711 CP=[0.315269, 0.434923] chance .1429 exact two-sided p=4.19e-29 word=stale answers pulled to the last-placed tag at r = 8 | 80% power to/away at L/s 0.204/0.090; rejects at L >= 73 or <= 39

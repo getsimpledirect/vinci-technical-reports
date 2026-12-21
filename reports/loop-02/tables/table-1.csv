@@ -1,0 +1,5 @@
+order,n,correct_3,correct_8
+ordered,1000,748,986
+shuffled,1000,547,611
+shuffled_earlier,875,425,487
+shuffled_last,125,122,124

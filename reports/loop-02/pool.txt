@@ -1,0 +1,22 @@
+ACC O3 CORE 748/1000 = 0.7480 I0 100/100
+ACC O8 CORE 986/1000 = 0.9860 I0 100/100
+ACC X3 CORE 547/1000 = 0.5470 I0 100/100; stratum 425/875 = 0.4857 a' 0.4122
+ACC X8 CORE 611/1000 = 0.6110 I0 100/100; stratum 487/875 = 0.5566 a' 0.4932
+REPLAY T6 n=400 replay vs X3: both=222 arm1_only=0 arm2_only=0 neither=178 delta=+0.0000 tango95=[-0.0095, +0.0095] tango99=[-0.0163, +0.0163] newcombe10_95=[-0.0050, +0.0050] mcnemar_p_diff_from_0=1 share_of_arm2_right_lost=0.0000 outputs_changed=0
+K1 n_s=875 mean=+0.0709 sd=0.3541 t98.33=[+0.0421, +0.0996] cells both=399 arm1_only=88 arm2_only=26 neither=362 delta=+0.0709 tango95=[+0.0479, +0.0953] tango99=[+0.0407, +0.1034] newcombe10_95=[+0.0472, +0.0943] mcnemar_p_diff_from_0=4.59e-09 share_of_arm2_right_lost=0.0612
+PULL X3 s=450 L=193 n_s=875 cp98.33=[+0.3728, +0.4863] mean_e=+0.1716 t98.33=[+0.1354, +0.2078] next_highest=244/450
+PULL X8 s=388 L=145 n_s=875 cp98.33=[+0.3153, +0.4349] mean_e=+0.1194 t98.33=[+0.0871, +0.1518] next_highest=262/388
+BY_M X3 m0: 22/67 beside 1/8 m1: 134/239 beside 1/1 m2: 156/297 beside 1/2 m3: 88/203 beside 1/3 m4+: 25/69 beside 1/4 or less
+WRONG X3 stale own tag 450; another locker's step-48 code 0; another locker's tag 0; a code not in the passage 0; no answer or another form 0
+BY_POS X3 gold's placed position (all CORE; 8 = gold-last): 1: 0/126 2: 11/124 3: 38/108 4: 83/148 5: 86/119 6: 102/127 7: 105/123 8: 122/125
+BY_STEP X3 gold step (stratum): 47-48: 160/289 43-46: 167/314 <= 42: 98/272
+BY_GAP X3 gold step minus the runner-up's (stratum): 1-2: 96/265 3-6: 157/333 7+: 172/277
+BY_DIST X3 locker lines after the gold (stratum; the 24 filler lines come on top): 1-19: 235/303 20-33: 159/290 34+: 31/282
+GOLDLAST X3 the gold-last stratum: 122/125 = 0.9760
+BY_M X8 m0: 31/67 beside 1/8 m1: 158/239 beside 1/1 m2: 161/297 beside 1/2 m3: 108/203 beside 1/3 m4+: 29/69 beside 1/4 or less
+WRONG X8 stale own tag 388; another locker's step-48 code 0; another locker's tag 0; a code not in the passage 0; no answer or another form 0
+BY_POS X8 gold's placed position (all CORE; 8 = gold-last): 1: 2/126 2: 23/124 3: 49/108 4: 100/148 5: 88/119 6: 111/127 7: 114/123 8: 124/125
+BY_STEP X8 gold step (stratum): 47-48: 179/289 43-46: 177/314 <= 42: 131/272
+BY_GAP X8 gold step minus the runner-up's (stratum): 1-2: 119/265 3-6: 171/333 7+: 197/277
+BY_DIST X8 locker lines after the gold (stratum; the 24 filler lines come on top): 1-19: 255/303 20-33: 180/290 34+: 52/282
+GOLDLAST X8 the gold-last stratum: 124/125 = 0.9920

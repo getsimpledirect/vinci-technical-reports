@@ -127,6 +127,7 @@ erratum is exactly that distinction.
 |---|---|
 | Report text, figures, and Vinci-authored tables | [CC BY 4.0](LICENSE-CC-BY-4.0) |
 | Analysis and build code | [Apache 2.0](LICENSE) |
+| Item files, SQuAD-derived prompt prefixes, raw model outputs and run metadata in reports/loop-01 and reports/loop-02 (each folder carries LICENSE-CC-BY-SA-4.0) | CC BY-SA 4.0 |
 | Validation benchmark items | Controlled access — see [docs/data_access.md](docs/data_access.md) |
 | Upstream model checkpoints | Governed by their own upstream licences; not redistributed here |
 
