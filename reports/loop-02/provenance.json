@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-19",
+  "original_code_sha256": {
+    "loop-rowi-rowb.py": "6a39edbe7641ffad5a9ba734a9c78d7dafa8201cb49d98efd8e5d037a00fc30f",
+    "read_rowi.py": "49c14affa8161ae10216a4c90d6bf7f43c5a0ac011f3b3bb0ae0bb291ddaa512",
+    "read_rowk.py": "872891872a2b978fe30bcd69aebe4e6e92f9b175b225e4d48745e04c9e23e853",
+    "rowb.py": "035c7fc49278e9b48b99bfaddeb753ff6351877a8bb5c5bf887f6a00c5178994",
+    "rowb_items.py": "a54d44e04ae7c496b92859b446de57b020d9c10dbfc64ff309d5c9ebed766f11",
+    "runside-read_rowb4.py": "af7fff5747bcb91db48febdd5199f649fe1a063637346f202ba0fec1035ad40b",
+    "shortcut_audit_rowb.py": "0615441500134903a5472e30b3182ac1d7da56afc6ed0227d1b2b1af7f7e33e4"
+  },
+  "original_sha256": {
+    "rowk-check": "96c1cc7ddfd143c40dccf6e93a7d36ef1b6c207c72f0379ed44238791c86aaf2",
+    "rowk-freeze-note-v1": "1700ba7fadc4a72e62677fab1de948af0d13281b81c9c8a7330d425d9a670707",
+    "rowk-freeze-note-v2": "680ae8ff34ba68d00162d1c7d71e2eb9c5f83f6ffae25b1d8108484df8471a29",
+    "rowk-freeze-note-v3": "49aab99834fe0358f1d5b770ca29771c3df4ab8c2d75fe93cd30a0f074711519",
+    "rowk-pool": "8e336a4684d55b5d3682ffd2caa7b4aeb177c45518a49af34ac8179d35b862bb",
+    "rowk-reading-rule-v2": "4a5d566c47a885c2d69b26c9d6d473df0cff91119b675fce2bcc91ae80156b1f",
+    "rowk-recount": "34e09438b84f0df3a71909fbef5747fcc81232d326bab693efe753f7699bce47",
+    "rowk-smoke-addendum-v2": "86012734efbb000f1ae1da720bbfc012e9c0f187ef4467da8374293904d30bcd"
+  },
+  "pool_items_sha256": {
+    "items-K7O-shard0.jsonl": "178f879335fb23810cb87da4ef36bab999441a8095fffcb9df14c10396f44db7",
+    "items-K7O-shard1.jsonl": "2fbda4dc8514786fdbd0ce7697dbe96161446b0fef817d53ea98306b7cf122a0",
+    "items-K7O-shard2.jsonl": "f54e62b8bfb5be500233a57f2d1b4a663cb60da160bbba612c86251a8675b7df",
+    "items-K7O-shard3.jsonl": "125c3a53c5ec31c241c8f69510dcdca3ee11d0e3cc088ec14a0990543538eaea",
+    "items-K7O-shard4.jsonl": "b7b91d89301d115a70a7ac03d15603c522358d69bc8a834b2a818211b29eb9e0",
+    "items-K7O-shard5.jsonl": "d51bde1a3ac324608e34baad39737aab27c4544efb9a022c8dfdec273e6d9534",
+    "items-K7O-shard6.jsonl": "433c42fffe59b058708de5ec2d09e162b85a2e3dc1df1b647968dd826c440b60",
+    "items-K7O-shard7.jsonl": "acc02084e2caf607b90a619e90e4966a986bdaebde2d68a094f878081691e95e",
+    "items-K7X-shard0.jsonl": "9b2481131a8233e87f99dff16f2e4bce75136e18925dfa9e3122ddd22aa9dc4d",
+    "items-K7X-shard1.jsonl": "fd904d794134a64e9a20d4fa190e87666b9970c65197313c4d7f71d0cb4fea5a",
+    "items-K7X-shard2.jsonl": "c3e751d57054d2f82b9c028eb979878b43ca69e5fe94d9482de573b007b37029",
+    "items-K7X-shard3.jsonl": "9200950e1a7b470f3fc21b13d40af1af4916663af8b4d3da9cf4805e5f7c9f75",
+    "items-K7X-shard4.jsonl": "d279ff983e7b54f9db5da11ea0eb706ad7a9ed7c3af00d644e612449709781d1",
+    "items-K7X-shard5.jsonl": "cf41a2def42b87f87250738b3c7840836c099ee71908ae1e5febbeb2b82c3387",
+    "items-K7X-shard6.jsonl": "e9337078e39e48cc846f0737a16ec23d0fccee3b01fd1fd26cc8fd8aea02588d",
+    "items-K7X-shard7.jsonl": "fa9785d630746734d4a3694a6cf15182c067b38f9e3c367e152b1f0d1981e53d"
+  },
+  "study": "LOOP 02"
+}

@@ -1,0 +1,1639 @@
+{
+ "row": "I",
+ "job_token": "[removed]",
+ "rule_sha256": "5a9ffbc518595810384ca7def34742c319937f280a541c1dc892955690e27439",
+ "mode": "shard4",
+ "model": "thinkingmachines/TML-d24-varloop-research",
+ "revision": "422ff4f8301c1e26ffbc3ec999a16f4bb450e78c",
+ "result": "COMPLETE",
+ "loads": {
+  "A3": {
+   "name": "A3",
+   "r": 3,
+   "status": "DONE",
+   "overrides": {
+    "text_config": {
+     "loop_num_passes": 3
+    }
+   },
+   "versions": {
+    "vllm": "0.35.0",
+    "torch": "2.14.0+cu130",
+    "cuda": "13.0"
+   },
+   "generation_config_file": {
+    "do_sample": true,
+    "temperature": 1.0,
+    "eos_token_id": 200006,
+    "pad_token_id": 199999
+   },
+   "load_s": 75.82249236106873,
+   "setup": {
+    "enforce_eager": true,
+    "max_num_seqs": 1,
+    "chunked_prefill": false,
+    "max_num_batched_tokens": 2048,
+    "prefix_caching": false,
+    "cudagraph_mode": "<CUDAGraphMode.NONE: 0>",
+    "compilation_mode": 0,
+    "max_model_len": 2048,
+    "hf_top_loop_num_passes": "'absent'",
+    "hf_text_loop_num_passes": "3",
+    "generation_config_vllm": {
+     "do_sample": true,
+     "temperature": 1.0,
+     "pad_token_id": 199999,
+     "eos_token_id": 200006,
+     "transformers_version": "5.25.1"
+    },
+    "speculative_config": "None"
+   },
+   "probe": {
+    "top_class": "vllm.models.inkling2.nvidia.loop.Inkling2LoopForConditionalGeneration",
+    "n_loop_models": 1,
+    "loop_class": "vllm.models.inkling2.nvidia.loop.Inkling2LoopModel",
+    "loop_file": "[removed]",
+    "loop_file_blob": "bee80583537b8a1b6840038fc9742efd44a72eb6",
+    "run_layer_passes_pass_idx": true,
+    "n_layers": 24,
+    "core": [
+     6,
+     18
+    ],
+    "resolved_num_loop_passes": 3,
+    "text_config_loop_num_passes": 3,
+    "loop_config_num_passes": 3,
+    "attn_class": "Inkling2Attention",
+    "mlp_class": "Inkling2MoE"
+   },
+   "tokenizer": {
+    "class": "TokenizerPoolCachedTokenizersBackend",
+    "transformers": "5.25.1",
+    "tokenizer_json_sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+    "probes": [
+     {
+      "probe": "?\n",
+      "equal": true,
+      "run": [
+       30,
+       198
+      ],
+      "file": [
+       30,
+       198
+      ]
+     },
+     {
+      "probe": "passage.\n\nPassage",
+      "equal": true,
+      "run": [
+       86092,
+       13,
+       68014,
+       4073,
+       375
+      ],
+      "file": [
+       86092,
+       13,
+       68014,
+       4073,
+       375
+      ]
+     },
+     {
+      "probe": "1234",
+      "equal": true,
+      "run": [
+       70904,
+       19
+      ],
+      "file": [
+       70904,
+       19
+      ]
+     },
+     {
+      "probe": "I5 prompt sha256 a45fafdb3f78ab90",
+      "equal": true,
+      "run": 1746,
+      "file": 1746
+     }
+    ],
+    "equal": true
+   },
+   "planted": [
+    {
+     "control": "correct_code",
+     "strict_l1": "right",
+     "lenient": "right",
+     "bin": "right",
+     "want": [
+      "right",
+      "right",
+      "right"
+     ],
+     "ok": true
+    },
+    {
+     "control": "earlier_tag_of_queried_locker",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "stale",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "stale"
+     ],
+     "ok": true
+    },
+    {
+     "control": "other_locker_tag",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "other_locker",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "other_locker"
+     ],
+     "ok": true
+    },
+    {
+     "control": "empty",
+     "strict_l1": "no_answer",
+     "lenient": "no_answer",
+     "bin": "no_answer",
+     "want": [
+      "no_answer",
+      "no_answer",
+      "no_answer"
+     ],
+     "ok": true
+    },
+    {
+     "control": "leading_newline",
+     "strict_l1": "right",
+     "lenient": "right",
+     "bin": "right",
+     "want": [
+      "right",
+      "right",
+      "right"
+     ],
+     "ok": true
+    },
+    {
+     "control": "code_then_words",
+     "strict_l1": "parsed_wrong",
+     "lenient": "right",
+     "bin": "right_code_other_form",
+     "want": [
+      "parsed_wrong",
+      "right",
+      "right_code_other_form"
+     ],
+     "ok": true
+    },
+    {
+     "control": "sentence_echo",
+     "strict_l1": "parsed_wrong",
+     "lenient": "right",
+     "bin": "right_code_other_form",
+     "want": [
+      "parsed_wrong",
+      "right",
+      "right_code_other_form"
+     ],
+     "ok": true
+    },
+    {
+     "control": "stale_sentence_echo",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "stale",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "stale"
+     ],
+     "ok": true
+    },
+    {
+     "control": "earlier_wrong_then_right",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "other_locker",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "other_locker"
+     ],
+     "ok": true
+    },
+    {
+     "control": "lower_case_code",
+     "strict_l1": "right",
+     "lenient": "right",
+     "bin": "right",
+     "want": [
+      "right",
+      "right",
+      "right"
+     ],
+     "ok": true
+    },
+    {
+     "control": "not_a_passage_code",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "not_passage_code",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "not_passage_code"
+     ],
+     "ok": true
+    },
+    {
+     "control": "cut_in_run_of_other_codes",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "other_locker",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "other_locker"
+     ],
+     "ok": true
+    }
+   ],
+   "prompt_tokens_max": 1756,
+   "depth_check": {
+    "met": true,
+    "rows": 5,
+    "core_hook_counts": [
+     3
+    ],
+    "decode_steps": 155,
+    "problems": [],
+    "prefill_core_counts": [
+     3
+    ]
+   },
+   "sampling_params": "SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, watermarking=None, top_p=1.0, top_k=0, min_p=0.0, seed=0, stop=['Passage:', 'Question:'], stop_token_ids=[], bad_words=[], thinking_token_budget=None, include_stop_str_in_output=False, ignore_eos=False, max_tokens=32, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, structured_outputs=None, extra_args=None)",
+   "generate_s": {
+    "core:upd_I0": 4.721388101577759,
+    "core:upd_I4": 50.08809447288513
+   },
+   "counts": {
+    "core:upd_I0": {
+     "n": 12,
+     "capped": 0,
+     "gen_tokens": 83,
+     "max_prompt_tokens": 696,
+     "strict_l1": {
+      "right": 12
+     },
+     "lenient": {
+      "right": 12
+     },
+     "bin": {
+      "right": 12
+     }
+    },
+    "core:upd_I4": {
+     "n": 125,
+     "capped": 0,
+     "gen_tokens": 886,
+     "max_prompt_tokens": 1756,
+     "strict_l1": {
+      "parsed_wrong": 61,
+      "right": 64
+     },
+     "lenient": {
+      "parsed_wrong": 61,
+      "right": 64
+     },
+     "bin": {
+      "right": 64,
+      "stale": 61
+     }
+    }
+   },
+   "gen_sha256": "2f8f2bc7aa84d63e0c879c493a3b03677f18ce4ef446a5087b00d393b829445e",
+   "wall_s": 140.62655925750732,
+   "arm": "A",
+   "load_class": "DONE"
+  },
+  "A8": {
+   "name": "A8",
+   "r": 8,
+   "status": "DONE",
+   "overrides": {
+    "text_config": {
+     "loop_num_passes": 8
+    }
+   },
+   "versions": {
+    "vllm": "0.35.0",
+    "torch": "2.14.0+cu130",
+    "cuda": "13.0"
+   },
+   "generation_config_file": {
+    "do_sample": true,
+    "temperature": 1.0,
+    "eos_token_id": 200006,
+    "pad_token_id": 199999
+   },
+   "load_s": 32.725709438323975,
+   "setup": {
+    "enforce_eager": true,
+    "max_num_seqs": 1,
+    "chunked_prefill": false,
+    "max_num_batched_tokens": 2048,
+    "prefix_caching": false,
+    "cudagraph_mode": "<CUDAGraphMode.NONE: 0>",
+    "compilation_mode": 0,
+    "max_model_len": 2048,
+    "hf_top_loop_num_passes": "'absent'",
+    "hf_text_loop_num_passes": "8",
+    "generation_config_vllm": {
+     "do_sample": true,
+     "temperature": 1.0,
+     "pad_token_id": 199999,
+     "eos_token_id": 200006,
+     "transformers_version": "5.25.1"
+    },
+    "speculative_config": "None"
+   },
+   "probe": {
+    "top_class": "vllm.models.inkling2.nvidia.loop.Inkling2LoopForConditionalGeneration",
+    "n_loop_models": 1,
+    "loop_class": "vllm.models.inkling2.nvidia.loop.Inkling2LoopModel",
+    "loop_file": "[removed]",
+    "loop_file_blob": "bee80583537b8a1b6840038fc9742efd44a72eb6",
+    "run_layer_passes_pass_idx": true,
+    "n_layers": 24,
+    "core": [
+     6,
+     18
+    ],
+    "resolved_num_loop_passes": 8,
+    "text_config_loop_num_passes": 8,
+    "loop_config_num_passes": 3,
+    "attn_class": "Inkling2Attention",
+    "mlp_class": "Inkling2MoE"
+   },
+   "tokenizer": {
+    "class": "TokenizerPoolCachedTokenizersBackend",
+    "transformers": "5.25.1",
+    "tokenizer_json_sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+    "probes": [
+     {
+      "probe": "?\n",
+      "equal": true,
+      "run": [
+       30,
+       198
+      ],
+      "file": [
+       30,
+       198
+      ]
+     },
+     {
+      "probe": "passage.\n\nPassage",
+      "equal": true,
+      "run": [
+       86092,
+       13,
+       68014,
+       4073,
+       375
+      ],
+      "file": [
+       86092,
+       13,
+       68014,
+       4073,
+       375
+      ]
+     },
+     {
+      "probe": "1234",
+      "equal": true,
+      "run": [
+       70904,
+       19
+      ],
+      "file": [
+       70904,
+       19
+      ]
+     },
+     {
+      "probe": "I5 prompt sha256 a45fafdb3f78ab90",
+      "equal": true,
+      "run": 1746,
+      "file": 1746
+     }
+    ],
+    "equal": true
+   },
+   "planted": [
+    {
+     "control": "correct_code",
+     "strict_l1": "right",
+     "lenient": "right",
+     "bin": "right",
+     "want": [
+      "right",
+      "right",
+      "right"
+     ],
+     "ok": true
+    },
+    {
+     "control": "earlier_tag_of_queried_locker",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "stale",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "stale"
+     ],
+     "ok": true
+    },
+    {
+     "control": "other_locker_tag",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "other_locker",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "other_locker"
+     ],
+     "ok": true
+    },
+    {
+     "control": "empty",
+     "strict_l1": "no_answer",
+     "lenient": "no_answer",
+     "bin": "no_answer",
+     "want": [
+      "no_answer",
+      "no_answer",
+      "no_answer"
+     ],
+     "ok": true
+    },
+    {
+     "control": "leading_newline",
+     "strict_l1": "right",
+     "lenient": "right",
+     "bin": "right",
+     "want": [
+      "right",
+      "right",
+      "right"
+     ],
+     "ok": true
+    },
+    {
+     "control": "code_then_words",
+     "strict_l1": "parsed_wrong",
+     "lenient": "right",
+     "bin": "right_code_other_form",
+     "want": [
+      "parsed_wrong",
+      "right",
+      "right_code_other_form"
+     ],
+     "ok": true
+    },
+    {
+     "control": "sentence_echo",
+     "strict_l1": "parsed_wrong",
+     "lenient": "right",
+     "bin": "right_code_other_form",
+     "want": [
+      "parsed_wrong",
+      "right",
+      "right_code_other_form"
+     ],
+     "ok": true
+    },
+    {
+     "control": "stale_sentence_echo",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "stale",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "stale"
+     ],
+     "ok": true
+    },
+    {
+     "control": "earlier_wrong_then_right",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "other_locker",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "other_locker"
+     ],
+     "ok": true
+    },
+    {
+     "control": "lower_case_code",
+     "strict_l1": "right",
+     "lenient": "right",
+     "bin": "right",
+     "want": [
+      "right",
+      "right",
+      "right"
+     ],
+     "ok": true
+    },
+    {
+     "control": "not_a_passage_code",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "not_passage_code",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "not_passage_code"
+     ],
+     "ok": true
+    },
+    {
+     "control": "cut_in_run_of_other_codes",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "other_locker",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "other_locker"
+     ],
+     "ok": true
+    }
+   ],
+   "prompt_tokens_max": 1756,
+   "depth_check": {
+    "met": true,
+    "rows": 5,
+    "core_hook_counts": [
+     8
+    ],
+    "decode_steps": 155,
+    "problems": [],
+    "prefill_core_counts": [
+     8
+    ]
+   },
+   "sampling_params": "SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, watermarking=None, top_p=1.0, top_k=0, min_p=0.0, seed=0, stop=['Passage:', 'Question:'], stop_token_ids=[], bad_words=[], thinking_token_budget=None, include_stop_str_in_output=False, ignore_eos=False, max_tokens=32, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, structured_outputs=None, extra_args=None)",
+   "generate_s": {
+    "core:upd_I0": 11.175025224685669,
+    "core:upd_I4": 126.36194086074829
+   },
+   "counts": {
+    "core:upd_I0": {
+     "n": 12,
+     "capped": 0,
+     "gen_tokens": 83,
+     "max_prompt_tokens": 696,
+     "strict_l1": {
+      "right": 12
+     },
+     "lenient": {
+      "right": 12
+     },
+     "bin": {
+      "right": 12
+     }
+    },
+    "core:upd_I4": {
+     "n": 125,
+     "capped": 0,
+     "gen_tokens": 884,
+     "max_prompt_tokens": 1756,
+     "strict_l1": {
+      "parsed_wrong": 43,
+      "right": 82
+     },
+     "lenient": {
+      "parsed_wrong": 43,
+      "right": 82
+     },
+     "bin": {
+      "right": 82,
+      "stale": 43
+     }
+    }
+   },
+   "gen_sha256": "85b2204d4194e3e7cdf84ae0b2959721ff1f98974610b96c9afafb89677294fb",
+   "wall_s": 193.62284445762634,
+   "arm": "A",
+   "load_class": "DONE"
+  },
+  "B3": {
+   "name": "B3",
+   "r": 3,
+   "status": "DONE",
+   "overrides": {
+    "text_config": {
+     "loop_num_passes": 3
+    }
+   },
+   "versions": {
+    "vllm": "0.35.0",
+    "torch": "2.14.0+cu130",
+    "cuda": "13.0"
+   },
+   "generation_config_file": {
+    "do_sample": true,
+    "temperature": 1.0,
+    "eos_token_id": 200006,
+    "pad_token_id": 199999
+   },
+   "load_s": 29.446324110031128,
+   "setup": {
+    "enforce_eager": true,
+    "max_num_seqs": 1,
+    "chunked_prefill": false,
+    "max_num_batched_tokens": 2048,
+    "prefix_caching": false,
+    "cudagraph_mode": "<CUDAGraphMode.NONE: 0>",
+    "compilation_mode": 0,
+    "max_model_len": 2048,
+    "hf_top_loop_num_passes": "'absent'",
+    "hf_text_loop_num_passes": "3",
+    "generation_config_vllm": {
+     "do_sample": true,
+     "temperature": 1.0,
+     "pad_token_id": 199999,
+     "eos_token_id": 200006,
+     "transformers_version": "5.25.1"
+    },
+    "speculative_config": "None"
+   },
+   "probe": {
+    "top_class": "vllm.models.inkling2.nvidia.loop.Inkling2LoopForConditionalGeneration",
+    "n_loop_models": 1,
+    "loop_class": "vllm.models.inkling2.nvidia.loop.Inkling2LoopModel",
+    "loop_file": "[removed]",
+    "loop_file_blob": "bee80583537b8a1b6840038fc9742efd44a72eb6",
+    "run_layer_passes_pass_idx": true,
+    "n_layers": 24,
+    "core": [
+     6,
+     18
+    ],
+    "resolved_num_loop_passes": 3,
+    "text_config_loop_num_passes": 3,
+    "loop_config_num_passes": 3,
+    "attn_class": "Inkling2Attention",
+    "mlp_class": "Inkling2MoE"
+   },
+   "tokenizer": {
+    "class": "TokenizerPoolCachedTokenizersBackend",
+    "transformers": "5.25.1",
+    "tokenizer_json_sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+    "probes": [
+     {
+      "probe": "?\n",
+      "equal": true,
+      "run": [
+       30,
+       198
+      ],
+      "file": [
+       30,
+       198
+      ]
+     },
+     {
+      "probe": "passage.\n\nPassage",
+      "equal": true,
+      "run": [
+       86092,
+       13,
+       68014,
+       4073,
+       375
+      ],
+      "file": [
+       86092,
+       13,
+       68014,
+       4073,
+       375
+      ]
+     },
+     {
+      "probe": "1234",
+      "equal": true,
+      "run": [
+       70904,
+       19
+      ],
+      "file": [
+       70904,
+       19
+      ]
+     },
+     {
+      "probe": "I5 prompt sha256 a45fafdb3f78ab90",
+      "equal": true,
+      "run": 1746,
+      "file": 1746
+     }
+    ],
+    "equal": true
+   },
+   "planted": [
+    {
+     "control": "correct_code",
+     "strict_l1": "right",
+     "lenient": "right",
+     "bin": "right",
+     "want": [
+      "right",
+      "right",
+      "right"
+     ],
+     "ok": true
+    },
+    {
+     "control": "earlier_tag_of_queried_locker",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "stale",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "stale"
+     ],
+     "ok": true
+    },
+    {
+     "control": "other_locker_tag",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "other_locker",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "other_locker"
+     ],
+     "ok": true
+    },
+    {
+     "control": "empty",
+     "strict_l1": "no_answer",
+     "lenient": "no_answer",
+     "bin": "no_answer",
+     "want": [
+      "no_answer",
+      "no_answer",
+      "no_answer"
+     ],
+     "ok": true
+    },
+    {
+     "control": "leading_newline",
+     "strict_l1": "right",
+     "lenient": "right",
+     "bin": "right",
+     "want": [
+      "right",
+      "right",
+      "right"
+     ],
+     "ok": true
+    },
+    {
+     "control": "code_then_words",
+     "strict_l1": "parsed_wrong",
+     "lenient": "right",
+     "bin": "right_code_other_form",
+     "want": [
+      "parsed_wrong",
+      "right",
+      "right_code_other_form"
+     ],
+     "ok": true
+    },
+    {
+     "control": "sentence_echo",
+     "strict_l1": "parsed_wrong",
+     "lenient": "right",
+     "bin": "right_code_other_form",
+     "want": [
+      "parsed_wrong",
+      "right",
+      "right_code_other_form"
+     ],
+     "ok": true
+    },
+    {
+     "control": "stale_sentence_echo",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "stale",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "stale"
+     ],
+     "ok": true
+    },
+    {
+     "control": "earlier_wrong_then_right",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "other_locker",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "other_locker"
+     ],
+     "ok": true
+    },
+    {
+     "control": "lower_case_code",
+     "strict_l1": "right",
+     "lenient": "right",
+     "bin": "right",
+     "want": [
+      "right",
+      "right",
+      "right"
+     ],
+     "ok": true
+    },
+    {
+     "control": "not_a_passage_code",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "not_passage_code",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "not_passage_code"
+     ],
+     "ok": true
+    },
+    {
+     "control": "cut_in_run_of_other_codes",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "other_locker",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "other_locker"
+     ],
+     "ok": true
+    }
+   ],
+   "prompt_tokens_max": 1756,
+   "depth_check": {
+    "met": true,
+    "rows": 5,
+    "core_hook_counts": [
+     3
+    ],
+    "decode_steps": 155,
+    "problems": [],
+    "prefill_core_counts": [
+     3
+    ]
+   },
+   "sampling_params": "SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, watermarking=None, top_p=1.0, top_k=0, min_p=0.0, seed=0, stop=['Passage:', 'Question:'], stop_token_ids=[], bad_words=[], thinking_token_budget=None, include_stop_str_in_output=False, ignore_eos=False, max_tokens=32, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, structured_outputs=None, extra_args=None)",
+   "generate_s": {
+    "core:upd_I0": 6.4856390953063965,
+    "core:upd_I4": 48.82309603691101
+   },
+   "counts": {
+    "core:upd_I0": {
+     "n": 12,
+     "capped": 0,
+     "gen_tokens": 83,
+     "max_prompt_tokens": 696,
+     "strict_l1": {
+      "right": 12
+     },
+     "lenient": {
+      "right": 12
+     },
+     "bin": {
+      "right": 12
+     }
+    },
+    "core:upd_I4": {
+     "n": 125,
+     "capped": 0,
+     "gen_tokens": 883,
+     "max_prompt_tokens": 1756,
+     "strict_l1": {
+      "parsed_wrong": 34,
+      "right": 91
+     },
+     "lenient": {
+      "parsed_wrong": 34,
+      "right": 91
+     },
+     "bin": {
+      "other_locker": 8,
+      "right": 91,
+      "stale": 26
+     }
+    }
+   },
+   "gen_sha256": "f9213cb240fc02a6e6f1620d004627b6ea49dab00afd657b4aa576d11a55c2a1",
+   "wall_s": 97.11321330070496,
+   "arm": "B",
+   "load_class": "DONE"
+  },
+  "B8": {
+   "name": "B8",
+   "r": 8,
+   "status": "DONE",
+   "overrides": {
+    "text_config": {
+     "loop_num_passes": 8
+    }
+   },
+   "versions": {
+    "vllm": "0.35.0",
+    "torch": "2.14.0+cu130",
+    "cuda": "13.0"
+   },
+   "generation_config_file": {
+    "do_sample": true,
+    "temperature": 1.0,
+    "eos_token_id": 200006,
+    "pad_token_id": 199999
+   },
+   "load_s": 32.526787996292114,
+   "setup": {
+    "enforce_eager": true,
+    "max_num_seqs": 1,
+    "chunked_prefill": false,
+    "max_num_batched_tokens": 2048,
+    "prefix_caching": false,
+    "cudagraph_mode": "<CUDAGraphMode.NONE: 0>",
+    "compilation_mode": 0,
+    "max_model_len": 2048,
+    "hf_top_loop_num_passes": "'absent'",
+    "hf_text_loop_num_passes": "8",
+    "generation_config_vllm": {
+     "do_sample": true,
+     "temperature": 1.0,
+     "pad_token_id": 199999,
+     "eos_token_id": 200006,
+     "transformers_version": "5.25.1"
+    },
+    "speculative_config": "None"
+   },
+   "probe": {
+    "top_class": "vllm.models.inkling2.nvidia.loop.Inkling2LoopForConditionalGeneration",
+    "n_loop_models": 1,
+    "loop_class": "vllm.models.inkling2.nvidia.loop.Inkling2LoopModel",
+    "loop_file": "[removed]",
+    "loop_file_blob": "bee80583537b8a1b6840038fc9742efd44a72eb6",
+    "run_layer_passes_pass_idx": true,
+    "n_layers": 24,
+    "core": [
+     6,
+     18
+    ],
+    "resolved_num_loop_passes": 8,
+    "text_config_loop_num_passes": 8,
+    "loop_config_num_passes": 3,
+    "attn_class": "Inkling2Attention",
+    "mlp_class": "Inkling2MoE"
+   },
+   "tokenizer": {
+    "class": "TokenizerPoolCachedTokenizersBackend",
+    "transformers": "5.25.1",
+    "tokenizer_json_sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+    "probes": [
+     {
+      "probe": "?\n",
+      "equal": true,
+      "run": [
+       30,
+       198
+      ],
+      "file": [
+       30,
+       198
+      ]
+     },
+     {
+      "probe": "passage.\n\nPassage",
+      "equal": true,
+      "run": [
+       86092,
+       13,
+       68014,
+       4073,
+       375
+      ],
+      "file": [
+       86092,
+       13,
+       68014,
+       4073,
+       375
+      ]
+     },
+     {
+      "probe": "1234",
+      "equal": true,
+      "run": [
+       70904,
+       19
+      ],
+      "file": [
+       70904,
+       19
+      ]
+     },
+     {
+      "probe": "I5 prompt sha256 a45fafdb3f78ab90",
+      "equal": true,
+      "run": 1746,
+      "file": 1746
+     }
+    ],
+    "equal": true
+   },
+   "planted": [
+    {
+     "control": "correct_code",
+     "strict_l1": "right",
+     "lenient": "right",
+     "bin": "right",
+     "want": [
+      "right",
+      "right",
+      "right"
+     ],
+     "ok": true
+    },
+    {
+     "control": "earlier_tag_of_queried_locker",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "stale",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "stale"
+     ],
+     "ok": true
+    },
+    {
+     "control": "other_locker_tag",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "other_locker",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "other_locker"
+     ],
+     "ok": true
+    },
+    {
+     "control": "empty",
+     "strict_l1": "no_answer",
+     "lenient": "no_answer",
+     "bin": "no_answer",
+     "want": [
+      "no_answer",
+      "no_answer",
+      "no_answer"
+     ],
+     "ok": true
+    },
+    {
+     "control": "leading_newline",
+     "strict_l1": "right",
+     "lenient": "right",
+     "bin": "right",
+     "want": [
+      "right",
+      "right",
+      "right"
+     ],
+     "ok": true
+    },
+    {
+     "control": "code_then_words",
+     "strict_l1": "parsed_wrong",
+     "lenient": "right",
+     "bin": "right_code_other_form",
+     "want": [
+      "parsed_wrong",
+      "right",
+      "right_code_other_form"
+     ],
+     "ok": true
+    },
+    {
+     "control": "sentence_echo",
+     "strict_l1": "parsed_wrong",
+     "lenient": "right",
+     "bin": "right_code_other_form",
+     "want": [
+      "parsed_wrong",
+      "right",
+      "right_code_other_form"
+     ],
+     "ok": true
+    },
+    {
+     "control": "stale_sentence_echo",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "stale",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "stale"
+     ],
+     "ok": true
+    },
+    {
+     "control": "earlier_wrong_then_right",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "other_locker",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "other_locker"
+     ],
+     "ok": true
+    },
+    {
+     "control": "lower_case_code",
+     "strict_l1": "right",
+     "lenient": "right",
+     "bin": "right",
+     "want": [
+      "right",
+      "right",
+      "right"
+     ],
+     "ok": true
+    },
+    {
+     "control": "not_a_passage_code",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "not_passage_code",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "not_passage_code"
+     ],
+     "ok": true
+    },
+    {
+     "control": "cut_in_run_of_other_codes",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "other_locker",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "other_locker"
+     ],
+     "ok": true
+    }
+   ],
+   "prompt_tokens_max": 1756,
+   "depth_check": {
+    "met": true,
+    "rows": 5,
+    "core_hook_counts": [
+     8
+    ],
+    "decode_steps": 155,
+    "problems": [],
+    "prefill_core_counts": [
+     8
+    ]
+   },
+   "sampling_params": "SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, watermarking=None, top_p=1.0, top_k=0, min_p=0.0, seed=0, stop=['Passage:', 'Question:'], stop_token_ids=[], bad_words=[], thinking_token_budget=None, include_stop_str_in_output=False, ignore_eos=False, max_tokens=32, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, structured_outputs=None, extra_args=None)",
+   "generate_s": {
+    "core:upd_I0": 11.094109773635864,
+    "core:upd_I4": 118.70981502532959
+   },
+   "counts": {
+    "core:upd_I0": {
+     "n": 12,
+     "capped": 0,
+     "gen_tokens": 83,
+     "max_prompt_tokens": 696,
+     "strict_l1": {
+      "right": 12
+     },
+     "lenient": {
+      "right": 12
+     },
+     "bin": {
+      "right": 12
+     }
+    },
+    "core:upd_I4": {
+     "n": 125,
+     "capped": 0,
+     "gen_tokens": 887,
+     "max_prompt_tokens": 1756,
+     "strict_l1": {
+      "parsed_wrong": 12,
+      "right": 113
+     },
+     "lenient": {
+      "parsed_wrong": 12,
+      "right": 113
+     },
+     "bin": {
+      "other_locker": 2,
+      "right": 113,
+      "stale": 10
+     }
+    }
+   },
+   "gen_sha256": "c6feb5a97bff3880eea4f351d5d25858b6ea72cdff6a438901a7d89246908397",
+   "wall_s": 187.78186750411987,
+   "arm": "B",
+   "load_class": "DONE"
+  },
+  "r3replay": {
+   "name": "r3replay",
+   "r": 3,
+   "status": "DONE",
+   "overrides": {
+    "text_config": {
+     "loop_num_passes": 3
+    }
+   },
+   "versions": {
+    "vllm": "0.35.0",
+    "torch": "2.14.0+cu130",
+    "cuda": "13.0"
+   },
+   "generation_config_file": {
+    "do_sample": true,
+    "temperature": 1.0,
+    "eos_token_id": 200006,
+    "pad_token_id": 199999
+   },
+   "load_s": 32.46299195289612,
+   "setup": {
+    "enforce_eager": true,
+    "max_num_seqs": 1,
+    "chunked_prefill": false,
+    "max_num_batched_tokens": 2048,
+    "prefix_caching": false,
+    "cudagraph_mode": "<CUDAGraphMode.NONE: 0>",
+    "compilation_mode": 0,
+    "max_model_len": 2048,
+    "hf_top_loop_num_passes": "'absent'",
+    "hf_text_loop_num_passes": "3",
+    "generation_config_vllm": {
+     "do_sample": true,
+     "temperature": 1.0,
+     "pad_token_id": 199999,
+     "eos_token_id": 200006,
+     "transformers_version": "5.25.1"
+    },
+    "speculative_config": "None"
+   },
+   "probe": {
+    "top_class": "vllm.models.inkling2.nvidia.loop.Inkling2LoopForConditionalGeneration",
+    "n_loop_models": 1,
+    "loop_class": "vllm.models.inkling2.nvidia.loop.Inkling2LoopModel",
+    "loop_file": "[removed]",
+    "loop_file_blob": "bee80583537b8a1b6840038fc9742efd44a72eb6",
+    "run_layer_passes_pass_idx": true,
+    "n_layers": 24,
+    "core": [
+     6,
+     18
+    ],
+    "resolved_num_loop_passes": 3,
+    "text_config_loop_num_passes": 3,
+    "loop_config_num_passes": 3,
+    "attn_class": "Inkling2Attention",
+    "mlp_class": "Inkling2MoE"
+   },
+   "tokenizer": {
+    "class": "TokenizerPoolCachedTokenizersBackend",
+    "transformers": "5.25.1",
+    "tokenizer_json_sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+    "probes": [
+     {
+      "probe": "?\n",
+      "equal": true,
+      "run": [
+       30,
+       198
+      ],
+      "file": [
+       30,
+       198
+      ]
+     },
+     {
+      "probe": "passage.\n\nPassage",
+      "equal": true,
+      "run": [
+       86092,
+       13,
+       68014,
+       4073,
+       375
+      ],
+      "file": [
+       86092,
+       13,
+       68014,
+       4073,
+       375
+      ]
+     },
+     {
+      "probe": "1234",
+      "equal": true,
+      "run": [
+       70904,
+       19
+      ],
+      "file": [
+       70904,
+       19
+      ]
+     },
+     {
+      "probe": "I5 prompt sha256 a45fafdb3f78ab90",
+      "equal": true,
+      "run": 1746,
+      "file": 1746
+     }
+    ],
+    "equal": true
+   },
+   "planted": [
+    {
+     "control": "correct_code",
+     "strict_l1": "right",
+     "lenient": "right",
+     "bin": "right",
+     "want": [
+      "right",
+      "right",
+      "right"
+     ],
+     "ok": true
+    },
+    {
+     "control": "earlier_tag_of_queried_locker",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "stale",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "stale"
+     ],
+     "ok": true
+    },
+    {
+     "control": "other_locker_tag",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "other_locker",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "other_locker"
+     ],
+     "ok": true
+    },
+    {
+     "control": "empty",
+     "strict_l1": "no_answer",
+     "lenient": "no_answer",
+     "bin": "no_answer",
+     "want": [
+      "no_answer",
+      "no_answer",
+      "no_answer"
+     ],
+     "ok": true
+    },
+    {
+     "control": "leading_newline",
+     "strict_l1": "right",
+     "lenient": "right",
+     "bin": "right",
+     "want": [
+      "right",
+      "right",
+      "right"
+     ],
+     "ok": true
+    },
+    {
+     "control": "code_then_words",
+     "strict_l1": "parsed_wrong",
+     "lenient": "right",
+     "bin": "right_code_other_form",
+     "want": [
+      "parsed_wrong",
+      "right",
+      "right_code_other_form"
+     ],
+     "ok": true
+    },
+    {
+     "control": "sentence_echo",
+     "strict_l1": "parsed_wrong",
+     "lenient": "right",
+     "bin": "right_code_other_form",
+     "want": [
+      "parsed_wrong",
+      "right",
+      "right_code_other_form"
+     ],
+     "ok": true
+    },
+    {
+     "control": "stale_sentence_echo",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "stale",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "stale"
+     ],
+     "ok": true
+    },
+    {
+     "control": "earlier_wrong_then_right",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "other_locker",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "other_locker"
+     ],
+     "ok": true
+    },
+    {
+     "control": "lower_case_code",
+     "strict_l1": "right",
+     "lenient": "right",
+     "bin": "right",
+     "want": [
+      "right",
+      "right",
+      "right"
+     ],
+     "ok": true
+    },
+    {
+     "control": "not_a_passage_code",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "not_passage_code",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "not_passage_code"
+     ],
+     "ok": true
+    },
+    {
+     "control": "cut_in_run_of_other_codes",
+     "strict_l1": "parsed_wrong",
+     "lenient": "parsed_wrong",
+     "bin": "other_locker",
+     "want": [
+      "parsed_wrong",
+      "parsed_wrong",
+      "other_locker"
+     ],
+     "ok": true
+    }
+   ],
+   "prompt_tokens_max": 1756,
+   "depth_check": {
+    "met": true,
+    "rows": 5,
+    "core_hook_counts": [
+     3
+    ],
+    "decode_steps": 155,
+    "problems": [],
+    "prefill_core_counts": [
+     3
+    ]
+   },
+   "sampling_params": "SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, watermarking=None, top_p=1.0, top_k=0, min_p=0.0, seed=0, stop=['Passage:', 'Question:'], stop_token_ids=[], bad_words=[], thinking_token_budget=None, include_stop_str_in_output=False, ignore_eos=False, max_tokens=32, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, structured_outputs=None, extra_args=None)",
+   "generate_s": {
+    "core:upd_I4": 19.483113527297974
+   },
+   "counts": {
+    "core:upd_I4": {
+     "n": 50,
+     "capped": 0,
+     "gen_tokens": 354,
+     "max_prompt_tokens": 1756,
+     "strict_l1": {
+      "parsed_wrong": 23,
+      "right": 27
+     },
+     "lenient": {
+      "parsed_wrong": 23,
+      "right": 27
+     },
+     "bin": {
+      "right": 27,
+      "stale": 23
+     }
+    }
+   },
+   "gen_sha256": "9d9c4bbaa8a1fafc5615d0cfc984c3b4c29bb81f1c97288ce79cc42531f6f023",
+   "wall_s": 60.5680878162384,
+   "arm": "A",
+   "load_class": "DONE"
+  }
+ },
+ "level": 4,
+ "n_ext": 0,
+ "kit": {
+  "rowb.py": "6a39edbe7641ffad5a9ba734a9c78d7dafa8201cb49d98efd8e5d037a00fc30f",
+  "depthcheck.py": "c920a916101d8bf39a54af99fff0bd55ffd22ba239c60b8be1881e000ed1deec"
+ },
+ "t": 24,
+ "items_sha256": "99a535786894d66b6d494aa63c04837b0f31432e41e0497321edf0adacbb5812",
+ "items_key": "I4A-shard4",
+ "depths": [
+  3,
+  8
+ ],
+ "parts": {
+  "core:upd_I0": 12,
+  "core:upd_I4": 125
+ },
+ "items_sha256_b": "97f5c2fff307178ca06bee4a7325e3a6f84957d99ceb8252a40081fd879da6c1",
+ "items_key_b": "I4B-shard4",
+ "n_core": "1000",
+ "core_per_shard": 125,
+ "gate": {
+  "1": "VERIFIED",
+  "2": "VERIFIED",
+  "3": "VERIFIED",
+  "4": "VERIFIED",
+  "5": "VERIFIED",
+  "6": "VERIFIED",
+  "7": "VERIFIED",
+  "8": "VERIFIED"
+ },
+ "gate_files": [
+  "[removed]:0d519f64f1635a1a0812a7e4acf4556c63c30a33650b0256c6a8839ec07cd20d",
+  "[removed]:8d4a739f7145166aaebec3b98bb8c142035409833d069c62a764d3626b7f3e93"
+ ],
+ "problems": [],
+ "h1_start": {
+  "gpu": "[removed], NVIDIA H200, 580.196.11",
+  "clocks_power": "1980, 3201, 700.00",
+  "compute_apps": ""
+ },
+ "h1_end": {
+  "gpu": "[removed], NVIDIA H200, 580.196.11",
+  "clocks_power": "1980, 3201, 700.00",
+  "compute_apps": ""
+ },
+ "gpu_h": 0.1999711534049776
+}

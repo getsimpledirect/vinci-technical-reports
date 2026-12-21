@@ -1,0 +1,5 @@
+condition,n,correct,stale,other_locker,wrong_matching_final
+A3,1000,551,449,0,0
+A8,1000,695,305,0,0
+B3,1000,706,197,97,96
+B8,1000,918,70,12,12

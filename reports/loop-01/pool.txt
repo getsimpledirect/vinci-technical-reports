@@ -1,0 +1,24 @@
+ACC A3 CORE 551/1000 raw 0.5510 a' 0.5211 I0 100/100 positions 1-12: 0/0, 13-24: 0/0, 25-36: 0/0, 37-48: 0/0, 49-60: 0/0, 61-72: 2/6, 73-84: 54/85, 85-96: 495/909
+ACC A8 CORE 695/1000 raw 0.6950 a' 0.6747 I0 100/100 positions 1-12: 0/0, 13-24: 0/0, 25-36: 0/0, 37-48: 0/0, 49-60: 0/0, 61-72: 3/6, 73-84: 54/85, 85-96: 638/909
+ACC B3 CORE 706/1000 raw 0.7060 a' 0.6864 I0 100/100 positions 1-12: 0/0, 13-24: 0/0, 25-36: 0/0, 37-48: 0/0, 49-60: 0/0, 61-72: 3/6, 73-84: 39/85, 85-96: 664/909
+ACC B8 CORE 918/1000 raw 0.9180 a' 0.9125 I0 100/100 positions 1-12: 0/0, 13-24: 0/0, 25-36: 0/0, 37-48: 0/0, 49-60: 0/0, 61-72: 4/6, 73-84: 59/85, 85-96: 855/909
+REPLAY T6 n=400 replay vs A3: both=201 arm1_only=0 arm2_only=0 neither=199 delta=+0.0000 tango95=[-0.0095, +0.0095] tango99=[-0.0163, +0.0163] newcombe10_95=[-0.0049, +0.0049] mcnemar_p_diff_from_0=1 share_of_arm2_right_lost=0.0000 outputs_changed=0
+BIN r=3 arm B distance 0 lines: n=193 A 0.6114 B 1.0000 B-A +0.3886 (description; mixes distance with line position)
+BIN r=3 arm B distance 1-4 lines: n=428 A 0.5234 B 0.7056 B-A +0.1822 (description; mixes distance with line position)
+BIN r=3 arm B distance 5-11 lines: n=288 A 0.5312 B 0.5868 B-A +0.0556 (description; mixes distance with line position)
+BIN r=3 arm B distance 12+ lines: n=91 A 0.6154 B 0.4615 B-A -0.1538 (description; mixes distance with line position)
+BIN r=8 arm B distance 0 lines: n=193 A 0.8394 B 1.0000 B-A +0.1606 (description; mixes distance with line position)
+BIN r=8 arm B distance 1-4 lines: n=428 A 0.6612 B 0.9486 B-A +0.2874 (description; mixes distance with line position)
+BIN r=8 arm B distance 5-11 lines: n=288 A 0.6701 B 0.8889 B-A +0.2188 (description; mixes distance with line position)
+BIN r=8 arm B distance 12+ lines: n=91 A 0.6264 B 0.6923 B-A +0.0659 (description; mixes distance with line position)
+WRONG A3 no_answer=0 right_code_other_form=0 stale=449 other_locker=0 not_passage_code=0
+WRONG A8 no_answer=0 right_code_other_form=0 stale=305 other_locker=0 not_passage_code=0
+WRONG B3 no_answer=0 right_code_other_form=0 stale=197 other_locker=97 not_passage_code=0
+WRONG B8 no_answer=0 right_code_other_form=0 stale=70 other_locker=12 not_passage_code=0
+LASTCODE A3: 0/449 of the wrong answers are the passage's last code (0.0000)
+LASTCODE A8: 0/305 of the wrong answers are the passage's last code (0.0000)
+LASTCODE B3: 96/294 of the wrong answers are the passage's last code (0.3265)
+LASTCODE B8: 12/82 of the wrong answers are the passage's last code (0.1463)
+C1 both=431 arm1_only=275 arm2_only=120 neither=174 delta=+0.1550 tango95=[+0.1171, +0.1927] tango99=[+0.1051, +0.2045] newcombe10_95=[+0.1169, +0.1924] mcnemar_p_diff_from_0=4.133e-15 share_of_arm2_right_lost=0.2178 tango98.33=[+0.1086, +0.2010]
+C2 both=675 arm1_only=243 arm2_only=20 neither=62 delta=+0.2230 tango95=[+0.1950, +0.2523] tango99=[+0.1863, +0.2617] newcombe10_95=[+0.1944, +0.2519] mcnemar_p_diff_from_0=7.216e-50 share_of_arm2_right_lost=0.0288 tango98.33=[+0.1889, +0.2589]
+C3 n=1000 mean=+0.0680 sd=0.6632 t98.33=[+0.0177, +0.1183] boot98.33=[+0.0190, +0.1170]
