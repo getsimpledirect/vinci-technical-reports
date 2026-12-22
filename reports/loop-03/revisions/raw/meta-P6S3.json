@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 247,
+    "gen_tokens": 7904,
+    "n": 247,
+    "prompt_tokens_max": 873,
+    "prompt_tokens_median": 856,
+    "valid": 242
+  },
+  "gen_sha256": "198b8bde99a434931b8102ce865682df5e035ac2304a12f228e0e9df32ef2214",
+  "generate_s": 385.24048590660095,
+  "load_s": 27.055882215499878,
+  "name": "P6S3",
+  "r": 3,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 424.99342823028564
+}

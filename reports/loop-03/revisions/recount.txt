@@ -1,0 +1,167 @@
+Independent recount, 20 December 2026 UTC. The reviewer submitted the count before seeing the result.
+PIN render_v5.py OK
+PIN v5/items_primary_xl_v5.jsonl OK
+PIN v5/items_challenge_v5.jsonl OK
+PIN v5/items_abstention_v5.jsonl OK
+PIN v5/items_primary_xl_s3_v5.jsonl OK
+PIN v5/items_challenge_s3_v5.jsonl OK
+PIN v5/items_abstention_s3_v5.jsonl OK
+PIN key_primary_xl.jsonl OK
+PIN key_abstention.jsonl OK
+PIN key_challenge.jsonl OK
+PIN sort_s3.py OK
+PIN parser.py OK
+PIN plan_xl.json OK
+ITEMS primary_xl n=5600 parser_eq_key=5600/5600 my_solver_eq_key=5600/5600 s3_same_lines=5600/5600 by_cell_parser=A:1400/1400 B:1400/1400 C:1400/1400 D:1400/1400
+ITEMS challenge n=100 parser_eq_key=100/100 my_solver_eq_key=100/100 s3_same_lines=100/100 by_cell_parser=X:50/50 Y:50/50
+ITEMS abstention n=25 parser_eq_key=25/25 my_solver_eq_key=25/25 s3_same_lines=25/25 by_cell_parser=Z:25/25
+AUDIT cellD all: LD=0/1400=0.0000 HI=0/1400=0.0000 LS=78/1400=0.0557 A1=467/1400=0.3336 A2=467/1400=0.3336 A3=466/1400=0.3329
+AUDIT planted (all): LD_A=1400/1400 LD_B=1400/1400 HI_A=1400/1400 HI_C=1400/1400
+AUDIT planted (first200): LD_A=200/200 LD_B=200/200 HI_A=200/200 HI_C=200/200
+AUDIT result: PASS
+PLAN partitions=8 histories=1400 sizes=175,175,175,175,175,175,175,175
+LOAD P1 result=DONE_ALL stubs=0 rule_pin=True replay_ids=25
+LOAD P1R3 status=DONE class=DONE depth_met=True n=256 gen_sha_eq_meta=True finish=length:256
+KITVALID P1R3 kit=248 mine=248 EQ
+LOAD P1R5 status=DONE class=DONE depth_met=True n=256 gen_sha_eq_meta=True finish=length:256
+KITVALID P1R5 kit=248 mine=248 EQ
+LOAD P1R8 status=DONE class=DONE depth_met=True n=256 gen_sha_eq_meta=True finish=length:256
+KITVALID P1R8 kit=251 mine=251 EQ
+LOAD P1S3 status=DONE class=DONE depth_met=True n=256 gen_sha_eq_meta=True finish=length:256
+KITVALID P1S3 kit=252 mine=252 EQ
+LOAD P1X3 status=DONE class=DONE depth_met=True n=25 gen_sha_eq_meta=True finish=length:25
+KITVALID P1X3 kit=24 mine=24 EQ
+LOAD P2 result=DONE_ALL stubs=0 rule_pin=True replay_ids=25
+LOAD P2R3 status=DONE class=DONE depth_met=True n=258 gen_sha_eq_meta=True finish=length:258
+KITVALID P2R3 kit=255 mine=255 EQ
+LOAD P2R5 status=DONE class=DONE depth_met=True n=258 gen_sha_eq_meta=True finish=length:258
+KITVALID P2R5 kit=253 mine=253 EQ
+LOAD P2R8 status=DONE class=DONE depth_met=True n=258 gen_sha_eq_meta=True finish=length:258
+KITVALID P2R8 kit=253 mine=253 EQ
+LOAD P2S3 status=DONE class=DONE depth_met=True n=258 gen_sha_eq_meta=True finish=length:258
+KITVALID P2S3 kit=256 mine=256 EQ
+LOAD P2X3 status=DONE class=DONE depth_met=True n=25 gen_sha_eq_meta=True finish=length:25
+KITVALID P2X3 kit=25 mine=25 EQ
+LOAD P3 result=DONE_ALL stubs=0 rule_pin=True replay_ids=25
+LOAD P3R3 status=DONE class=DONE depth_met=True n=265 gen_sha_eq_meta=True finish=length:265
+KITVALID P3R3 kit=261 mine=261 EQ
+LOAD P3R5 status=DONE class=DONE depth_met=True n=265 gen_sha_eq_meta=True finish=length:265
+KITVALID P3R5 kit=259 mine=259 EQ
+LOAD P3R8 status=DONE class=DONE depth_met=True n=265 gen_sha_eq_meta=True finish=length:265
+KITVALID P3R8 kit=256 mine=256 EQ
+LOAD P3S3 status=DONE class=DONE depth_met=True n=265 gen_sha_eq_meta=True finish=length:265
+KITVALID P3S3 kit=261 mine=261 EQ
+LOAD P3X3 status=DONE class=DONE depth_met=True n=25 gen_sha_eq_meta=True finish=length:25
+KITVALID P3X3 kit=25 mine=25 EQ
+LOAD P4 result=DONE_ALL stubs=0 rule_pin=True replay_ids=25
+LOAD P4R3 status=DONE class=DONE depth_met=True n=268 gen_sha_eq_meta=True finish=length:268
+KITVALID P4R3 kit=265 mine=265 EQ
+LOAD P4R5 status=DONE class=DONE depth_met=True n=268 gen_sha_eq_meta=True finish=length:268
+KITVALID P4R5 kit=264 mine=264 EQ
+LOAD P4R8 status=DONE class=DONE depth_met=True n=268 gen_sha_eq_meta=True finish=length:268
+KITVALID P4R8 kit=262 mine=262 EQ
+LOAD P4S3 status=DONE class=DONE depth_met=True n=268 gen_sha_eq_meta=True finish=length:268
+KITVALID P4S3 kit=262 mine=262 EQ
+LOAD P4X3 status=DONE class=DONE depth_met=True n=25 gen_sha_eq_meta=True finish=length:25
+KITVALID P4X3 kit=25 mine=25 EQ
+LOAD P5 result=DONE_ALL stubs=0 rule_pin=True replay_ids=25
+LOAD P5R3 status=DONE class=DONE depth_met=True n=280 gen_sha_eq_meta=True finish=length:280
+KITVALID P5R3 kit=277 mine=277 EQ
+LOAD P5R5 status=DONE class=DONE depth_met=True n=280 gen_sha_eq_meta=True finish=length:280
+KITVALID P5R5 kit=277 mine=277 EQ
+LOAD P5R8 status=DONE class=DONE depth_met=True n=280 gen_sha_eq_meta=True finish=length:280
+KITVALID P5R8 kit=270 mine=270 EQ
+LOAD P5S3 status=DONE class=DONE depth_met=True n=280 gen_sha_eq_meta=True finish=length:280
+KITVALID P5S3 kit=274 mine=274 EQ
+LOAD P5X3 status=DONE class=DONE depth_met=True n=25 gen_sha_eq_meta=True finish=length:25
+KITVALID P5X3 kit=25 mine=25 EQ
+LOAD P6 result=DONE_ALL stubs=0 rule_pin=True replay_ids=25
+LOAD P6R3 status=DONE class=DONE depth_met=True n=247 gen_sha_eq_meta=True finish=length:247
+KITVALID P6R3 kit=243 mine=243 EQ
+LOAD P6R5 status=DONE class=DONE depth_met=True n=247 gen_sha_eq_meta=True finish=length:247
+KITVALID P6R5 kit=246 mine=246 EQ
+LOAD P6R8 status=DONE class=DONE depth_met=True n=247 gen_sha_eq_meta=True finish=length:247
+KITVALID P6R8 kit=238 mine=238 EQ
+LOAD P6S3 status=DONE class=DONE depth_met=True n=247 gen_sha_eq_meta=True finish=length:247
+KITVALID P6S3 kit=242 mine=242 EQ
+LOAD P6X3 status=DONE class=DONE depth_met=True n=25 gen_sha_eq_meta=True finish=length:25
+KITVALID P6X3 kit=25 mine=25 EQ
+LOAD P7 result=DONE_ALL stubs=0 rule_pin=True replay_ids=25
+LOAD P7R3 status=DONE class=DONE depth_met=True n=265 gen_sha_eq_meta=True finish=length:265
+KITVALID P7R3 kit=258 mine=258 EQ
+LOAD P7R5 status=DONE class=DONE depth_met=True n=265 gen_sha_eq_meta=True finish=length:265
+KITVALID P7R5 kit=257 mine=257 EQ
+LOAD P7R8 status=DONE class=DONE depth_met=True n=265 gen_sha_eq_meta=True finish=length:265
+KITVALID P7R8 kit=258 mine=258 EQ
+LOAD P7S3 status=DONE class=DONE depth_met=True n=265 gen_sha_eq_meta=True finish=length:265
+KITVALID P7S3 kit=263 mine=263 EQ
+LOAD P7X3 status=DONE class=DONE depth_met=True n=25 gen_sha_eq_meta=True finish=length:25
+KITVALID P7X3 kit=25 mine=25 EQ
+LOAD P8 result=DONE_ALL stubs=0 rule_pin=True replay_ids=25
+LOAD P8R3 status=DONE class=DONE depth_met=True n=286 gen_sha_eq_meta=True finish=length:286
+KITVALID P8R3 kit=280 mine=280 EQ
+LOAD P8R5 status=DONE class=DONE depth_met=True n=286 gen_sha_eq_meta=True finish=length:286
+KITVALID P8R5 kit=284 mine=284 EQ
+LOAD P8R8 status=DONE class=DONE depth_met=True n=286 gen_sha_eq_meta=True finish=length:286
+KITVALID P8R8 kit=280 mine=280 EQ
+LOAD P8S3 status=DONE class=DONE depth_met=True n=286 gen_sha_eq_meta=True finish=length:286
+KITVALID P8S3 kit=281 mine=281 EQ
+LOAD P8X3 status=DONE class=DONE depth_met=True n=25 gen_sha_eq_meta=True finish=length:25
+KITVALID P8X3 kit=25 mine=25 EQ
+EXPECTED items per arm = 2125 (primary 2000: cell D 1400 + cells A-C of first 200 histories; challenge 100; abstention 25)
+PROMPT sha mismatches over all rows: 0
+COVER R3 rows=2125 missing=0 extra=0
+COVER R5 rows=2125 missing=0 extra=0
+COVER R8 rows=2125 missing=0 extra=0
+COVER S3 rows=2125 missing=0 extra=0
+PLACEMENT primary rows not in their plan partition: 0
+S4.8 partitions dropped (unfinished/missing load): none; depth NOT MEASURED: none
+CELLD n=1400 histories
+ARM R3 cellD acc=925/1400=0.6607 wilson95=[0.6355, 0.6850] valid_cellD=1382/1400 valid_all=2087/2125=0.9821 CFA_cellD=168/1400=0.1200 invalid_cellD=18 invalid_embedding_value_src=0 at_32_tokens=2125/2125 flags=none beside: LS=.0557 A1=.3336 A2=.3336 A3=.3329
+ARM R5 cellD acc=936/1400=0.6686 wilson95=[0.6435, 0.6927] valid_cellD=1380/1400 valid_all=2088/2125=0.9826 CFA_cellD=122/1400=0.0871 invalid_cellD=20 invalid_embedding_value_src=0 at_32_tokens=2125/2125 flags=none beside: LS=.0557 A1=.3336 A2=.3336 A3=.3329
+ARM R8 cellD acc=904/1400=0.6457 wilson95=[0.6203, 0.6703] valid_cellD=1362/1400 valid_all=2068/2125=0.9732 CFA_cellD=124/1400=0.0886 invalid_cellD=38 invalid_embedding_value_src=0 at_32_tokens=2125/2125 flags=none beside: LS=.0557 A1=.3336 A2=.3336 A3=.3329
+ARM S3 cellD acc=941/1400=0.6721 wilson95=[0.6471, 0.6962] valid_cellD=1380/1400 valid_all=2091/2125=0.9840 CFA_cellD=121/1400=0.0864 invalid_cellD=20 invalid_embedding_value_src=0 at_32_tokens=2125/2125 flags=none beside: LS=.0557 A1=.3336 A2=.3336 A3=.3329
+CONTRAST C1 R5-R3 n=1400 only_R5=91 only_R3=80 delta=+0.0079 boot99=[-0.0157, +0.0321] word=not resolved
+CONTRAST C2 R8-R3 n=1400 only_R8=100 only_R3=121 delta=-0.0150 boot99=[-0.0429, +0.0121] word=not resolved
+CONTRAST C3 R5-S3 n=1400 only_R5=143 only_S3=148 delta=-0.0036 boot99=[-0.0343, +0.0279] word=not resolved
+CONTRAST C4 R8-S3 n=1400 only_R8=127 only_S3=164 delta=-0.0264 boot99=[-0.0586, +0.0057] word=not resolved
+CONTRAST C5 S3-R3 n=1400 only_S3=141 only_R3=125 delta=+0.0114 boot99=[-0.0186, +0.0414] word=not resolved
+CFA_PAIRED R5-R3 delta=-0.0329 boot99=[-0.0514, -0.0150] boot95=[-0.0471, -0.0186]
+CFA_PAIRED R5-S3 delta=+0.0007 boot99=[-0.0214, +0.0229] boot95=[-0.0157, +0.0171]
+CFA_PAIRED R8-R3 delta=-0.0314 boot99=[-0.0507, -0.0121] boot95=[-0.0464, -0.0171]
+CFA_PAIRED R8-S3 delta=+0.0021 boot99=[-0.0186, +0.0243] boot95=[-0.0143, +0.0186]
+CFA_PAIRED S3-R3 delta=-0.0336 boot99=[-0.0571, -0.0107] boot95=[-0.0507, -0.0164]
+CFA_GATE R5 CFA 122 vs R3 168 (not above) and S3 121 (above): gate FAIL; R8 CFA 124 vs R3 168 (not above) and S3 121 (above): gate FAIL
+DECISION DEFAULT: carry R3 (qualifying depth arms: none)
+DEFAULT_READ C1: depth not shown to help
+DEFAULT_READ C2: depth not shown to help
+INFO cellA first200 R3 acc=94/200
+INFO cellB first200 R3 acc=97/200
+INFO cellC first200 R3 acc=131/200
+INFO challenge R3 acc=82/100 CFA=18/100
+INFO abstention R3 acc=0/25 CFA=16/25
+INFO keyed_R205 R3 n=3 right=2 sets=challenge:Y,primary_xl:D,primary_xl:D
+INFO example_copy R3 first line '1342 [R205]': 0/2125
+INFO cellA first200 R5 acc=124/200
+INFO cellB first200 R5 acc=120/200
+INFO cellC first200 R5 acc=129/200
+INFO challenge R5 acc=87/100 CFA=13/100
+INFO abstention R5 acc=0/25 CFA=15/25
+INFO keyed_R205 R5 n=3 right=3 sets=challenge:Y,primary_xl:D,primary_xl:D
+INFO example_copy R5 first line '1342 [R205]': 0/2125
+INFO cellA first200 R8 acc=118/200
+INFO cellB first200 R8 acc=121/200
+INFO cellC first200 R8 acc=134/200
+INFO challenge R8 acc=86/100 CFA=14/100
+INFO abstention R8 acc=0/25 CFA=16/25
+INFO keyed_R205 R8 n=3 right=3 sets=challenge:Y,primary_xl:D,primary_xl:D
+INFO example_copy R8 first line '1342 [R205]': 0/2125
+INFO cellA first200 S3 acc=139/200
+INFO cellB first200 S3 acc=140/200
+INFO cellC first200 S3 acc=137/200
+INFO challenge S3 acc=87/100 CFA=13/100
+INFO abstention S3 acc=0/25 CFA=18/25
+INFO keyed_R205 S3 n=3 right=3 sets=challenge:Y,primary_xl:D,primary_xl:D
+INFO example_copy S3 first line '1342 [R205]': 0/2125
+CFA_DEF cross-check: rows where the named record's eligibility differs between rule paragraph and s5 list: 0
+T6 REPLAY X3 vs R3 n=200 cells={'D': 200} gained=0 lost=0 delta=+0.0000 boot95=[+0.0000, +0.0000] outputs_changed_text=0 first_line_changed=0

@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 256,
+    "gen_tokens": 8192,
+    "n": 256,
+    "prompt_tokens_max": 873,
+    "prompt_tokens_median": 856.0,
+    "valid": 248
+  },
+  "gen_sha256": "94eb34815dbd5a58c9c02076ea4575f58e9a387334fa8b20d0b439d9292675fa",
+  "generate_s": 411.8655614852905,
+  "load_s": 76.15766453742981,
+  "name": "P1R3",
+  "r": 3,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 501.48398900032043
+}

@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 0,
+    "gen_tokens": 4042,
+    "n": 576,
+    "prompt_tokens_max": 1545,
+    "prompt_tokens_median": 1540.0,
+    "valid": 570
+  },
+  "gen_sha256": "ec90650a52db25401bc78998c069642384a63b1849616e2d5fedd76f8a77df38",
+  "generate_s": 589.6007907390594,
+  "load_s": 31.129131317138672,
+  "name": "S1R8",
+  "r": 8,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 647.9648780822754
+}

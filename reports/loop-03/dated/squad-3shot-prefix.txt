@@ -1,0 +1,14 @@
+Read each passage and answer the question with a short span copied from the passage.
+
+Passage: Morales began work on his "indigenous autonomy" policy, which he launched in the eastern lowlands department on August 3, 2009, making Bolivia the first country in the history of South America to affirm the right of indigenous people to govern themselves. Speaking in Santa Cruz Department, the President called it "a historic day for the peasant and indigenous movement", saying that, though he might make errors, he would "never betray the fight started by our ancestors and the fight of the Bolivian people". A vote on further autonomy will take place in referendums which are expected to be held in December 2009. The issue has divided the country.
+Question: When did Morales launch his policy in the eastern lowlands?
+Answer: 2009
+
+Passage: Even though most ethnic groups prefer to communicate in their own languages, English as the official language is widely used for education, business transactions and for official purposes. English as a first language is used only by a small minority of the country's urban elite, and it is not spoken at all in some rural areas. Hausa is the most widely spoken of the 3 main languages spoken in Nigeria itself (Igbo, Hausa and Yoruba) but unlike the Yorubas and Igbos, the Hausas tend not to travel far outside Nigeria itself.[citation needed]
+Question: What are the top 3 languages in Nigeria?
+Answer: Igbo, Hausa and Yoruba
+
+Passage: Following similar conflicts over modernism, the Southern Baptist Convention adhered to conservative theology as its official position. Two new Baptist groups were formed by moderate Southern Baptists who disagreed with the direction in which the Southern Baptist Convention was heading: the Alliance of Baptists in 1987 and the Cooperative Baptist Fellowship in 1991. Members of both groups originally identified as Southern Baptist, but over time the groups "became permanent new families of Baptists."
+Question: Conservative theology was the official position of what?
+Answer: Southern Baptist Convention
+

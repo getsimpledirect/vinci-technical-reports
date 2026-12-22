@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 280,
+    "gen_tokens": 8960,
+    "n": 280,
+    "prompt_tokens_max": 873,
+    "prompt_tokens_median": 855.0,
+    "valid": 270
+  },
+  "gen_sha256": "8579c6f617e284238a4517dcecde9c4afd1449e7326c754a32d1a8f568fe37a8",
+  "generate_s": 1051.9055292606354,
+  "load_s": 30.59516954421997,
+  "name": "P5R8",
+  "r": 8,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 1110.7167966365814
+}

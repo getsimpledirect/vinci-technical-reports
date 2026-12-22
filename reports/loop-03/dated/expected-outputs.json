@@ -1,0 +1,70 @@
+{
+  "NEAREST_per_question": 0.5,
+  "Q1_R8_minus_R3": [
+    0.0888671875,
+    0.046875,
+    0.1318359375,
+    "higher"
+  ],
+  "Q2_r3": {
+    "diff": 0.013984096517685809,
+    "expected_share": 0.2624074581848094,
+    "hi": 0.08189262966333033,
+    "lo": -0.049197579584319875,
+    "n": 521,
+    "observed_share": 0.2763915547024952,
+    "word": "not resolved"
+  },
+  "Q2_r8": {
+    "diff": -0.03869047619047618,
+    "expected_share": 0.2632275132275132,
+    "hi": 0.020507473062217594,
+    "lo": -0.09547738693467336,
+    "n": 432,
+    "observed_share": 0.22453703703703703,
+    "word": "not resolved"
+  },
+  "Q3_r3_printed": {
+    "control_acc": 0.5234375,
+    "diff": 0.0390625,
+    "hi95": 0.126953125,
+    "lo95": -0.0478515625,
+    "types": {
+      "both": 32,
+      "largest_only": 64,
+      "last_only": 32
+    }
+  },
+  "Q3_r8_printed": {
+    "control_acc": 0.53125,
+    "diff": -0.0419921875,
+    "hi95": 0.048828125,
+    "lo95": -0.1328125,
+    "types": {
+      "both": 32,
+      "largest_only": 64,
+      "last_only": 32
+    }
+  },
+  "Q4_R8_minus_NEAREST": [
+    0.0732421875,
+    0.013671875,
+    0.1318359375,
+    "higher"
+  ],
+  "decision": "B depth gain above the shortcut level",
+  "floor_ceiling": {
+    "3": "ok",
+    "8": "ok"
+  },
+  "format_valid_share_approx": {
+    "3": 0.9982638888888888,
+    "8": 0.9904513888888888
+  },
+  "primary_per_question": {
+    "3": 0.484375,
+    "8": 0.5732421875
+  },
+  "replay_changed": 0,
+  "replay_n": 400
+}

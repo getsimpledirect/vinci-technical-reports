@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 265,
+    "gen_tokens": 8480,
+    "n": 265,
+    "prompt_tokens_max": 873,
+    "prompt_tokens_median": 856,
+    "valid": 261
+  },
+  "gen_sha256": "5e0430b88a7f45461c042b6243608d4b9ba5360fc7d4c7f5351f611a7710dbc0",
+  "generate_s": 460.7198078632355,
+  "load_s": 32.65082120895386,
+  "name": "P3S3",
+  "r": 3,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 505.82610154151917
+}

@@ -1,0 +1,33 @@
+{
+  "loads_table": [
+    [
+      "P7R3",
+      3,
+      "raw"
+    ],
+    [
+      "P7R5",
+      5,
+      "raw"
+    ],
+    [
+      "P7R8",
+      8,
+      "raw"
+    ],
+    [
+      "P7S3",
+      3,
+      "s3"
+    ],
+    [
+      "P7X3",
+      3,
+      "replay"
+    ]
+  ],
+  "partition": "P7",
+  "plan_sha256": "e15b90ec8d936a0218c64c50ee4f4064b0828b58f73108e7058a158be3508fb8",
+  "result": "DONE_ALL",
+  "revision": "422ff4f8301c1e26ffbc3ec999a16f4bb450e78c"
+}

@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 25,
+    "gen_tokens": 800,
+    "n": 25,
+    "prompt_tokens_max": 854,
+    "prompt_tokens_median": 850,
+    "valid": 25
+  },
+  "gen_sha256": "38cf7a31c00eaf67412b6b0e6cd7730b94f30e4f764c0b2b4e80dd1e48269594",
+  "generate_s": 42.25429606437683,
+  "load_s": 33.15460777282715,
+  "name": "P2X3",
+  "r": 3,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 88.02600479125977
+}

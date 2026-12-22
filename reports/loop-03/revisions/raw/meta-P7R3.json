@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 265,
+    "gen_tokens": 8480,
+    "n": 265,
+    "prompt_tokens_max": 872,
+    "prompt_tokens_median": 856,
+    "valid": 258
+  },
+  "gen_sha256": "7f18443c06bc0bbba66ba2a9093adf431a3617835de878eb1600de68836b1433",
+  "generate_s": 431.1580023765564,
+  "load_s": 76.21282529830933,
+  "name": "P7R3",
+  "r": 3,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 520.8621809482574
+}

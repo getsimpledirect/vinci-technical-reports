@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 280,
+    "gen_tokens": 8960,
+    "n": 280,
+    "prompt_tokens_max": 873,
+    "prompt_tokens_median": 855.0,
+    "valid": 277
+  },
+  "gen_sha256": "e9f30308cc950d5ba7a53d785e9f2de13f5fa72d09076e79766d7cb6717136c0",
+  "generate_s": 437.57800102233887,
+  "load_s": 75.68946671485901,
+  "name": "P5R3",
+  "r": 3,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 523.5295770168304
+}
