@@ -1,0 +1,413 @@
+{
+  "analysis-plan.md": {
+    "changes": [
+      [
+        1,
+        "edited",
+        "6be674b20d0bda0381d15731e484473b7600239e83863511a12a042d01afffc6"
+      ],
+      [
+        2,
+        "omitted",
+        "ad32c258e4cf8acf61e8dda01cfebdeeb32919f651a2b030e8932d27675e7645"
+      ],
+      [
+        3,
+        "omitted",
+        "5c1bb73cc89f26d2f682ee61b3540c60e6bbf9e44be1cffc560ba3842dd0ff1c"
+      ],
+      [
+        4,
+        "edited",
+        "a8b06720df443970c2e01ae3a6c6839dbfecf66246a4145637cb7f99c524c5a0"
+      ],
+      [
+        7,
+        "edited",
+        "3aa438cddc4fad69a3d682985287d53587d683fc9c1d5c1b15c6627888a60472"
+      ],
+      [
+        8,
+        "edited",
+        "88ff564f4e5e69be676aadc33f46b84b925fb15a505637aed50a5a6530727d01"
+      ],
+      [
+        9,
+        "edited",
+        "dd9e3613543d2572d960b18f94f8b17dda1ec7b99f0c3ecc610eaad2a88c9097"
+      ],
+      [
+        10,
+        "edited",
+        "d17b8a0bfd1c3b2c42e2408b1a9b3f0545698d15bc942ed707668b8c8d461159"
+      ],
+      [
+        11,
+        "edited",
+        "ece43a458bcc44ec295a2cae669d1c4c47e650387f12ce64e6ce97d7f0066b1a"
+      ],
+      [
+        12,
+        "edited",
+        "277df5de6e31b26936e28a24c4808e0bed97d588f4f47f7129ed141bb1df0e83"
+      ],
+      [
+        13,
+        "edited",
+        "c452f337a1ea564ecc72c67328c742a47a5e15cbe13c9daa82370aee798fa0b2"
+      ],
+      [
+        14,
+        "edited",
+        "b02e99a40186ec3acac19e2370876da7b92831bf13039a086c3d34ce2a28f114"
+      ],
+      [
+        15,
+        "edited",
+        "1b0efc45f8de17846eb9adae43da50638247877b5e5f596a65eb8d748fa63cfe"
+      ],
+      [
+        16,
+        "edited",
+        "8979b5e292aeb325d1e4f9f4ebcca1e6f79762611558edc9ff17762fe759ba0a"
+      ],
+      [
+        17,
+        "edited",
+        "329d9ca7345adac9f57f7f830b360c1d8006546fd9c64968bbbbdd0cfdb1e6c5"
+      ],
+      [
+        18,
+        "edited",
+        "ed1a8f7202c5e19d3f322b0f4e0476fe7ea27dff6cefaf0d23bae452c080d484"
+      ],
+      [
+        19,
+        "edited",
+        "7be03858617e1c15a049054e7f59312a4b1b0771bb795e4f08b4d7010673a583"
+      ],
+      [
+        23,
+        "edited",
+        "8a37a8705e892fded5ecd0a370063fa7da29b82c1cf3e13c033cd9d9282784f7"
+      ],
+      [
+        69,
+        "edited",
+        "750d14e48ff6cacc9b045a2eba0ad4a017861d09601da2da48e8fc02d93b7d4c"
+      ],
+      [
+        76,
+        "edited",
+        "98859eef54a6b71717254c992bec4368702595f54cd8386165d8df3cde358fd7"
+      ],
+      [
+        94,
+        "omitted",
+        "198194ed399db32738e10b95a335db838e4036ab8c88ca41ce09f2489dbdace2"
+      ],
+      [
+        95,
+        "omitted",
+        "6810fc2e53984ba01139e52015fb48fd80d83a23910092eef083e7acd0cd045e"
+      ],
+      [
+        96,
+        "omitted",
+        "bd92c2cc805ceb13e8527db5e6ab2d0f13c64e83414c3ae52b088037dd6b3d72"
+      ]
+    ],
+    "date_utc": "2026-12-20",
+    "original": "8e41ea25f595db0a60d97e6f27993c80450057c64fa6f4dc52724ffc24fedd6b",
+    "published": "05500ebb112ba659942fa08d3cb8748e59ab0a07a3834bea3e28f9e948789097"
+  },
+  "expected-outputs.json": {
+    "changes": {
+      "edited fields": [],
+      "serialization": "sorted fields and indentation"
+    },
+    "date_utc": "2026-12-20",
+    "original": "b23cd66cdb3a9d25631d8d1be18eb5f6a3cf1b7493306009d2e6552ce768a3ee",
+    "published": "99204b5790edfc540c3f8ea961f68e41b8a135860aa35e114ded8e61559b6d2f"
+  },
+  "generation.py": {
+    "changes": [
+      [
+        11,
+        "edited",
+        "9d7cbb408891f85f4c1ddd11d51e2177a804a0891d1c6a18381e983133cfcea8"
+      ],
+      [
+        120,
+        "edited",
+        "24c37076d8cde11f83a08d02f589b5d627fb4e0c2a21002b7011047e286fc348"
+      ],
+      [
+        134,
+        "edited",
+        "37da2d7decf16e6919a4b017b33948dbdb3ebb2677d5f56b7964a16da4d3dbae"
+      ]
+    ],
+    "date_utc": "2026-12-19",
+    "original": "73c163eb54afc7030bb6aa3b9494b16daa4b557a7e391b3dc1a213cf9cdc6b49",
+    "published": "c9f9a106415a2705864b0119dc723638e3f3f26495a79894e73c9c243dea0aa3"
+  },
+  "grade.py": {
+    "changes": [
+      [
+        1,
+        "edited",
+        "9f00050e4b229a20b938d0e80024a82e18155cc5d62537676b060bdc22a12043"
+      ],
+      [
+        5,
+        "edited",
+        "9cf8b4ab2334d9b9b2977513094acc22bc24201dec42e0faa471e73f6cda7b79"
+      ]
+    ],
+    "date_utc": "2026-12-20",
+    "original": "0ae14a6c8fc7f4abbdd17ccaf8072c25b6e7e4c524418e5af6b130be8161eb22",
+    "published": "5b1180d770f41617bd2b4e890a4018756dd2cb27f44db10d0cf7286d52f73f78"
+  },
+  "raw/gen-S1R3.jsonl": {
+    "changes": {
+      "set": "all 576 rows replaced with study name"
+    },
+    "date_utc": "2026-12-20",
+    "original": "2a160e079f400451a62c49982d798b4b40488ab20035912e2e65ed365adfcd3a",
+    "published": "18ca2d7f2370b3609eb0c275051ff29a34ba92dc7aae5b35c6bd7c89c6cff017"
+  },
+  "raw/gen-S1R8.jsonl": {
+    "changes": {
+      "set": "all 576 rows replaced with study name"
+    },
+    "date_utc": "2026-12-20",
+    "original": "ec90650a52db25401bc78998c069642384a63b1849616e2d5fedd76f8a77df38",
+    "published": "355f8721458cffb4372a1291030004a5abc37ce82947bd6f4579d49e2ff8e48f"
+  },
+  "raw/gen-S1X3.jsonl": {
+    "changes": {
+      "set": "all 200 rows replaced with study name"
+    },
+    "date_utc": "2026-12-20",
+    "original": "9d3457b2336c517b93a10119db756e11899f28dac66d4373071cc7e19f6e4859",
+    "published": "ce84a5203ff652128f807774b3e672d0f3250401cec3d6c96c6fedb5e53c047c"
+  },
+  "raw/gen-S2R3.jsonl": {
+    "changes": {
+      "set": "all 576 rows replaced with study name"
+    },
+    "date_utc": "2026-12-20",
+    "original": "a3f3992fd151a8f014f96a7d48ec60c372066a08ed6837fa70f1eafcac0510d6",
+    "published": "26f215e4536cc0a6fe723e79efa19c4675b4aee02365aec63fb5d078b98848b8"
+  },
+  "raw/gen-S2R8.jsonl": {
+    "changes": {
+      "set": "all 576 rows replaced with study name"
+    },
+    "date_utc": "2026-12-20",
+    "original": "1ac47eded63a80bba72761ea72a803d3954801eb5948bb0e4a8681426ad44185",
+    "published": "96046287554d086c8992bffe964b1c1ed39f997b5b31a23e6173c2ed2643bb9e"
+  },
+  "raw/gen-S2X3.jsonl": {
+    "changes": {
+      "set": "all 200 rows replaced with study name"
+    },
+    "date_utc": "2026-12-20",
+    "original": "ebfd8bd8fda68d93fea5f6c08a743aac2de08b31056a6fb37dd9b2c2549b0056",
+    "published": "50f4e682105c5ff0cdb58f901f65f0bb8c6dcedd2a3f8fd82b8cc1faaff2dd1b"
+  },
+  "raw/meta-S1R3.json": {
+    "changes": {
+      "omitted fields": [
+        "depth_check",
+        "generation_config_file",
+        "memory",
+        "overrides",
+        "peak_mib",
+        "planted",
+        "probe",
+        "prompt_tokens_max",
+        "sampling_params",
+        "setup",
+        "tokenizer"
+      ]
+    },
+    "date_utc": "2026-12-20",
+    "original": "f4156140adb5d5cd714656b6fba33a47d535573afe0a206ddb2f73bb9f1b46b2",
+    "published": "cb91a65a5bc34b6a3cf7406a0c21eed51354abaf033efa0914a85427ca7c9b2c"
+  },
+  "raw/meta-S1R8.json": {
+    "changes": {
+      "omitted fields": [
+        "depth_check",
+        "generation_config_file",
+        "memory",
+        "overrides",
+        "peak_mib",
+        "planted",
+        "probe",
+        "prompt_tokens_max",
+        "sampling_params",
+        "setup",
+        "tokenizer"
+      ]
+    },
+    "date_utc": "2026-12-20",
+    "original": "cfe79a11132b4a16b74989b3d05529d8359be68492fa3bc1a4f0177979fa861c",
+    "published": "557f75d2bbcd4705ec3214e0ef2f3be3eba301c8b6206b972154cf4c895d866d"
+  },
+  "raw/meta-S1X3.json": {
+    "changes": {
+      "omitted fields": [
+        "depth_check",
+        "generation_config_file",
+        "memory",
+        "overrides",
+        "peak_mib",
+        "planted",
+        "probe",
+        "prompt_tokens_max",
+        "sampling_params",
+        "setup",
+        "tokenizer"
+      ]
+    },
+    "date_utc": "2026-12-20",
+    "original": "492d779e57c54b30db648dae284aad9a19ca0bec284ef425aa712706b7d40eb4",
+    "published": "d5a84292d39a57b44420c828d97da3493f794ff602326ab9b3996fc9cdd77f13"
+  },
+  "raw/meta-S2R3.json": {
+    "changes": {
+      "omitted fields": [
+        "depth_check",
+        "generation_config_file",
+        "memory",
+        "overrides",
+        "peak_mib",
+        "planted",
+        "probe",
+        "prompt_tokens_max",
+        "sampling_params",
+        "setup",
+        "tokenizer"
+      ]
+    },
+    "date_utc": "2026-12-20",
+    "original": "8c66e7ef706e13561f7e9da15badd7a7b0856585c706c3a6cebfbc652453d907",
+    "published": "f79708b140eac09e5664fc328f5a3fff5e2dcbd6e8462d7755b7d6f41f7a17e4"
+  },
+  "raw/meta-S2R8.json": {
+    "changes": {
+      "omitted fields": [
+        "depth_check",
+        "generation_config_file",
+        "memory",
+        "overrides",
+        "peak_mib",
+        "planted",
+        "probe",
+        "prompt_tokens_max",
+        "sampling_params",
+        "setup",
+        "tokenizer"
+      ]
+    },
+    "date_utc": "2026-12-20",
+    "original": "0789eccc3daf9cb22c535803e397272b71e07a03ba5050c79acf04c5e9d0ca86",
+    "published": "e9a883b7aad87fefda2e2f3b291054df8b97b95e6fc78415fcfd9e7492b0b5b3"
+  },
+  "raw/meta-S2X3.json": {
+    "changes": {
+      "omitted fields": [
+        "depth_check",
+        "generation_config_file",
+        "memory",
+        "overrides",
+        "peak_mib",
+        "planted",
+        "probe",
+        "prompt_tokens_max",
+        "sampling_params",
+        "setup",
+        "tokenizer"
+      ]
+    },
+    "date_utc": "2026-12-20",
+    "original": "4b6ceb474c4cbdc8512a0658bf8792e8f595a354a332e2cd187f045c5cae4fc5",
+    "published": "fb5bd0de7af33c08917a07a70052c6ae0ecab2197c1e49e981a9fd5eb08c0582"
+  },
+  "raw/s1/results.json": {
+    "changes": {
+      "omitted fields": [
+        "ev153",
+        "gate",
+        "gate_files",
+        "gpu_h",
+        "h1_end",
+        "h1_start",
+        "job_token",
+        "kit",
+        "loads",
+        "model",
+        "outdir",
+        "pins",
+        "replay"
+      ]
+    },
+    "date_utc": "2026-12-20",
+    "original": "bb4a55ebab3555c9dfc412fd99083b6f2f1cce103a3fd3d30ea161e507628119",
+    "published": "0ca0a5ea278d1c2c4172375c93e9b35bbe09894ed714f1d5cb8bd8fd266cc4db"
+  },
+  "raw/s2/results.json": {
+    "changes": {
+      "omitted fields": [
+        "ev153",
+        "gate",
+        "gate_files",
+        "gpu_h",
+        "h1_end",
+        "h1_start",
+        "job_token",
+        "kit",
+        "loads",
+        "model",
+        "outdir",
+        "pins",
+        "replay"
+      ]
+    },
+    "date_utc": "2026-12-20",
+    "original": "81ca3d31c636f0d8545aa3da21ac8d096a3b9bf98b5733cc030620800f6360ca",
+    "published": "e2da81d9008094f5dbba27ad993981bb719bb9dc54d629c61d09b9e627005cd7"
+  },
+  "recount.txt": {
+    "changes": [
+      [
+        1,
+        "edited",
+        "21e1383308c4f72e015783321b22618e1569bc315247b7f33c37bc3c138038e8"
+      ]
+    ],
+    "date_utc": "2026-12-20",
+    "original": "da8765b31e1bc48156629a1b625e3f45a4d7bf3e48a48bf07d5b7a4017fa1c0b",
+    "published": "7fae0522e899c51601dd29d4418f6f02b7443cb8ca3d1c44997a4e48d0430f41"
+  },
+  "scorers.py": {
+    "changes": [
+      [
+        19,
+        "edited",
+        "d9ecb4bf54a1d15ab81f267049363a022ef6353dfadfd516d6e1da210fac48a1"
+      ],
+      [
+        42,
+        "edited",
+        "138f2d613e148a10e3f2c1ed35fc415d95aadcde6fc48ded1fcf9f0e5e21fc11"
+      ]
+    ],
+    "date_utc": "2026-12-19",
+    "original": "5361453dd6c5a432e841455b3e7ccabf398125f8d1ef3da3f07e1d7363901790",
+    "published": "281c78ad5f92a2983868f354632b5d1f3aee642c11aa5ed3936cb155e74d151e"
+  }
+}

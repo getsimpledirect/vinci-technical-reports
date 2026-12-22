@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 25,
+    "gen_tokens": 800,
+    "n": 25,
+    "prompt_tokens_max": 856,
+    "prompt_tokens_median": 847,
+    "valid": 25
+  },
+  "gen_sha256": "d151edeb5bbe1fe0c3d745e775d9e06b923b5969c0f5c4d19ce928fbcca4811e",
+  "generate_s": 42.92161297798157,
+  "load_s": 32.816256046295166,
+  "name": "P6X3",
+  "r": 3,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 88.01920437812805
+}

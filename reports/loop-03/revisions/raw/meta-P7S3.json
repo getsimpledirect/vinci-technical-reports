@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 265,
+    "gen_tokens": 8480,
+    "n": 265,
+    "prompt_tokens_max": 872,
+    "prompt_tokens_median": 856,
+    "valid": 263
+  },
+  "gen_sha256": "2040bcc27313a602bafe644c37c2d31f2b7e18b90b9150aa4eddbf08e8e51d70",
+  "generate_s": 418.93795228004456,
+  "load_s": 32.363521337509155,
+  "name": "P7S3",
+  "r": 3,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 464.0574870109558
+}

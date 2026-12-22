@@ -1,0 +1,23 @@
+{
+  "loads_table": [
+    [
+      "S1R3",
+      3,
+      "R3"
+    ],
+    [
+      "S1R8",
+      8,
+      "R8"
+    ],
+    [
+      "S1X3",
+      3,
+      "X3"
+    ]
+  ],
+  "plan_sha256": "50a2609877333783c88c069bf65f6dde24d233f23941cc3dcf3ad1501ba5790f",
+  "result": "DONE_ALL",
+  "revision": "422ff4f8301c1e26ffbc3ec999a16f4bb450e78c",
+  "shard": 1
+}

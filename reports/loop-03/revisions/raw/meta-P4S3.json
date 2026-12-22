@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 268,
+    "gen_tokens": 8576,
+    "n": 268,
+    "prompt_tokens_max": 874,
+    "prompt_tokens_median": 856.0,
+    "valid": 262
+  },
+  "gen_sha256": "3886e3601a66e01dbf7f51c6dc84e4577d828f389c14df47be6e37793160eed2",
+  "generate_s": 411.6605079174042,
+  "load_s": 30.899378776550293,
+  "name": "P4S3",
+  "r": 3,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 455.2074656486511
+}

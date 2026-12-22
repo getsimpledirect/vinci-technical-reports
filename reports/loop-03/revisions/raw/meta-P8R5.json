@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 286,
+    "gen_tokens": 9152,
+    "n": 286,
+    "prompt_tokens_max": 875,
+    "prompt_tokens_median": 856.0,
+    "valid": 284
+  },
+  "gen_sha256": "2faf85f8112f99380e4a6280a89755eb202225bc04e000a946e355071c11fe11",
+  "generate_s": 690.2036273479462,
+  "load_s": 32.06410360336304,
+  "name": "P8R5",
+  "r": 5,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 741.1695959568024
+}

@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 247,
+    "gen_tokens": 7904,
+    "n": 247,
+    "prompt_tokens_max": 873,
+    "prompt_tokens_median": 856,
+    "valid": 238
+  },
+  "gen_sha256": "f557ad628fc2f595b1e02d0171330e461a9a0e424e5fac75530a40b72998f016",
+  "generate_s": 909.2441072463989,
+  "load_s": 33.11369848251343,
+  "name": "P6R8",
+  "r": 8,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 969.3593747615814
+}

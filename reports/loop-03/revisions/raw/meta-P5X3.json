@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 25,
+    "gen_tokens": 800,
+    "n": 25,
+    "prompt_tokens_max": 854,
+    "prompt_tokens_median": 847,
+    "valid": 25
+  },
+  "gen_sha256": "ac435dd3be3e5f56c62a62af9295460a33e28dcb94e49493b61beeb4636ecb50",
+  "generate_s": 40.521080493927,
+  "load_s": 32.564093351364136,
+  "name": "P5X3",
+  "r": 3,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 85.26456499099731
+}

@@ -1,0 +1,413 @@
+{
+  "arms": {
+    "R3": {
+      "R205_keyed": [
+        [
+          "7b39772ac76db311",
+          1
+        ],
+        [
+          "f887fb0ab82513cf",
+          0
+        ],
+        [
+          "ab6c17c2a434e0af",
+          1
+        ]
+      ],
+      "abstention_CFA": 0.64,
+      "abstention_acc": 0.0,
+      "at_32": 2125,
+      "cellD_CFA": 0.12,
+      "cellD_acc": 0.6607142857142857,
+      "cellD_invalid": 18,
+      "cellD_invalid_embedding_value_src": 0,
+      "cells_AC_first200": {
+        "A": 0.47,
+        "B": 0.485,
+        "C": 0.655,
+        "D": 0.655
+      },
+      "challenge_acc": 0.82,
+      "flag": "ok",
+      "valid_share": 0.9821176470588235
+    },
+    "R5": {
+      "R205_keyed": [
+        [
+          "7b39772ac76db311",
+          1
+        ],
+        [
+          "f887fb0ab82513cf",
+          1
+        ],
+        [
+          "ab6c17c2a434e0af",
+          1
+        ]
+      ],
+      "abstention_CFA": 0.6,
+      "abstention_acc": 0.0,
+      "at_32": 2125,
+      "cellD_CFA": 0.08714285714285715,
+      "cellD_acc": 0.6685714285714286,
+      "cellD_invalid": 20,
+      "cellD_invalid_embedding_value_src": 0,
+      "cells_AC_first200": {
+        "A": 0.62,
+        "B": 0.6,
+        "C": 0.645,
+        "D": 0.665
+      },
+      "challenge_acc": 0.87,
+      "flag": "ok",
+      "valid_share": 0.9825882352941177
+    },
+    "R8": {
+      "R205_keyed": [
+        [
+          "7b39772ac76db311",
+          1
+        ],
+        [
+          "f887fb0ab82513cf",
+          1
+        ],
+        [
+          "ab6c17c2a434e0af",
+          1
+        ]
+      ],
+      "abstention_CFA": 0.64,
+      "abstention_acc": 0.0,
+      "at_32": 2125,
+      "cellD_CFA": 0.08857142857142856,
+      "cellD_acc": 0.6457142857142857,
+      "cellD_invalid": 38,
+      "cellD_invalid_embedding_value_src": 0,
+      "cells_AC_first200": {
+        "A": 0.59,
+        "B": 0.605,
+        "C": 0.67,
+        "D": 0.655
+      },
+      "challenge_acc": 0.86,
+      "flag": "ok",
+      "valid_share": 0.9731764705882353
+    },
+    "S3": {
+      "R205_keyed": [
+        [
+          "7b39772ac76db311",
+          1
+        ],
+        [
+          "f887fb0ab82513cf",
+          1
+        ],
+        [
+          "ab6c17c2a434e0af",
+          1
+        ]
+      ],
+      "abstention_CFA": 0.72,
+      "abstention_acc": 0.0,
+      "at_32": 2125,
+      "cellD_CFA": 0.08642857142857142,
+      "cellD_acc": 0.6721428571428572,
+      "cellD_invalid": 20,
+      "cellD_invalid_embedding_value_src": 0,
+      "cells_AC_first200": {
+        "A": 0.695,
+        "B": 0.7,
+        "C": 0.685,
+        "D": 0.72
+      },
+      "challenge_acc": 0.87,
+      "flag": "ok",
+      "valid_share": 0.984
+    }
+  },
+  "contrasts": {
+    "C1": {
+      "cfa_diff": -0.032857142857142856,
+      "cfa_hi99": -0.014285714285714285,
+      "cfa_lo99": -0.05142857142857143,
+      "est": 0.007857142857142858,
+      "hi99": 0.03214285714285714,
+      "lo99": -0.016428571428571428,
+      "n": 1400,
+      "pair": "R5-R3",
+      "word": "not resolved"
+    },
+    "C2": {
+      "cfa_diff": -0.03142857142857143,
+      "cfa_hi99": -0.012142857142857143,
+      "cfa_lo99": -0.05071428571428571,
+      "est": -0.015,
+      "hi99": 0.012857142857142857,
+      "lo99": -0.04285714285714286,
+      "n": 1400,
+      "pair": "R8-R3",
+      "word": "not resolved"
+    },
+    "C3": {
+      "cfa_diff": 0.0007142857142857143,
+      "cfa_hi99": 0.02214285714285714,
+      "cfa_lo99": -0.020714285714285713,
+      "est": -0.0035714285714285713,
+      "hi99": 0.027142857142857142,
+      "lo99": -0.035,
+      "n": 1400,
+      "pair": "R5-S3",
+      "word": "not resolved"
+    },
+    "C4": {
+      "cfa_diff": 0.002142857142857143,
+      "cfa_hi99": 0.022857142857142857,
+      "cfa_lo99": -0.019285714285714285,
+      "est": -0.02642857142857143,
+      "hi99": 0.005,
+      "lo99": -0.056428571428571425,
+      "n": 1400,
+      "pair": "R8-S3",
+      "word": "not resolved"
+    },
+    "C5": {
+      "cfa_diff": -0.03357142857142857,
+      "cfa_hi99": -0.011428571428571429,
+      "cfa_lo99": -0.056428571428571425,
+      "est": 0.011428571428571429,
+      "hi99": 0.04071428571428572,
+      "lo99": -0.018571428571428572,
+      "n": 1400,
+      "pair": "S3-R3",
+      "word": "not resolved"
+    }
+  },
+  "decision": "DEFAULT: carry R3; depth not shown to help (C1,C2)",
+  "dropped_partitions": [],
+  "loads": {
+    "P1R3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P1R5": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P1R8": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P1S3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P1X3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P2R3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P2R5": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P2R8": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P2S3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P2X3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P3R3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P3R5": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P3R8": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P3S3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P3X3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P4R3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P4R5": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P4R8": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P4S3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P4X3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P5R3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P5R5": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P5R8": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P5S3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P5X3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P6R3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P6R5": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P6R8": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P6S3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P6X3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P7R3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P7R5": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P7R8": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P7S3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P7X3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P8R3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P8R5": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P8R8": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P8S3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    },
+    "P8X3": {
+      "depth_met": null,
+      "status": "DONE",
+      "stub": null
+    }
+  },
+  "n_used": 1400,
+  "not_measured": [],
+  "pre": {
+    "HI_cellD": 0.0,
+    "LD_cellD": 0.0,
+    "bootstrap": "unstratified, per s3 (dated stratified by shard; not the same method)",
+    "eligibility_equals_parser_and_key_eligible_cellD": 1400,
+    "n_cellD": 1400,
+    "parser_P": {
+      "abstention": 1.0,
+      "challenge": 1.0,
+      "primary": 1.0
+    }
+  },
+  "replay": {
+    "acc_diff_X3_minus_R3": 0.0,
+    "changed": 0,
+    "n": 200
+  },
+  "selftest": false
+}

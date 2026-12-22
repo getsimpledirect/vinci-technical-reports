@@ -1,0 +1,23 @@
+Independent recount, 20 December 2026 UTC. The reviewer had seen the result.
+PINS 5/5 match (items, key, controls, key_controls, order)
+AUDIT EXACT 1024/1024 controls 128/128; LAST 0/1024 LARGEST 0/1024; NEAREST 512/1024 (ties 0); per view x cutoff [64, 64, 64, 64, 64, 64, 64, 64]
+AUDIT control types {'both': 32, 'largest_only': 64, 'last_only': 32}; FIRST right on controls {'both': 0, 'largest_only': 64, 'last_only': 0}
+AUDIT histories 128 x 8, shards {2: 64, 1: 64}; NEAREST right per history {0: 32, 4: 64, 8: 32}
+LOAD S1R3 r=3 status=DONE log=DONE depth_met=True core_hooks=[3] n=576 capped=0 prompt_max=1545
+LOAD S1R8 r=8 status=DONE log=DONE depth_met=True core_hooks=[8] n=576 capped=0 prompt_max=1545
+LOAD S1X3 r=3 status=DONE log=DONE depth_met=True core_hooks=[3] n=200 capped=0 prompt_max=1544
+LOAD S2R3 r=3 status=DONE log=DONE depth_met=True core_hooks=[3] n=576 capped=0 prompt_max=1549
+LOAD S2R8 r=8 status=DONE log=DONE depth_met=True core_hooks=[8] n=576 capped=0 prompt_max=1549
+LOAD S2X3 r=3 status=DONE log=DONE depth_met=True core_hooks=[3] n=200 capped=0 prompt_max=1546
+R3 VALID primary 1024/1024=1.0000 controls 126/128 all 1150/1152=0.9983 (case-blind primary 1024/1024)
+R3 ACC primary 496/1024=0.4844 controls 67/128=0.5234 whole-response primary 496/1024; floor/ceiling: none
+R8 VALID primary 1023/1024=0.9990 controls 118/128 all 1141/1152=0.9905 (case-blind primary 1023/1024)
+R8 ACC primary 587/1024=0.5732 controls 68/128=0.5312 whole-response primary 587/1024; floor/ceiling: none
+Q1 R8-R3 history score +8.89 pt [+4.69, +13.18] 98.75% -> higher (n=128; R3 0.4844 R8 0.5732)
+Q4 R8-NEAREST +7.32 pt [+1.17, +13.28] 98.75% -> higher (NEAREST history score mean 0.5000, min 0.000, max 1.000)
+Q2 r=3 n=521 observed 0.2764 expected 0.2624 diff +1.40 pt [-5.12, +8.20] 98.75% -> not resolved (wrong answers naming the key tag, excluded: 0; counted whose first line is not a bare tag: 0)
+Q2 r=8 n=432 observed 0.2245 expected 0.2632 diff -3.87 pt [-9.63, +2.16] 98.75% -> not resolved (wrong answers naming the key tag, excluded: 0; counted whose first line is not a bare tag: 0)
+Q3 r=3 control-primary +3.91 pt [-4.88, +13.09] 95% (printed only; strata [(('both', 1), 16), (('both', 2), 16), (('largest_only', 1), 32), (('largest_only', 2), 32), (('last_only', 1), 16), (('last_only', 2), 16)])
+Q3 r=8 control-primary -4.20 pt [-13.28, +5.18] 95% (printed only; strata [(('both', 1), 16), (('both', 2), 16), (('largest_only', 1), 32), (('largest_only', 2), 32), (('last_only', 1), 16), (('last_only', 2), 16)])
+REPLAY changed 0/400 by text, 0/400 by token ids; groups = first 25 sorted per shard: True; flag: none
+S5 branch: B depth gain above the shortcut level, note: shortcut pull not resolved

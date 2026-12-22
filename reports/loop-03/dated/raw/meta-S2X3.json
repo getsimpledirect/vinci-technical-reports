@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 0,
+    "gen_tokens": 1420,
+    "n": 200,
+    "prompt_tokens_max": 1546,
+    "prompt_tokens_median": 1539.0,
+    "valid": 200
+  },
+  "gen_sha256": "ebfd8bd8fda68d93fea5f6c08a743aac2de08b31056a6fb37dd9b2c2549b0056",
+  "generate_s": 88.3273332118988,
+  "load_s": 31.252327919006348,
+  "name": "S2X3",
+  "r": 3,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 132.3724582195282
+}

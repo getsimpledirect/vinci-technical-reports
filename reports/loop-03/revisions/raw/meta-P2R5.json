@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 258,
+    "gen_tokens": 8256,
+    "n": 258,
+    "prompt_tokens_max": 874,
+    "prompt_tokens_median": 855.5,
+    "valid": 253
+  },
+  "gen_sha256": "fbfcbe0fec682b7983bce881fffa95f52f57f48cdc5796bc19731426788bd68c",
+  "generate_s": 632.5147771835327,
+  "load_s": 32.19127321243286,
+  "name": "P2R5",
+  "r": 5,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 683.9088134765625
+}

@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 25,
+    "gen_tokens": 800,
+    "n": 25,
+    "prompt_tokens_max": 854,
+    "prompt_tokens_median": 848,
+    "valid": 25
+  },
+  "gen_sha256": "49c308a2f490e6502f09920a7558fd09af3ad6675510d3fbd34330863c2490ae",
+  "generate_s": 40.21955323219299,
+  "load_s": 31.93521499633789,
+  "name": "P8X3",
+  "r": 3,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 84.56121325492859
+}

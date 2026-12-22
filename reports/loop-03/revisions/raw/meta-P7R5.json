@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 265,
+    "gen_tokens": 8480,
+    "n": 265,
+    "prompt_tokens_max": 872,
+    "prompt_tokens_median": 856,
+    "valid": 257
+  },
+  "gen_sha256": "18da77ab0b7e6351f5dee05db9b2a36f324079c957cac534f29c13ad885fe7d2",
+  "generate_s": 642.1061687469482,
+  "load_s": 32.379863262176514,
+  "name": "P7R5",
+  "r": 5,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 693.4411709308624
+}

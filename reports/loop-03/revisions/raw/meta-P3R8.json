@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 265,
+    "gen_tokens": 8480,
+    "n": 265,
+    "prompt_tokens_max": 873,
+    "prompt_tokens_median": 856,
+    "valid": 256
+  },
+  "gen_sha256": "84b9b8cee669bf4c40274dc0c71177fea8723cd804604027af5090bde11dfe4f",
+  "generate_s": 1013.4214818477631,
+  "load_s": 26.972864627838135,
+  "name": "P3R8",
+  "r": 8,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 1068.6069889068604
+}

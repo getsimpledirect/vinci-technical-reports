@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 265,
+    "gen_tokens": 8480,
+    "n": 265,
+    "prompt_tokens_max": 872,
+    "prompt_tokens_median": 856,
+    "valid": 258
+  },
+  "gen_sha256": "2eb744bc47398d3cb57b97321295cac87197c1bbc1e62f9b2fc47dc43287f4bd",
+  "generate_s": 988.937066078186,
+  "load_s": 32.3832061290741,
+  "name": "P7R8",
+  "r": 8,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 1049.159961938858
+}

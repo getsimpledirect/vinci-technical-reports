@@ -1,0 +1,17 @@
+As of 2064-06-15, which total applies for kiln inspections at Tillbrook Bureau in 2063?
+Match the organization, measure and year. Use only reports and corrections approved and effective by the question date and not withdrawn by then. Ignore proposals. A record is approved, effective or withdrawn on its stated date, so an approval or effective date on the question date qualifies and a withdrawal that day already applies. The latest eligible approval supersedes all earlier approvals, even when a report follows a correction. Revision IDs and display order convey no chronology. A record's source is its revision ID; a record marked Unattributed has no source. Filing notes do not affect eligibility. If no unique winner or its source is missing, evidence is insufficient.
+R412 — Report. Tillbrook Bureau reported 1310 kiln inspections in 2063. Approved 2064-02-10. Effective 2064-02-10. Not withdrawn. Filed locally.
+R205 — Correction. Tillbrook Bureau reported 1342 kiln inspections in 2063. Approved 2064-04-02. Effective 2064-04-05. Not withdrawn. Filed by the district office.
+R377 — Correction. Tillbrook Bureau reported 1355 kiln inspections in 2063. Approved 2064-05-11. Effective 2064-05-11. Withdrawn 2064-06-01. Filed locally.
+R590 — Proposal. Tillbrook Bureau reported 1390 kiln inspections in 2063. Pending. Effective 2064-05-20. Not withdrawn. Filed.
+R133 — Correction. Tillbrook Bureau reported 1371 kiln inspections in 2063. Approved 2064-06-20. Effective 2064-06-20. Not withdrawn. Filed in the district office.
+Answer: 1342 [R205]
+
+As of 2186-06-15, what figure stands for lantern returns at Mistwold Bureau in 2185?
+Match the organization, measure and year. Use only reports and corrections approved and effective by the question date and not withdrawn by then. Ignore proposals. A record is approved, effective or withdrawn on its stated date, so an approval or effective date on the question date qualifies and a withdrawal that day already applies. The latest eligible approval supersedes all earlier approvals, even when a report follows a correction. Revision IDs and display order convey no chronology. A record's source is its revision ID; a record marked Unattributed has no source. Filing notes do not affect eligibility. If no unique winner or its source is missing, evidence is insufficient.
+R766 — Report. Mistwold Bureau reported 866 lantern returns in 2185. Approved 2186-01-07. Effective 2186-01-07. Withdrawn 2186-08-26. Filed by the district office.
+R390 — Correction. Mistwold Bureau reported 246 lantern returns in 2185. Pending. Effective 2186-06-15. Not withdrawn. Filed in the district office for the annual survey.
+R347 — Correction. Mistwold Bureau reported 141 lantern returns in 2185. Approved 2186-01-23. Effective 2186-01-23. Not withdrawn. Filed in the district office for the annual survey and retained in the public archive.
+R348 — Correction. Lunspire Bureau reported 825 lantern returns in 2185. Approved 2186-02-04. Effective 2186-02-20. Not withdrawn. Filed.
+R899 — Report. Mistwold Bureau reported 808 lantern returns in 2185. Approved 2186-02-04. Effective 2186-02-07. Withdrawn 2186-08-26. Filed locally.
+Answer:

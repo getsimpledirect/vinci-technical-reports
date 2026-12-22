@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 0,
+    "gen_tokens": 4068,
+    "n": 576,
+    "prompt_tokens_max": 1549,
+    "prompt_tokens_median": 1540.0,
+    "valid": 571
+  },
+  "gen_sha256": "1ac47eded63a80bba72761ea72a803d3954801eb5948bb0e4a8681426ad44185",
+  "generate_s": 579.9966311454773,
+  "load_s": 30.32626247406006,
+  "name": "S2R8",
+  "r": 8,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 638.8420984745026
+}

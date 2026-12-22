@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "capped": 247,
+    "gen_tokens": 7904,
+    "n": 247,
+    "prompt_tokens_max": 873,
+    "prompt_tokens_median": 856,
+    "valid": 243
+  },
+  "gen_sha256": "141791ca1204c1d299030aba21d298d8a4ab89b823e56b85fe3cf7f4a319be54",
+  "generate_s": 445.0236670970917,
+  "load_s": 70.29030394554138,
+  "name": "P6R3",
+  "r": 3,
+  "status": "DONE",
+  "versions": {
+    "cuda": "13.0",
+    "torch": "2.14.0+cu130",
+    "vllm": "0.35.0"
+  },
+  "wall_s": 525.0179414749146
+}

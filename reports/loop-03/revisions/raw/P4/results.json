@@ -1,0 +1,33 @@
+{
+  "loads_table": [
+    [
+      "P4R3",
+      3,
+      "raw"
+    ],
+    [
+      "P4R5",
+      5,
+      "raw"
+    ],
+    [
+      "P4R8",
+      8,
+      "raw"
+    ],
+    [
+      "P4S3",
+      3,
+      "s3"
+    ],
+    [
+      "P4X3",
+      3,
+      "replay"
+    ]
+  ],
+  "partition": "P4",
+  "plan_sha256": "8261799875d16420fe4efcc1729c550252fff6863c03e24580d0ec06ab39773c",
+  "result": "DONE_ALL",
+  "revision": "422ff4f8301c1e26ffbc3ec999a16f4bb450e78c"
+}
