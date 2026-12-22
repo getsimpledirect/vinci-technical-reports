@@ -1,0 +1,22 @@
+{
+  "g41": [
+    "ibm-granite/granite-4.1-8b",
+    "1504002f650e656a0a3789d99574df12e3e94ed0",
+    "5b40c387950fcf524e3922355772b1d27e0ef652b6140c1f331a0efc3066aad2"
+  ],
+  "g42": [
+    "ibm-granite/granite-4.2-8b",
+    "f8de16cdcdbc6c779ca517604e050d82cc119e44",
+    "883975314d58743726347caaf2c32ac89afd5ad57222cffbc4f052f2ab27b2d7"
+  ],
+  "g30": [
+    "ibm-granite/granite-4.1-30b",
+    "4fae6278f7132abf5e971f9de49ebbad09c54cce",
+    "e2bad66439538cb4d5a7580680932432ed9ece9d3b8577e675512bdf11599253"
+  ],
+  "q38": [
+    "Qwen/Qwen3.8-27B",
+    "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+    "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3"
+  ]
+}
