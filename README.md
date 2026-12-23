@@ -129,6 +129,7 @@ erratum is exactly that distinction.
 | Analysis and build code | [Apache 2.0](LICENSE) |
 | Item files, SQuAD-derived prompt prefixes, raw model outputs and run metadata in reports/loop-01, reports/loop-02 and reports/loop-03/dated (each folder carries LICENSE-CC-BY-SA-4.0) | CC BY-SA 4.0 |
 | [Output limits on GSM8K](reports/output-limit/) | [MIT](reports/output-limit/GSM8K-LICENSE) for GSM8K questions and keys, [CC BY 4.0](LICENSE-CC-BY-4.0) for our text, tables and model answers, [Apache 2.0](LICENSE) for code |
+| [reports/loop-04](reports/loop-04/) includes question IDs and scores only for ARC and SQuAD. | [MIT](reports/loop-04/GSM8K-LICENSE) for GSM8K material, [CC BY 4.0](LICENSE-CC-BY-4.0) for Vinci Research text, tables and model answers, and [Apache 2.0](LICENSE) for code. |
 | Validation benchmark items | Controlled access — see [docs/data_access.md](docs/data_access.md) |
 | Upstream model checkpoints | Governed by their own upstream licences; not redistributed here |
 

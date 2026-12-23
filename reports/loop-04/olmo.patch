@@ -1,0 +1,15 @@
+--- a/raven_modeling_minimal.py
++++ b/raven_modeling_minimal.py
+@@ -99,10 +99,10 @@
+     ) -> tuple[torch.Tensor, torch.Tensor]:
+         step_idx: int = int(step_idx_tensor)  # todo: fix dicts with tensor step_idx, currently the memberships fail
+         lookup_strategy = self.lookup_strategy if lookup_strategy is None else lookup_strategy
+-        if "compress-" in self.lookup_strategy and step_idx > 1:  # hardcode for current model!
++        if "compress-" in self.lookup_strategy and step_idx > 3:  # hardcode for current model!
+             if "compress-s" in self.lookup_strategy:
+                 compression_stage = int(self.lookup_strategy.split("compress-")[1][1:])
+-                new_step_idx = (step_idx - 2) % compression_stage + 2
++                new_step_idx = (step_idx - 4) % compression_stage + 4
+             elif "compress-anchor" in self.lookup_strategy:
+                 if step_idx - 2 < 4 * 8:  # anchor onto first 8 recurrence steps  # noqa: SIM108
+                     new_step_idx = step_idx
