@@ -1,0 +1,144 @@
+{"item_id": "02396daa645b03b3", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "n_in": 1016}
+{"item_id": "02396daa645b03b3", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 974}
+{"item_id": "09d556fe5e490d4c", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "n_in": 957}
+{"item_id": "09d556fe5e490d4c", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "n_in": 915}
+{"item_id": "0dac6c46e2e598d6", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "n_in": 1274}
+{"item_id": "0dac6c46e2e598d6", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 1232}
+{"item_id": "12fbd50f6b3b7fbf", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "A", "n_in": 1063}
+{"item_id": "12fbd50f6b3b7fbf", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "n_in": 1021}
+{"item_id": "135a7b59d26d5f10", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "n_in": 1027}
+{"item_id": "135a7b59d26d5f10", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 985}
+{"item_id": "19cf0a67b1669fde", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "n_in": 1376}
+{"item_id": "19cf0a67b1669fde", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1334}
+{"item_id": "1ae6461bda9ab36e", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "n_in": 1098}
+{"item_id": "1ae6461bda9ab36e", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1056}
+{"item_id": "1dc4a8d319bf54eb", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "A", "n_in": 1024}
+{"item_id": "1dc4a8d319bf54eb", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 982}
+{"item_id": "23168d25e9f6a1e6", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "n_in": 1210}
+{"item_id": "23168d25e9f6a1e6", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 1168}
+{"item_id": "23bedacc007b2f1a", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "n_in": 1055}
+{"item_id": "23bedacc007b2f1a", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "n_in": 1013}
+{"item_id": "25ca8c2996a34505", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "n_in": 1024}
+{"item_id": "25ca8c2996a34505", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 982}
+{"item_id": "2879a5527a8c8c90", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "n_in": 1220}
+{"item_id": "2879a5527a8c8c90", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 1178}
+{"item_id": "2baadafe82240371", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "n_in": 1195}
+{"item_id": "2baadafe82240371", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 1153}
+{"item_id": "35567ed709b24eef", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "n_in": 1045}
+{"item_id": "35567ed709b24eef", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "n_in": 1003}
+{"item_id": "3a94ef1a607f6abc", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "n_in": 1052}
+{"item_id": "3a94ef1a607f6abc", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 1010}
+{"item_id": "3c8cdf64ffd7c97c", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "n_in": 1294}
+{"item_id": "3c8cdf64ffd7c97c", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1252}
+{"item_id": "3eaa2283c5504d83", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "n_in": 993}
+{"item_id": "3eaa2283c5504d83", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "n_in": 951}
+{"item_id": "3f108f9361c0a60e", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "A", "n_in": 994}
+{"item_id": "3f108f9361c0a60e", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 952}
+{"item_id": "412379fd93c0f740", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "n_in": 953}
+{"item_id": "412379fd93c0f740", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 911}
+{"item_id": "4537a836fa90213c", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "n_in": 957}
+{"item_id": "4537a836fa90213c", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 915}
+{"item_id": "45eef3ce9cb5d429", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "n_in": 1214}
+{"item_id": "45eef3ce9cb5d429", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1172}
+{"item_id": "4bb955031b83f5ca", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "n_in": 1026}
+{"item_id": "4bb955031b83f5ca", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 984}
+{"item_id": "4e84ebe0679e7b9a", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "n_in": 1560}
+{"item_id": "4e84ebe0679e7b9a", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1518}
+{"item_id": "5b54dedb244a95c1", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "A", "n_in": 1014}
+{"item_id": "5b54dedb244a95c1", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "n_in": 972}
+{"item_id": "5f301bc9e8391ac7", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "n_in": 993}
+{"item_id": "5f301bc9e8391ac7", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 951}
+{"item_id": "609f2342f4ece7d1", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "n_in": 966}
+{"item_id": "609f2342f4ece7d1", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 924}
+{"item_id": "6acc40eb18bccd7e", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "n_in": 1174}
+{"item_id": "6acc40eb18bccd7e", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1132}
+{"item_id": "6c61430decab7643", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "n_in": 1104}
+{"item_id": "6c61430decab7643", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1062}
+{"item_id": "6e884a7e29d66047", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "A", "n_in": 1023}
+{"item_id": "6e884a7e29d66047", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 981}
+{"item_id": "738a5b07c2960061", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "n_in": 1324}
+{"item_id": "738a5b07c2960061", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1282}
+{"item_id": "738d199348ec1497", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "n_in": 1179}
+{"item_id": "738d199348ec1497", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 1137}
+{"item_id": "7409e71ff39f6f7a", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "n_in": 949}
+{"item_id": "7409e71ff39f6f7a", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 907}
+{"item_id": "7659b27a49220ecb", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "n_in": 1400}
+{"item_id": "7659b27a49220ecb", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1358}
+{"item_id": "77eb4190884cefbc", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "n_in": 1074}
+{"item_id": "77eb4190884cefbc", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "n_in": 1032}
+{"item_id": "7e09368dff1b7422", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "n_in": 992}
+{"item_id": "7e09368dff1b7422", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "n_in": 950}
+{"item_id": "7e44e8d9406c9d26", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "n_in": 1015}
+{"item_id": "7e44e8d9406c9d26", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "n_in": 973}
+{"item_id": "7f922f111ab45c26", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "n_in": 1215}
+{"item_id": "7f922f111ab45c26", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1173}
+{"item_id": "7fae963152fe6a4e", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "n_in": 1116}
+{"item_id": "7fae963152fe6a4e", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "n_in": 1074}
+{"item_id": "8248b7b2c322e104", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "n_in": 1310}
+{"item_id": "8248b7b2c322e104", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1268}
+{"item_id": "861598041a7fc261", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "n_in": 1014}
+{"item_id": "861598041a7fc261", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 972}
+{"item_id": "875b338c955ac92f", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "A", "n_in": 966}
+{"item_id": "875b338c955ac92f", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 924}
+{"item_id": "879fb967d0b109b9", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "n_in": 1013}
+{"item_id": "879fb967d0b109b9", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "n_in": 971}
+{"item_id": "8fa8736980a14ebb", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "n_in": 1365}
+{"item_id": "8fa8736980a14ebb", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1323}
+{"item_id": "90e739dcf1c35097", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "n_in": 1034}
+{"item_id": "90e739dcf1c35097", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "n_in": 992}
+{"item_id": "91663139a90ae234", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "n_in": 1033}
+{"item_id": "91663139a90ae234", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 991}
+{"item_id": "9196a9bdfe72bd37", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "A", "n_in": 949}
+{"item_id": "9196a9bdfe72bd37", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "n_in": 907}
+{"item_id": "93daaeb761854448", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "n_in": 1054}
+{"item_id": "93daaeb761854448", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1012}
+{"item_id": "9819021274daef4c", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "n_in": 985}
+{"item_id": "9819021274daef4c", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "n_in": 943}
+{"item_id": "9c76d3e5435f85ee", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "n_in": 1185}
+{"item_id": "9c76d3e5435f85ee", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1143}
+{"item_id": "9ef2185c81c75adb", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "n_in": 1241}
+{"item_id": "9ef2185c81c75adb", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "n_in": 1199}
+{"item_id": "a3ae9432ed63698b", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "n_in": 975}
+{"item_id": "a3ae9432ed63698b", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "n_in": 933}
+{"item_id": "a6f64c4dc75704b0", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "n_in": 1243}
+{"item_id": "a6f64c4dc75704b0", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1201}
+{"item_id": "a78295828b83a944", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "n_in": 1173}
+{"item_id": "a78295828b83a944", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "n_in": 1131}
+{"item_id": "a8770af125aba4b2", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "n_in": 980}
+{"item_id": "a8770af125aba4b2", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 938}
+{"item_id": "a87fa06588a7b0b3", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "n_in": 1056}
+{"item_id": "a87fa06588a7b0b3", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 1014}
+{"item_id": "a8a72361a09cbecf", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "n_in": 1388}
+{"item_id": "a8a72361a09cbecf", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1346}
+{"item_id": "a8e72a6ac93ada05", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "n_in": 1063}
+{"item_id": "a8e72a6ac93ada05", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "n_in": 1021}
+{"item_id": "afe3de04d3b3b92f", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "n_in": 1189}
+{"item_id": "afe3de04d3b3b92f", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1147}
+{"item_id": "b3b84f589e78bfb1", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "n_in": 1164}
+{"item_id": "b3b84f589e78bfb1", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 1122}
+{"item_id": "c70f6b7ec72a4948", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "A", "n_in": 1062}
+{"item_id": "c70f6b7ec72a4948", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "n_in": 1020}
+{"item_id": "c8a2b5841905f40f", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "n_in": 1422}
+{"item_id": "c8a2b5841905f40f", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1380}
+{"item_id": "ccf3cf1073de2d90", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "n_in": 1221}
+{"item_id": "ccf3cf1073de2d90", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 1179}
+{"item_id": "cd1a42d3f8ac53e8", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "n_in": 1040}
+{"item_id": "cd1a42d3f8ac53e8", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 998}
+{"item_id": "d33a3fb71cada68b", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "n_in": 1036}
+{"item_id": "d33a3fb71cada68b", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "n_in": 994}
+{"item_id": "dd6d36a65605dbf7", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "n_in": 1041}
+{"item_id": "dd6d36a65605dbf7", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "n_in": 999}
+{"item_id": "dda577ef4f4bc964", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "n_in": 1239}
+{"item_id": "dda577ef4f4bc964", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "n_in": 1197}
+{"item_id": "e411b04baca07f35", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "A", "n_in": 987}
+{"item_id": "e411b04baca07f35", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "n_in": 945}
+{"item_id": "e638bace99bee999", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "n_in": 1033}
+{"item_id": "e638bace99bee999", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "n_in": 991}
+{"item_id": "ea46a8cbe7754a16", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "n_in": 1339}
+{"item_id": "ea46a8cbe7754a16", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 1297}
+{"item_id": "f4b83f07bf8b4774", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "n_in": 960}
+{"item_id": "f4b83f07bf8b4774", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "n_in": 918}
+{"item_id": "fe240a1e1c47d6f5", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "n_in": 1355}
+{"item_id": "fe240a1e1c47d6f5", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "n_in": 1313}
+{"item_id": "fe92d9856176e0f6", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "A", "n_in": 1011}
+{"item_id": "fe92d9856176e0f6", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "n_in": 969}

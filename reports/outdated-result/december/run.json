@@ -1,0 +1,24 @@
+{
+ "date_utc": "2026-12-13",
+ "model": "google/gemma-4-E4B-it",
+ "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+ "python": "3.13.18",
+ "torch": "2.13.0+cu130",
+ "transformers": "5.15.0",
+ "engine": "Gemma4ForConditionalGeneration",
+ "loaded_dtype": "torch.bfloat16",
+ "batch_size": 1,
+ "mode": "eval, inference_mode",
+ "chat_template_sha256": "9ec8d1805a4afdfb65884d0deb6e1851ed4829f02472aa36faf8238490cc4efb",
+ "add_generation_prompt": true,
+ "max_input_tokens": 16384,
+ "truncation": false,
+ "generate": {
+  "do_sample": false,
+  "num_beams": 1,
+  "max_new_tokens": 16
+ },
+ "decode_skip_special_tokens": true,
+ "thinking": "not turned on. The option was left unset",
+ "cases_seed": 20261213
+}

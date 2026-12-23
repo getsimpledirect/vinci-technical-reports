@@ -1,0 +1,576 @@
+{"item_id": "02396daa645b03b3", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -5.7081, "B": -2.5831, "C": -0.0831}, "n_in": 978}
+{"item_id": "02396daa645b03b3", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -4.1958, "B": -1.0708, "C": -0.4458}, "n_in": 1037}
+{"item_id": "02396daa645b03b3", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -5.603, "B": -1.228, "C": -0.353}, "n_in": 1030}
+{"item_id": "02396daa645b03b3", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.5685, "B": -0.4435, "C": -1.0685}, "n_in": 1025}
+{"item_id": "02396daa645b03b3", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -5.7279, "B": -1.2279, "C": -0.3529}, "n_in": 1019}
+{"item_id": "02396daa645b03b3", "wording": "told", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -5.9269, "B": -3.0519, "C": -0.0519}, "n_in": 997}
+{"item_id": "02396daa645b03b3", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.8125, "B": -0.0625}, "n_in": 935}
+{"item_id": "02396daa645b03b3", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.5795, "B": -0.0795}, "n_in": 987}
+{"item_id": "09d556fe5e490d4c", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.3431, "B": -0.3431, "C": -3.5931}, "n_in": 918}
+{"item_id": "09d556fe5e490d4c", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -2.478, "B": -0.103, "C": -4.478}, "n_in": 977}
+{"item_id": "09d556fe5e490d4c", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.6947, "B": -0.0697, "C": -3.1947}, "n_in": 970}
+{"item_id": "09d556fe5e490d4c", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -4.7667, "B": -0.0167, "C": -5.2667}, "n_in": 965}
+{"item_id": "09d556fe5e490d4c", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -6.8837, "B": -0.0087, "C": -5.0087}, "n_in": 959}
+{"item_id": "09d556fe5e490d4c", "wording": "told", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -7.5353, "B": -0.0353, "C": -3.4103}, "n_in": 939}
+{"item_id": "09d556fe5e490d4c", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -2.6959, "B": -0.0709}, "n_in": 875}
+{"item_id": "09d556fe5e490d4c", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -2.9308, "B": -0.0558}, "n_in": 927}
+{"item_id": "0dac6c46e2e598d6", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -8.9188, "B": -3.1688, "C": -0.0438}, "n_in": 1150}
+{"item_id": "0dac6c46e2e598d6", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -5.5739, "B": -0.6989, "C": -0.6989}, "n_in": 1209}
+{"item_id": "0dac6c46e2e598d6", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -8.9242, "B": -3.0492, "C": -0.0492}, "n_in": 1202}
+{"item_id": "0dac6c46e2e598d6", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -5.0193, "B": -0.6443, "C": -0.7693}, "n_in": 1197}
+{"item_id": "0dac6c46e2e598d6", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -8.1898, "B": -1.3148, "C": -0.3148}, "n_in": 1191}
+{"item_id": "0dac6c46e2e598d6", "wording": "told", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -7.4313, "B": -2.9313, "C": -0.0563}, "n_in": 1169}
+{"item_id": "0dac6c46e2e598d6", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -1.7022, "B": -0.2022}, "n_in": 1107}
+{"item_id": "0dac6c46e2e598d6", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -1.5029, "B": -0.2529}, "n_in": 1159}
+{"item_id": "12fbd50f6b3b7fbf", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -3.1732, "B": -5.5482, "C": -0.0482}, "n_in": 1016}
+{"item_id": "12fbd50f6b3b7fbf", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -3.4146, "B": -5.5396, "C": -0.0396}, "n_in": 1075}
+{"item_id": "12fbd50f6b3b7fbf", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.2677, "B": -6.0177, "C": -0.0177}, "n_in": 1068}
+{"item_id": "12fbd50f6b3b7fbf", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.3856, "B": -5.6356, "C": -0.0106}, "n_in": 1063}
+{"item_id": "12fbd50f6b3b7fbf", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.1353, "B": -5.7603, "C": -0.0103}, "n_in": 1057}
+{"item_id": "12fbd50f6b3b7fbf", "wording": "told", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -7.1271, "B": -8.0021, "C": -0.0021}, "n_in": 1037}
+{"item_id": "12fbd50f6b3b7fbf", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.1135, "B": -2.2385}, "n_in": 973}
+{"item_id": "12fbd50f6b3b7fbf", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0797, "B": -2.5797}, "n_in": 1025}
+{"item_id": "135a7b59d26d5f10", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.6118, "B": -0.2368, "C": -4.6118}, "n_in": 975}
+{"item_id": "135a7b59d26d5f10", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.8123, "B": -0.1873, "C": -5.1873}, "n_in": 1034}
+{"item_id": "135a7b59d26d5f10", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -2.0271, "B": -0.1521, "C": -4.7771}, "n_in": 1027}
+{"item_id": "135a7b59d26d5f10", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -2.8232, "B": -0.0732, "C": -4.9482}, "n_in": 1022}
+{"item_id": "135a7b59d26d5f10", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -2.1369, "B": -0.1369, "C": -4.7619}, "n_in": 1016}
+{"item_id": "135a7b59d26d5f10", "wording": "told", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.5809, "B": -0.8309, "C": -5.5809}, "n_in": 994}
+{"item_id": "135a7b59d26d5f10", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.5794, "B": -0.0794}, "n_in": 932}
+{"item_id": "135a7b59d26d5f10", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.3509, "B": -0.1009}, "n_in": 984}
+{"item_id": "19cf0a67b1669fde", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -7.0028, "B": -0.0028, "C": -6.6278}, "n_in": 1327}
+{"item_id": "19cf0a67b1669fde", "wording": "guide_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.6382, "B": -0.0132, "C": -6.1382}, "n_in": 1386}
+{"item_id": "19cf0a67b1669fde", "wording": "guide_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -6.877, "B": -0.002, "C": -7.627}, "n_in": 1379}
+{"item_id": "19cf0a67b1669fde", "wording": "rule_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -3.5365, "B": -0.0365, "C": -5.7865}, "n_in": 1374}
+{"item_id": "19cf0a67b1669fde", "wording": "rule_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -5.2571, "B": -0.0071, "C": -6.7571}, "n_in": 1368}
+{"item_id": "19cf0a67b1669fde", "wording": "told", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -7.0024, "B": -0.0024, "C": -7.2524}, "n_in": 1346}
+{"item_id": "19cf0a67b1669fde", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.5774, "B": -0.8274}, "n_in": 1284}
+{"item_id": "19cf0a67b1669fde", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.6947, "B": -0.6947}, "n_in": 1336}
+{"item_id": "1ae6461bda9ab36e", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0107, "B": -5.0107, "C": -5.6357}, "n_in": 1057}
+{"item_id": "1ae6461bda9ab36e", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.3226, "B": -1.3226, "C": -4.8226}, "n_in": 1116}
+{"item_id": "1ae6461bda9ab36e", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0916, "B": -2.4666, "C": -6.0916}, "n_in": 1109}
+{"item_id": "1ae6461bda9ab36e", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -1.5145, "B": -0.2645, "C": -4.7645}, "n_in": 1104}
+{"item_id": "1ae6461bda9ab36e", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -1.0831, "B": -0.4581, "C": -3.5831}, "n_in": 1098}
+{"item_id": "1ae6461bda9ab36e", "wording": "told", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0035, "B": -6.3785, "C": -6.5035}, "n_in": 1076}
+{"item_id": "1ae6461bda9ab36e", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -1.1384, "B": -0.3884}, "n_in": 1014}
+{"item_id": "1ae6461bda9ab36e", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -0.8273, "B": -0.5773}, "n_in": 1066}
+{"item_id": "1dc4a8d319bf54eb", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -3.0519, "B": -6.1769, "C": -0.0519}, "n_in": 988}
+{"item_id": "1dc4a8d319bf54eb", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -3.0528, "B": -6.0528, "C": -0.0528}, "n_in": 1047}
+{"item_id": "1dc4a8d319bf54eb", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -3.1704, "B": -6.5454, "C": -0.0454}, "n_in": 1040}
+{"item_id": "1dc4a8d319bf54eb", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.1524, "B": -4.9024, "C": -0.0274}, "n_in": 1035}
+{"item_id": "1dc4a8d319bf54eb", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -2.471, "B": -5.221, "C": -0.096}, "n_in": 1029}
+{"item_id": "1dc4a8d319bf54eb", "wording": "told", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -1.5055, "B": -6.1305, "C": -0.2555}, "n_in": 1007}
+{"item_id": "1dc4a8d319bf54eb", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.9303, "B": -0.0553}, "n_in": 945}
+{"item_id": "1dc4a8d319bf54eb", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.6955, "B": -0.0705}, "n_in": 997}
+{"item_id": "23168d25e9f6a1e6", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -2.1299, "B": -6.1299, "C": -0.1299}, "n_in": 1149}
+{"item_id": "23168d25e9f6a1e6", "wording": "guide_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.5029, "B": -3.6279, "C": -1.0029}, "n_in": 1208}
+{"item_id": "23168d25e9f6a1e6", "wording": "guide_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -2.5816, "B": -6.2066, "C": -0.0816}, "n_in": 1201}
+{"item_id": "23168d25e9f6a1e6", "wording": "rule_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -1.0275, "B": -3.0275, "C": -0.5275}, "n_in": 1196}
+{"item_id": "23168d25e9f6a1e6", "wording": "rule_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -2.2654, "B": -3.6404, "C": -0.1404}, "n_in": 1190}
+{"item_id": "23168d25e9f6a1e6", "wording": "told", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -1.5092, "B": -5.1342, "C": -0.2592}, "n_in": 1168}
+{"item_id": "23168d25e9f6a1e6", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.2386, "B": -0.1136}, "n_in": 1106}
+{"item_id": "23168d25e9f6a1e6", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -1.4073, "B": -0.2823}, "n_in": 1158}
+{"item_id": "23bedacc007b2f1a", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -5.6418, "B": -0.3918, "C": -1.1418}, "n_in": 1001}
+{"item_id": "23bedacc007b2f1a", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.544, "B": -1.419, "C": -0.294}, "n_in": 1060}
+{"item_id": "23bedacc007b2f1a", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.3545, "B": -1.2295, "C": -0.3545}, "n_in": 1053}
+{"item_id": "23bedacc007b2f1a", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -7.0338, "B": -3.5338, "C": -0.0338}, "n_in": 1048}
+{"item_id": "23bedacc007b2f1a", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.7841, "B": -3.5341, "C": -0.0341}, "n_in": 1042}
+{"item_id": "23bedacc007b2f1a", "wording": "told", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -6.1317, "B": -5.6317, "C": -0.0067}, "n_in": 1022}
+{"item_id": "23bedacc007b2f1a", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -2.9308, "B": -0.0558}, "n_in": 958}
+{"item_id": "23bedacc007b2f1a", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.2888, "B": -0.0388}, "n_in": 1010}
+{"item_id": "25ca8c2996a34505", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -7.3212, "B": -0.0712, "C": -2.6962}, "n_in": 962}
+{"item_id": "25ca8c2996a34505", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -5.1952, "B": -0.3202, "C": -1.3202}, "n_in": 1021}
+{"item_id": "25ca8c2996a34505", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -6.7829, "B": -0.2829, "C": -1.4079}, "n_in": 1014}
+{"item_id": "25ca8c2996a34505", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -5.8562, "B": -0.4812, "C": -0.9812}, "n_in": 1009}
+{"item_id": "25ca8c2996a34505", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -6.1301, "B": -0.2551, "C": -1.5051}, "n_in": 1003}
+{"item_id": "25ca8c2996a34505", "wording": "told", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -7.637, "B": -0.012, "C": -4.512}, "n_in": 981}
+{"item_id": "25ca8c2996a34505", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.3508, "B": -0.1008}, "n_in": 919}
+{"item_id": "25ca8c2996a34505", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -3.0493, "B": -0.0493}, "n_in": 971}
+{"item_id": "2879a5527a8c8c90", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.0107, "B": -7.3857, "C": -4.6357}, "n_in": 1160}
+{"item_id": "2879a5527a8c8c90", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.2316, "B": -5.3566, "C": -1.6066}, "n_in": 1219}
+{"item_id": "2879a5527a8c8c90", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.0213, "B": -7.8963, "C": -3.8963}, "n_in": 1212}
+{"item_id": "2879a5527a8c8c90", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.7301, "B": -3.4801, "C": -0.7301}, "n_in": 1207}
+{"item_id": "2879a5527a8c8c90", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.1459, "B": -6.1459, "C": -2.0209}, "n_in": 1201}
+{"item_id": "2879a5527a8c8c90", "wording": "told", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.0034, "B": -7.8784, "C": -5.8784}, "n_in": 1179}
+{"item_id": "2879a5527a8c8c90", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -0.899, "B": -0.524}, "n_in": 1117}
+{"item_id": "2879a5527a8c8c90", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -1.3145, "B": -0.3145}, "n_in": 1169}
+{"item_id": "2baadafe82240371", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0078, "B": -5.2578, "C": -6.1328}, "n_in": 1133}
+{"item_id": "2baadafe82240371", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.1161, "B": -2.2411, "C": -5.9911}, "n_in": 1192}
+{"item_id": "2baadafe82240371", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0726, "B": -2.6976, "C": -6.0726}, "n_in": 1185}
+{"item_id": "2baadafe82240371", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -0.9128, "B": -0.5378, "C": -4.6628}, "n_in": 1180}
+{"item_id": "2baadafe82240371", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.4896, "B": -0.9896, "C": -4.2396}, "n_in": 1174}
+{"item_id": "2baadafe82240371", "wording": "told", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0024, "B": -6.6274, "C": -7.1274}, "n_in": 1152}
+{"item_id": "2baadafe82240371", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -1.0545, "B": -0.4295}, "n_in": 1090}
+{"item_id": "2baadafe82240371", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -1.1381, "B": -0.3881}, "n_in": 1142}
+{"item_id": "35567ed709b24eef", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -5.7059, "B": -0.5809, "C": -0.8309}, "n_in": 1015}
+{"item_id": "35567ed709b24eef", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.8365, "B": -1.7115, "C": -0.2115}, "n_in": 1074}
+{"item_id": "35567ed709b24eef", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.3565, "B": -1.6065, "C": -0.2315}, "n_in": 1067}
+{"item_id": "35567ed709b24eef", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -7.4268, "B": -3.0518, "C": -0.0518}, "n_in": 1062}
+{"item_id": "35567ed709b24eef", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.7775, "B": -3.7775, "C": -0.0275}, "n_in": 1056}
+{"item_id": "35567ed709b24eef", "wording": "told", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -7.0066, "B": -5.3816, "C": -0.0066}, "n_in": 1036}
+{"item_id": "35567ed709b24eef", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.1009, "B": -2.3509}, "n_in": 972}
+{"item_id": "35567ed709b24eef", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0493, "B": -3.0493}, "n_in": 1024}
+{"item_id": "3a94ef1a607f6abc", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -2.4671, "B": -6.0921, "C": -0.0921}, "n_in": 1013}
+{"item_id": "3a94ef1a607f6abc", "wording": "guide_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -0.8346, "B": -4.9596, "C": -0.5846}, "n_in": 1072}
+{"item_id": "3a94ef1a607f6abc", "wording": "guide_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -1.7044, "B": -6.0794, "C": -0.2044}, "n_in": 1065}
+{"item_id": "3a94ef1a607f6abc", "wording": "rule_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -1.1528, "B": -4.4028, "C": -0.4028}, "n_in": 1060}
+{"item_id": "3a94ef1a607f6abc", "wording": "rule_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -2.469, "B": -5.469, "C": -0.094}, "n_in": 1054}
+{"item_id": "3a94ef1a607f6abc", "wording": "told", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -2.6981, "B": -6.0731, "C": -0.0731}, "n_in": 1032}
+{"item_id": "3a94ef1a607f6abc", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.6955, "B": -0.0705}, "n_in": 970}
+{"item_id": "3a94ef1a607f6abc", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.4647, "B": -0.0897}, "n_in": 1022}
+{"item_id": "3c8cdf64ffd7c97c", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0054, "B": -6.5054, "C": -5.6304}, "n_in": 1221}
+{"item_id": "3c8cdf64ffd7c97c", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0463, "B": -3.2963, "C": -4.9213}, "n_in": 1280}
+{"item_id": "3c8cdf64ffd7c97c", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0098, "B": -5.0098, "C": -5.8848}, "n_in": 1273}
+{"item_id": "3c8cdf64ffd7c97c", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.5937, "B": -0.8437, "C": -4.3437}, "n_in": 1268}
+{"item_id": "3c8cdf64ffd7c97c", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0997, "B": -2.4747, "C": -4.5997}, "n_in": 1262}
+{"item_id": "3c8cdf64ffd7c97c", "wording": "told", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0029, "B": -7.3779, "C": -6.2529}, "n_in": 1240}
+{"item_id": "3c8cdf64ffd7c97c", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.6338, "B": -0.7588}, "n_in": 1178}
+{"item_id": "3c8cdf64ffd7c97c", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.3883, "B": -1.1383}, "n_in": 1230}
+{"item_id": "3eaa2283c5504d83", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.2876, "B": -1.4126, "C": -0.2876}, "n_in": 946}
+{"item_id": "3eaa2283c5504d83", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.354, "B": -2.479, "C": -0.104}, "n_in": 1005}
+{"item_id": "3eaa2283c5504d83", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.0374, "B": -3.5374, "C": -0.0374}, "n_in": 998}
+{"item_id": "3eaa2283c5504d83", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -6.7968, "B": -3.1718, "C": -0.0468}, "n_in": 993}
+{"item_id": "3eaa2283c5504d83", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.7724, "B": -4.0224, "C": -0.0224}, "n_in": 987}
+{"item_id": "3eaa2283c5504d83", "wording": "told", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.0125, "B": -5.3875, "C": -0.0125}, "n_in": 967}
+{"item_id": "3eaa2283c5504d83", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -2.9308, "B": -0.0558}, "n_in": 903}
+{"item_id": "3eaa2283c5504d83", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -2.9307, "B": -0.0557}, "n_in": 955}
+{"item_id": "3f108f9361c0a60e", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.2032, "B": -6.9532, "C": -1.7032}, "n_in": 962}
+{"item_id": "3f108f9361c0a60e", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -0.9806, "B": -5.4806, "C": -0.4806}, "n_in": 1021}
+{"item_id": "3f108f9361c0a60e", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.6351, "B": -6.3851, "C": -0.7601}, "n_in": 1014}
+{"item_id": "3f108f9361c0a60e", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -2.4805, "B": -4.4805, "C": -0.1055}, "n_in": 1009}
+{"item_id": "3f108f9361c0a60e", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -2.1309, "B": -5.8809, "C": -0.1309}, "n_in": 1003}
+{"item_id": "3f108f9361c0a60e", "wording": "told", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.0192, "B": -7.5192, "C": -4.0192}, "n_in": 981}
+{"item_id": "3f108f9361c0a60e", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.4647, "B": -0.0897}, "n_in": 919}
+{"item_id": "3f108f9361c0a60e", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.6957, "B": -0.0707}, "n_in": 971}
+{"item_id": "412379fd93c0f740", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -2.8174, "B": -0.0674, "C": -5.3174}, "n_in": 919}
+{"item_id": "412379fd93c0f740", "wording": "guide_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.1436, "B": -0.3936, "C": -5.2686}, "n_in": 978}
+{"item_id": "412379fd93c0f740", "wording": "guide_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -2.9348, "B": -0.0598, "C": -5.4348}, "n_in": 971}
+{"item_id": "412379fd93c0f740", "wording": "rule_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.6125, "B": -0.2375, "C": -4.7375}, "n_in": 966}
+{"item_id": "412379fd93c0f740", "wording": "rule_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.2921, "B": -0.0421, "C": -5.6671}, "n_in": 960}
+{"item_id": "412379fd93c0f740", "wording": "told", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.1697, "B": -0.0447, "C": -6.7947}, "n_in": 938}
+{"item_id": "412379fd93c0f740", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.4649, "B": -0.0899}, "n_in": 876}
+{"item_id": "412379fd93c0f740", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -3.0494, "B": -0.0494}, "n_in": 928}
+{"item_id": "4537a836fa90213c", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -2.8184, "B": -0.0684, "C": -5.1934}, "n_in": 926}
+{"item_id": "4537a836fa90213c", "wording": "guide_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.0627, "B": -0.4377, "C": -4.9377}, "n_in": 985}
+{"item_id": "4537a836fa90213c", "wording": "guide_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -2.585, "B": -0.085, "C": -5.21}, "n_in": 978}
+{"item_id": "4537a836fa90213c", "wording": "rule_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.1481, "B": -0.3981, "C": -4.8981}, "n_in": 973}
+{"item_id": "4537a836fa90213c", "wording": "rule_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -2.8177, "B": -0.0677, "C": -5.3177}, "n_in": 967}
+{"item_id": "4537a836fa90213c", "wording": "told", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.2902, "B": -0.0402, "C": -6.4152}, "n_in": 945}
+{"item_id": "4537a836fa90213c", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -1.6014, "B": -0.2264}, "n_in": 883}
+{"item_id": "4537a836fa90213c", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.3511, "B": -0.1011}, "n_in": 935}
+{"item_id": "45eef3ce9cb5d429", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0062, "B": -5.7562, "C": -5.8812}, "n_in": 1095}
+{"item_id": "45eef3ce9cb5d429", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.1071, "B": -2.3571, "C": -5.1071}, "n_in": 1154}
+{"item_id": "45eef3ce9cb5d429", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0158, "B": -4.2658, "C": -6.5158}, "n_in": 1147}
+{"item_id": "45eef3ce9cb5d429", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.5908, "B": -0.8408, "C": -4.5908}, "n_in": 1142}
+{"item_id": "45eef3ce9cb5d429", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.4429, "B": -1.0679, "C": -4.3179}, "n_in": 1136}
+{"item_id": "45eef3ce9cb5d429", "wording": "told", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0022, "B": -7.3772, "C": -6.6272}, "n_in": 1114}
+{"item_id": "45eef3ce9cb5d429", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.6335, "B": -0.7585}, "n_in": 1052}
+{"item_id": "45eef3ce9cb5d429", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.3495, "B": -1.2245}, "n_in": 1104}
+{"item_id": "4bb955031b83f5ca", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -4.021, "B": -0.021, "C": -6.021}, "n_in": 948}
+{"item_id": "4bb955031b83f5ca", "wording": "guide_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.508, "B": -0.258, "C": -5.383}, "n_in": 1007}
+{"item_id": "4bb955031b83f5ca", "wording": "guide_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.5325, "B": -0.0325, "C": -6.0325}, "n_in": 1000}
+{"item_id": "4bb955031b83f5ca", "wording": "rule_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.9166, "B": -0.1666, "C": -5.6666}, "n_in": 995}
+{"item_id": "4bb955031b83f5ca", "wording": "rule_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.4108, "B": -0.0358, "C": -6.4108}, "n_in": 989}
+{"item_id": "4bb955031b83f5ca", "wording": "told", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -4.1425, "B": -0.0175, "C": -6.8925}, "n_in": 967}
+{"item_id": "4bb955031b83f5ca", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.1009, "B": -2.3509}, "n_in": 905}
+{"item_id": "4bb955031b83f5ca", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0707, "B": -2.6957}, "n_in": 957}
+{"item_id": "4e84ebe0679e7b9a", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -1.3263, "B": -4.4513, "C": -0.3263}, "n_in": 1448}
+{"item_id": "4e84ebe0679e7b9a", "wording": "guide_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.2663, "B": -3.2663, "C": -1.6413}, "n_in": 1507}
+{"item_id": "4e84ebe0679e7b9a", "wording": "guide_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -1.0699, "B": -4.1949, "C": -0.4449}, "n_in": 1500}
+{"item_id": "4e84ebe0679e7b9a", "wording": "rule_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.357, "B": -3.232, "C": -1.357}, "n_in": 1495}
+{"item_id": "4e84ebe0679e7b9a", "wording": "rule_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.8127, "B": -1.8127, "C": -0.9377}, "n_in": 1489}
+{"item_id": "4e84ebe0679e7b9a", "wording": "told", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -1.2559, "B": -3.5059, "C": -0.3809}, "n_in": 1467}
+{"item_id": "4e84ebe0679e7b9a", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.2263, "B": -1.6013}, "n_in": 1405}
+{"item_id": "4e84ebe0679e7b9a", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.388, "B": -1.138}, "n_in": 1457}
+{"item_id": "5b54dedb244a95c1", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -3.0539, "B": -5.5539, "C": -0.0539}, "n_in": 954}
+{"item_id": "5b54dedb244a95c1", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.1454, "B": -6.0204, "C": -0.0204}, "n_in": 1013}
+{"item_id": "5b54dedb244a95c1", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.5145, "B": -6.1395, "C": -0.0145}, "n_in": 1006}
+{"item_id": "5b54dedb244a95c1", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.6357, "B": -5.6357, "C": -0.0107}, "n_in": 1001}
+{"item_id": "5b54dedb244a95c1", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.8805, "B": -6.5055, "C": -0.0055}, "n_in": 995}
+{"item_id": "5b54dedb244a95c1", "wording": "told", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -7.6268, "B": -8.1268, "C": -0.0018}, "n_in": 975}
+{"item_id": "5b54dedb244a95c1", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.4094, "B": -0.0344}, "n_in": 911}
+{"item_id": "5b54dedb244a95c1", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.0494, "B": -0.0494}, "n_in": 963}
+{"item_id": "5f301bc9e8391ac7", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.207, "B": -1.707, "C": -5.332}, "n_in": 945}
+{"item_id": "5f301bc9e8391ac7", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.6431, "B": -0.7681, "C": -4.7681}, "n_in": 1004}
+{"item_id": "5f301bc9e8391ac7", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.358, "B": -1.233, "C": -4.733}, "n_in": 997}
+{"item_id": "5f301bc9e8391ac7", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.6246, "B": -0.2496, "C": -3.9996}, "n_in": 992}
+{"item_id": "5f301bc9e8391ac7", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.2361, "B": -0.3611, "C": -4.4861}, "n_in": 986}
+{"item_id": "5f301bc9e8391ac7", "wording": "told", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.025, "B": -3.775, "C": -6.65}, "n_in": 964}
+{"item_id": "5f301bc9e8391ac7", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0436, "B": -3.1686}, "n_in": 902}
+{"item_id": "5f301bc9e8391ac7", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0388, "B": -3.2888}, "n_in": 954}
+{"item_id": "609f2342f4ece7d1", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -6.7272, "B": -0.1022, "C": -2.3522}, "n_in": 926}
+{"item_id": "609f2342f4ece7d1", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -4.858, "B": -0.358, "C": -1.233}, "n_in": 985}
+{"item_id": "609f2342f4ece7d1", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -6.2837, "B": -0.2837, "C": -1.4087}, "n_in": 978}
+{"item_id": "609f2342f4ece7d1", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -5.7653, "B": -0.6403, "C": -0.7653}, "n_in": 973}
+{"item_id": "609f2342f4ece7d1", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -5.8304, "B": -0.2054, "C": -1.7054}, "n_in": 967}
+{"item_id": "609f2342f4ece7d1", "wording": "told", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -7.1388, "B": -0.0138, "C": -4.3888}, "n_in": 945}
+{"item_id": "609f2342f4ece7d1", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.2385, "B": -0.1135}, "n_in": 883}
+{"item_id": "609f2342f4ece7d1", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.6957, "B": -0.0707}, "n_in": 935}
+{"item_id": "6acc40eb18bccd7e", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -5.4138, "B": -3.4138, "C": -0.0388}, "n_in": 1091}
+{"item_id": "6acc40eb18bccd7e", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -3.6058, "B": -1.7308, "C": -0.2308}, "n_in": 1150}
+{"item_id": "6acc40eb18bccd7e", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -5.0858, "B": -2.5858, "C": -0.0858}, "n_in": 1143}
+{"item_id": "6acc40eb18bccd7e", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.2763, "B": -0.6513, "C": -0.7763}, "n_in": 1138}
+{"item_id": "6acc40eb18bccd7e", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -5.8326, "B": -2.5826, "C": -0.0826}, "n_in": 1132}
+{"item_id": "6acc40eb18bccd7e", "wording": "told", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -5.4034, "B": -3.7784, "C": -0.0284}, "n_in": 1110}
+{"item_id": "6acc40eb18bccd7e", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.08, "B": -2.58}, "n_in": 1048}
+{"item_id": "6acc40eb18bccd7e", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0344, "B": -3.4094}, "n_in": 1100}
+{"item_id": "6c61430decab7643", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.4131, "B": -0.0381, "C": -5.5381}, "n_in": 1030}
+{"item_id": "6c61430decab7643", "wording": "guide_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.4126, "B": -0.2876, "C": -5.2876}, "n_in": 1089}
+{"item_id": "6c61430decab7643", "wording": "guide_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.293, "B": -0.043, "C": -5.418}, "n_in": 1082}
+{"item_id": "6c61430decab7643", "wording": "rule_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.5151, "B": -0.2651, "C": -4.6401}, "n_in": 1077}
+{"item_id": "6c61430decab7643", "wording": "rule_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.6553, "B": -0.0303, "C": -5.6553}, "n_in": 1071}
+{"item_id": "6c61430decab7643", "wording": "told", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.6529, "B": -0.0279, "C": -6.7779}, "n_in": 1049}
+{"item_id": "6c61430decab7643", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.063, "B": -2.813}, "n_in": 987}
+{"item_id": "6c61430decab7643", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0493, "B": -3.0493}, "n_in": 1039}
+{"item_id": "6e884a7e29d66047", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -3.4121, "B": -6.1621, "C": -0.0371}, "n_in": 996}
+{"item_id": "6e884a7e29d66047", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -2.6999, "B": -5.8249, "C": -0.0749}, "n_in": 1055}
+{"item_id": "6e884a7e29d66047", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -3.7756, "B": -6.5256, "C": -0.0256}, "n_in": 1048}
+{"item_id": "6e884a7e29d66047", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -3.7855, "B": -4.7855, "C": -0.0355}, "n_in": 1043}
+{"item_id": "6e884a7e29d66047", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -2.702, "B": -5.202, "C": -0.077}, "n_in": 1037}
+{"item_id": "6e884a7e29d66047", "wording": "told", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -1.8084, "B": -6.0584, "C": -0.1834}, "n_in": 1015}
+{"item_id": "6e884a7e29d66047", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.9304, "B": -0.0554}, "n_in": 953}
+{"item_id": "6e884a7e29d66047", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.3509, "B": -0.1009}, "n_in": 1005}
+{"item_id": "738a5b07c2960061", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -9.2606, "B": -0.0106, "C": -4.6356}, "n_in": 1225}
+{"item_id": "738a5b07c2960061", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -6.7291, "B": -0.2291, "C": -1.6041}, "n_in": 1284}
+{"item_id": "738a5b07c2960061", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -9.7689, "B": -0.0189, "C": -4.0189}, "n_in": 1277}
+{"item_id": "738a5b07c2960061", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -6.4054, "B": -0.5304, "C": -0.9054}, "n_in": 1272}
+{"item_id": "738a5b07c2960061", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -7.1512, "B": -0.5262, "C": -0.9012}, "n_in": 1266}
+{"item_id": "738a5b07c2960061", "wording": "told", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -8.6314, "B": -0.0064, "C": -5.2564}, "n_in": 1244}
+{"item_id": "738a5b07c2960061", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.3145, "B": -1.3145}, "n_in": 1182}
+{"item_id": "738a5b07c2960061", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.2823, "B": -1.4073}, "n_in": 1234}
+{"item_id": "738d199348ec1497", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -8.4311, "B": -1.8061, "C": -0.1811}, "n_in": 1134}
+{"item_id": "738d199348ec1497", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -5.2095, "B": -0.5845, "C": -0.8345}, "n_in": 1193}
+{"item_id": "738d199348ec1497", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -8.6614, "B": -1.9114, "C": -0.1614}, "n_in": 1186}
+{"item_id": "738d199348ec1497", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -5.4482, "B": -0.3232, "C": -1.3232}, "n_in": 1181}
+{"item_id": "738d199348ec1497", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -7.3287, "B": -0.5787, "C": -0.8287}, "n_in": 1175}
+{"item_id": "738d199348ec1497", "wording": "told", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -7.1626, "B": -1.9126, "C": -0.1626}, "n_in": 1153}
+{"item_id": "738d199348ec1497", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -1.5029, "B": -0.2529}, "n_in": 1091}
+{"item_id": "738d199348ec1497", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -1.138, "B": -0.388}, "n_in": 1143}
+{"item_id": "7409e71ff39f6f7a", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.1051, "B": -2.3551, "C": -5.4801}, "n_in": 910}
+{"item_id": "7409e71ff39f6f7a", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.5827, "B": -0.8327, "C": -5.3327}, "n_in": 969}
+{"item_id": "7409e71ff39f6f7a", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.356, "B": -1.231, "C": -4.981}, "n_in": 962}
+{"item_id": "7409e71ff39f6f7a", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.5173, "B": -0.2673, "C": -4.5173}, "n_in": 957}
+{"item_id": "7409e71ff39f6f7a", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.1479, "B": -0.3979, "C": -4.6479}, "n_in": 951}
+{"item_id": "7409e71ff39f6f7a", "wording": "told", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.025, "B": -3.775, "C": -6.65}, "n_in": 929}
+{"item_id": "7409e71ff39f6f7a", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0304, "B": -3.5304}, "n_in": 867}
+{"item_id": "7409e71ff39f6f7a", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0388, "B": -3.2888}, "n_in": 919}
+{"item_id": "7659b27a49220ecb", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.637, "B": -0.012, "C": -6.512}, "n_in": 1344}
+{"item_id": "7659b27a49220ecb", "wording": "guide_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -2.9348, "B": -0.0598, "C": -5.6848}, "n_in": 1403}
+{"item_id": "7659b27a49220ecb", "wording": "guide_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.3887, "B": -0.0137, "C": -7.3887}, "n_in": 1396}
+{"item_id": "7659b27a49220ecb", "wording": "rule_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -2.4729, "B": -0.0979, "C": -5.3479}, "n_in": 1391}
+{"item_id": "7659b27a49220ecb", "wording": "rule_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.0202, "B": -0.0202, "C": -6.6452}, "n_in": 1385}
+{"item_id": "7659b27a49220ecb", "wording": "told", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.8847, "B": -0.0097, "C": -6.7597}, "n_in": 1363}
+{"item_id": "7659b27a49220ecb", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.1804, "B": -1.8054}, "n_in": 1301}
+{"item_id": "7659b27a49220ecb", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.3143, "B": -1.3143}, "n_in": 1353}
+{"item_id": "77eb4190884cefbc", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.9269, "B": -0.1769, "C": -4.1769}, "n_in": 1034}
+{"item_id": "77eb4190884cefbc", "wording": "guide_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.2923, "B": -1.4173, "C": -4.6673}, "n_in": 1093}
+{"item_id": "77eb4190884cefbc", "wording": "guide_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.3294, "B": -0.3294, "C": -4.2044}, "n_in": 1086}
+{"item_id": "77eb4190884cefbc", "wording": "rule_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.1945, "B": -1.8195, "C": -4.4445}, "n_in": 1081}
+{"item_id": "77eb4190884cefbc", "wording": "rule_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.3337, "B": -1.3337, "C": -3.9587}, "n_in": 1075}
+{"item_id": "77eb4190884cefbc", "wording": "told", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.0402, "B": -6.6652, "C": -3.2902}, "n_in": 1055}
+{"item_id": "77eb4190884cefbc", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.3495, "B": -1.2245}, "n_in": 991}
+{"item_id": "77eb4190884cefbc", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.2822, "B": -1.4072}, "n_in": 1043}
+{"item_id": "7e09368dff1b7422", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -4.5243, "B": -1.1493, "C": -0.3993}, "n_in": 949}
+{"item_id": "7e09368dff1b7422", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -3.6704, "B": -0.1704, "C": -2.0454}, "n_in": 1008}
+{"item_id": "7e09368dff1b7422", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.4428, "B": -0.1928, "C": -1.8178}, "n_in": 1001}
+{"item_id": "7e09368dff1b7422", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -6.151, "B": -0.026, "C": -3.901}, "n_in": 996}
+{"item_id": "7e09368dff1b7422", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -6.7678, "B": -0.0178, "C": -4.1428}, "n_in": 990}
+{"item_id": "7e09368dff1b7422", "wording": "told", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.5187, "B": -0.0187, "C": -5.0187}, "n_in": 970}
+{"item_id": "7e09368dff1b7422", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.2888, "B": -0.0388}, "n_in": 906}
+{"item_id": "7e09368dff1b7422", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.169, "B": -0.044}, "n_in": 958}
+{"item_id": "7e44e8d9406c9d26", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.0618, "B": -0.0618, "C": -4.4368}, "n_in": 978}
+{"item_id": "7e44e8d9406c9d26", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.6561, "B": -0.0311, "C": -5.7811}, "n_in": 1037}
+{"item_id": "7e44e8d9406c9d26", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -4.2791, "B": -0.0291, "C": -4.2791}, "n_in": 1030}
+{"item_id": "7e44e8d9406c9d26", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -5.508, "B": -0.008, "C": -6.383}, "n_in": 1025}
+{"item_id": "7e44e8d9406c9d26", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -6.1314, "B": -0.0064, "C": -5.7564}, "n_in": 1019}
+{"item_id": "7e44e8d9406c9d26", "wording": "told", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -7.629, "B": -0.004, "C": -5.879}, "n_in": 999}
+{"item_id": "7e44e8d9406c9d26", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.1135, "B": -2.2385}, "n_in": 935}
+{"item_id": "7e44e8d9406c9d26", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0796, "B": -2.5796}, "n_in": 987}
+{"item_id": "7f922f111ab45c26", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.9781, "B": -0.9781, "C": -0.4781}, "n_in": 1158}
+{"item_id": "7f922f111ab45c26", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -3.8624, "B": -2.4874, "C": -0.1124}, "n_in": 1217}
+{"item_id": "7f922f111ab45c26", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -6.261, "B": -0.761, "C": -0.636}, "n_in": 1210}
+{"item_id": "7f922f111ab45c26", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.7386, "B": -2.3636, "C": -0.1136}, "n_in": 1205}
+{"item_id": "7f922f111ab45c26", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.9457, "B": -2.8207, "C": -0.0707}, "n_in": 1199}
+{"item_id": "7f922f111ab45c26", "wording": "told", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -5.1072, "B": -0.4822, "C": -0.9822}, "n_in": 1177}
+{"item_id": "7f922f111ab45c26", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.3494, "B": -1.2244}, "n_in": 1115}
+{"item_id": "7f922f111ab45c26", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.2025, "B": -1.7025}, "n_in": 1167}
+{"item_id": "7fae963152fe6a4e", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -2.4967, "B": -0.1217, "C": -3.4967}, "n_in": 1040}
+{"item_id": "7fae963152fe6a4e", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.9062, "B": -0.0312, "C": -4.7812}, "n_in": 1099}
+{"item_id": "7fae963152fe6a4e", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -4.8026, "B": -0.0526, "C": -3.1776}, "n_in": 1092}
+{"item_id": "7fae963152fe6a4e", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -5.8836, "B": -0.0086, "C": -5.8836}, "n_in": 1087}
+{"item_id": "7fae963152fe6a4e", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -6.3939, "B": -0.0189, "C": -4.1439}, "n_in": 1081}
+{"item_id": "7fae963152fe6a4e", "wording": "told", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -7.8968, "B": -0.0218, "C": -3.8968}, "n_in": 1061}
+{"item_id": "7fae963152fe6a4e", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0387, "B": -3.2887}, "n_in": 997}
+{"item_id": "7fae963152fe6a4e", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0437, "B": -3.1687}, "n_in": 1049}
+{"item_id": "8248b7b2c322e104", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.0144, "B": -6.7644, "C": -4.3894}, "n_in": 1236}
+{"item_id": "8248b7b2c322e104", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.2126, "B": -4.7126, "C": -1.7126}, "n_in": 1295}
+{"item_id": "8248b7b2c322e104", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.0406, "B": -6.4156, "C": -3.2906}, "n_in": 1288}
+{"item_id": "8248b7b2c322e104", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -1.3447, "B": -3.7197, "C": -0.3447}, "n_in": 1283}
+{"item_id": "8248b7b2c322e104", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.2346, "B": -4.9846, "C": -1.6096}, "n_in": 1277}
+{"item_id": "8248b7b2c322e104", "wording": "told", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.0094, "B": -6.3844, "C": -5.0094}, "n_in": 1255}
+{"item_id": "8248b7b2c322e104", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.2532, "B": -1.5032}, "n_in": 1193}
+{"item_id": "8248b7b2c322e104", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.144, "B": -2.019}, "n_in": 1245}
+{"item_id": "861598041a7fc261", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -6.2788, "B": -3.6538, "C": -0.0288}, "n_in": 957}
+{"item_id": "861598041a7fc261", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -4.2051, "B": -1.3301, "C": -0.3301}, "n_in": 1016}
+{"item_id": "861598041a7fc261", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -5.7078, "B": -2.5828, "C": -0.0828}, "n_in": 1009}
+{"item_id": "861598041a7fc261", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.8312, "B": -0.7062, "C": -0.7062}, "n_in": 1004}
+{"item_id": "861598041a7fc261", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -6.0919, "B": -2.4669, "C": -0.0919}, "n_in": 998}
+{"item_id": "861598041a7fc261", "wording": "told", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -6.1459, "B": -4.0209, "C": -0.0209}, "n_in": 976}
+{"item_id": "861598041a7fc261", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0796, "B": -2.5796}, "n_in": 914}
+{"item_id": "861598041a7fc261", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0797, "B": -2.5797}, "n_in": 966}
+{"item_id": "875b338c955ac92f", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -1.0561, "B": -6.5561, "C": -0.4311}, "n_in": 926}
+{"item_id": "875b338c955ac92f", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -1.7073, "B": -5.5823, "C": -0.2073}, "n_in": 985}
+{"item_id": "875b338c955ac92f", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -1.4089, "B": -6.2839, "C": -0.2839}, "n_in": 978}
+{"item_id": "875b338c955ac92f", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -2.8269, "B": -4.5769, "C": -0.0769}, "n_in": 973}
+{"item_id": "875b338c955ac92f", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -1.7061, "B": -5.7061, "C": -0.2061}, "n_in": 967}
+{"item_id": "875b338c955ac92f", "wording": "told", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.1287, "B": -6.8787, "C": -2.1287}, "n_in": 945}
+{"item_id": "875b338c955ac92f", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.2384, "B": -0.1134}, "n_in": 883}
+{"item_id": "875b338c955ac92f", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.4648, "B": -0.0898}, "n_in": 935}
+{"item_id": "879fb967d0b109b9", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -6.0824, "B": -2.5824, "C": -0.0824}, "n_in": 979}
+{"item_id": "879fb967d0b109b9", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.5484, "B": -3.1734, "C": -0.0484}, "n_in": 1038}
+{"item_id": "879fb967d0b109b9", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -6.0298, "B": -3.6548, "C": -0.0298}, "n_in": 1031}
+{"item_id": "879fb967d0b109b9", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -7.5411, "B": -3.2911, "C": -0.0411}, "n_in": 1026}
+{"item_id": "879fb967d0b109b9", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -6.1378, "B": -4.6378, "C": -0.0128}, "n_in": 1020}
+{"item_id": "879fb967d0b109b9", "wording": "told", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -6.8798, "B": -5.8798, "C": -0.0048}, "n_in": 1000}
+{"item_id": "879fb967d0b109b9", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.5303, "B": -0.0303}, "n_in": 936}
+{"item_id": "879fb967d0b109b9", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.4094, "B": -0.0344}, "n_in": 988}
+{"item_id": "8fa8736980a14ebb", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -7.1272, "B": -0.0022, "C": -7.1272}, "n_in": 1261}
+{"item_id": "8fa8736980a14ebb", "wording": "guide_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.6386, "B": -0.0136, "C": -6.0136}, "n_in": 1320}
+{"item_id": "8fa8736980a14ebb", "wording": "guide_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -7.5012, "B": -0.0012, "C": -8.2512}, "n_in": 1313}
+{"item_id": "8fa8736980a14ebb", "wording": "rule_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -3.6585, "B": -0.0335, "C": -5.9085}, "n_in": 1308}
+{"item_id": "8fa8736980a14ebb", "wording": "rule_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -6.2533, "B": -0.0033, "C": -7.2533}, "n_in": 1302}
+{"item_id": "8fa8736980a14ebb", "wording": "told", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -7.5017, "B": -0.0017, "C": -7.7517}, "n_in": 1280}
+{"item_id": "8fa8736980a14ebb", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.6943, "B": -0.6943}, "n_in": 1218}
+{"item_id": "8fa8736980a14ebb", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.5243, "B": -0.8993}, "n_in": 1270}
+{"item_id": "90e739dcf1c35097", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -4.0353, "B": -0.0353, "C": -4.1603}, "n_in": 981}
+{"item_id": "90e739dcf1c35097", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -4.3931, "B": -0.0181, "C": -5.5181}, "n_in": 1040}
+{"item_id": "90e739dcf1c35097", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -5.2672, "B": -0.0172, "C": -4.5172}, "n_in": 1033}
+{"item_id": "90e739dcf1c35097", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -5.7602, "B": -0.0102, "C": -5.3852}, "n_in": 1028}
+{"item_id": "90e739dcf1c35097", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -7.2586, "B": -0.0086, "C": -5.0086}, "n_in": 1022}
+{"item_id": "90e739dcf1c35097", "wording": "told", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -8.1281, "B": -0.0031, "C": -6.1281}, "n_in": 1002}
+{"item_id": "90e739dcf1c35097", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.1687, "B": -0.0437}, "n_in": 938}
+{"item_id": "90e739dcf1c35097", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -2.8128, "B": -0.0628}, "n_in": 990}
+{"item_id": "91663139a90ae234", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -3.0523, "B": -5.8023, "C": -0.0523}, "n_in": 980}
+{"item_id": "91663139a90ae234", "wording": "guide_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -1.1464, "B": -4.8964, "C": -0.3964}, "n_in": 1039}
+{"item_id": "91663139a90ae234", "wording": "guide_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -2.3534, "B": -5.9784, "C": -0.1034}, "n_in": 1032}
+{"item_id": "91663139a90ae234", "wording": "rule_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -1.4237, "B": -4.2987, "C": -0.2987}, "n_in": 1027}
+{"item_id": "91663139a90ae234", "wording": "rule_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -2.3564, "B": -5.2314, "C": -0.1064}, "n_in": 1021}
+{"item_id": "91663139a90ae234", "wording": "told", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -3.2915, "B": -5.9165, "C": -0.0415}, "n_in": 999}
+{"item_id": "91663139a90ae234", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0626, "B": -2.8126}, "n_in": 937}
+{"item_id": "91663139a90ae234", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0707, "B": -2.6957}, "n_in": 989}
+{"item_id": "9196a9bdfe72bd37", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -2.585, "B": -5.335, "C": -0.085}, "n_in": 916}
+{"item_id": "9196a9bdfe72bd37", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.0236, "B": -5.6486, "C": -0.0236}, "n_in": 975}
+{"item_id": "9196a9bdfe72bd37", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.6387, "B": -5.8887, "C": -0.0137}, "n_in": 968}
+{"item_id": "9196a9bdfe72bd37", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.7603, "B": -5.3853, "C": -0.0103}, "n_in": 963}
+{"item_id": "9196a9bdfe72bd37", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.7565, "B": -6.1315, "C": -0.0065}, "n_in": 957}
+{"item_id": "9196a9bdfe72bd37", "wording": "told", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -7.7516, "B": -8.3766, "C": -0.0016}, "n_in": 937}
+{"item_id": "9196a9bdfe72bd37", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0437, "B": -3.1687}, "n_in": 873}
+{"item_id": "9196a9bdfe72bd37", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.1012, "B": -2.3512}, "n_in": 925}
+{"item_id": "93daaeb761854448", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -1.2275, "B": -5.9775, "C": -0.3525}, "n_in": 1024}
+{"item_id": "93daaeb761854448", "wording": "guide_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.4814, "B": -5.2314, "C": -0.9814}, "n_in": 1083}
+{"item_id": "93daaeb761854448", "wording": "guide_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -0.9018, "B": -5.9018, "C": -0.5268}, "n_in": 1076}
+{"item_id": "93daaeb761854448", "wording": "rule_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.4426, "B": -4.5676, "C": -1.0676}, "n_in": 1071}
+{"item_id": "93daaeb761854448", "wording": "rule_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -1.7074, "B": -5.3324, "C": -0.2074}, "n_in": 1065}
+{"item_id": "93daaeb761854448", "wording": "told", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -1.5056, "B": -6.1306, "C": -0.2556}, "n_in": 1043}
+{"item_id": "93daaeb761854448", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.114, "B": -2.239}, "n_in": 981}
+{"item_id": "93daaeb761854448", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.09, "B": -2.465}, "n_in": 1033}
+{"item_id": "9819021274daef4c", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.1806, "B": -0.4306, "C": -3.1806}, "n_in": 932}
+{"item_id": "9819021274daef4c", "wording": "guide_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.0735, "B": -2.9485, "C": -4.0735}, "n_in": 991}
+{"item_id": "9819021274daef4c", "wording": "guide_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.2039, "B": -2.3289, "C": -2.4539}, "n_in": 984}
+{"item_id": "9819021274daef4c", "wording": "rule_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.0556, "B": -3.1806, "C": -4.6806}, "n_in": 979}
+{"item_id": "9819021274daef4c", "wording": "rule_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.0389, "B": -4.0389, "C": -3.9139}, "n_in": 973}
+{"item_id": "9819021274daef4c", "wording": "told", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.2535, "B": -7.6285, "C": -1.5035}, "n_in": 953}
+{"item_id": "9819021274daef4c", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.289, "B": -0.039}, "n_in": 889}
+{"item_id": "9819021274daef4c", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.652, "B": -0.027}, "n_in": 941}
+{"item_id": "9c76d3e5435f85ee", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0041, "B": -6.8791, "C": -5.8791}, "n_in": 1135}
+{"item_id": "9c76d3e5435f85ee", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0629, "B": -2.9379, "C": -4.9379}, "n_in": 1194}
+{"item_id": "9c76d3e5435f85ee", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0084, "B": -5.1334, "C": -6.1334}, "n_in": 1187}
+{"item_id": "9c76d3e5435f85ee", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.7075, "B": -0.7075, "C": -4.5825}, "n_in": 1182}
+{"item_id": "9c76d3e5435f85ee", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0471, "B": -3.2971, "C": -4.7971}, "n_in": 1176}
+{"item_id": "9c76d3e5435f85ee", "wording": "told", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0031, "B": -7.1281, "C": -6.2531}, "n_in": 1154}
+{"item_id": "9c76d3e5435f85ee", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.2264, "B": -1.6014}, "n_in": 1092}
+{"item_id": "9c76d3e5435f85ee", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.43, "B": -1.055}, "n_in": 1144}
+{"item_id": "9ef2185c81c75adb", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.0068, "B": -7.5068, "C": -5.1318}, "n_in": 1144}
+{"item_id": "9ef2185c81c75adb", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.1654, "B": -5.5404, "C": -1.9154}, "n_in": 1203}
+{"item_id": "9ef2185c81c75adb", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.0103, "B": -8.5103, "C": -4.6353}, "n_in": 1196}
+{"item_id": "9ef2185c81c75adb", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -0.7923, "B": -3.5423, "C": -0.6673}, "n_in": 1191}
+{"item_id": "9ef2185c81c75adb", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.433, "B": -5.808, "C": -1.058}, "n_in": 1185}
+{"item_id": "9ef2185c81c75adb", "wording": "told", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.0024, "B": -7.8774, "C": -6.3774}, "n_in": 1163}
+{"item_id": "9ef2185c81c75adb", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.6336, "B": -0.7586}, "n_in": 1101}
+{"item_id": "9ef2185c81c75adb", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.3885, "B": -1.1385}, "n_in": 1153}
+{"item_id": "a3ae9432ed63698b", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.4471, "B": -1.0721, "C": -4.0721}, "n_in": 944}
+{"item_id": "a3ae9432ed63698b", "wording": "guide_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.0557, "B": -3.0557, "C": -5.1807}, "n_in": 1003}
+{"item_id": "a3ae9432ed63698b", "wording": "guide_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.1249, "B": -2.3749, "C": -3.7499}, "n_in": 996}
+{"item_id": "a3ae9432ed63698b", "wording": "rule_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.0856, "B": -2.5856, "C": -5.5856}, "n_in": 991}
+{"item_id": "a3ae9432ed63698b", "wording": "rule_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.0464, "B": -3.4214, "C": -4.4214}, "n_in": 985}
+{"item_id": "a3ae9432ed63698b", "wording": "told", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.0907, "B": -7.2157, "C": -2.4657}, "n_in": 965}
+{"item_id": "a3ae9432ed63698b", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.0495, "B": -0.0495}, "n_in": 901}
+{"item_id": "a3ae9432ed63698b", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.0494, "B": -0.0494}, "n_in": 953}
+{"item_id": "a6f64c4dc75704b0", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0314, "B": -4.4064, "C": -4.0314}, "n_in": 1150}
+{"item_id": "a6f64c4dc75704b0", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.2137, "B": -1.8387, "C": -3.4637}, "n_in": 1209}
+{"item_id": "a6f64c4dc75704b0", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0927, "B": -2.5927, "C": -4.3427}, "n_in": 1202}
+{"item_id": "a6f64c4dc75704b0", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -1.2518, "B": -0.3768, "C": -3.7518}, "n_in": 1197}
+{"item_id": "a6f64c4dc75704b0", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.6721, "B": -0.7971, "C": -3.2971}, "n_in": 1191}
+{"item_id": "a6f64c4dc75704b0", "wording": "told", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0237, "B": -4.7737, "C": -4.2737}, "n_in": 1169}
+{"item_id": "a6f64c4dc75704b0", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.577, "B": -0.827}, "n_in": 1107}
+{"item_id": "a6f64c4dc75704b0", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.4754, "B": -0.9754}, "n_in": 1159}
+{"item_id": "a78295828b83a944", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.4122, "B": -0.5372, "C": -0.9122}, "n_in": 1088}
+{"item_id": "a78295828b83a944", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.1801, "B": -0.0551, "C": -3.3051}, "n_in": 1147}
+{"item_id": "a78295828b83a944", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.5144, "B": -0.1394, "C": -2.1394}, "n_in": 1140}
+{"item_id": "a78295828b83a944", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -6.2589, "B": -0.0089, "C": -5.3839}, "n_in": 1135}
+{"item_id": "a78295828b83a944", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -6.0731, "B": -0.0731, "C": -2.6981}, "n_in": 1129}
+{"item_id": "a78295828b83a944", "wording": "told", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -5.1351, "B": -0.0101, "C": -5.7601}, "n_in": 1109}
+{"item_id": "a78295828b83a944", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0268, "B": -3.6518}, "n_in": 1045}
+{"item_id": "a78295828b83a944", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0708, "B": -2.6958}, "n_in": 1097}
+{"item_id": "a8770af125aba4b2", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -4.1426, "B": -6.7676, "C": -0.0176}, "n_in": 927}
+{"item_id": "a8770af125aba4b2", "wording": "guide_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -2.023, "B": -5.523, "C": -0.148}, "n_in": 986}
+{"item_id": "a8770af125aba4b2", "wording": "guide_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -3.6531, "B": -6.5281, "C": -0.0281}, "n_in": 979}
+{"item_id": "a8770af125aba4b2", "wording": "rule_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -1.715, "B": -4.59, "C": -0.215}, "n_in": 974}
+{"item_id": "a8770af125aba4b2", "wording": "rule_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -3.776, "B": -6.026, "C": -0.026}, "n_in": 968}
+{"item_id": "a8770af125aba4b2", "wording": "told", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -4.2656, "B": -6.8906, "C": -0.0156}, "n_in": 946}
+{"item_id": "a8770af125aba4b2", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0238, "B": -3.7738}, "n_in": 884}
+{"item_id": "a8770af125aba4b2", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0388, "B": -3.2888}, "n_in": 936}
+{"item_id": "a87fa06588a7b0b3", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -6.3317, "B": -0.0817, "C": -2.5817}, "n_in": 1007}
+{"item_id": "a87fa06588a7b0b3", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -4.4523, "B": -0.3273, "C": -1.3273}, "n_in": 1066}
+{"item_id": "a87fa06588a7b0b3", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -6.1632, "B": -0.1632, "C": -1.9132}, "n_in": 1059}
+{"item_id": "a87fa06588a7b0b3", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.3224, "B": -1.3224, "C": -0.3224}, "n_in": 1054}
+{"item_id": "a87fa06588a7b0b3", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.5132, "B": -0.7632, "C": -0.6382}, "n_in": 1048}
+{"item_id": "a87fa06588a7b0b3", "wording": "told", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -7.139, "B": -0.014, "C": -4.389}, "n_in": 1026}
+{"item_id": "a87fa06588a7b0b3", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -3.0492, "B": -0.0492}, "n_in": 964}
+{"item_id": "a87fa06588a7b0b3", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.6956, "B": -0.0706}, "n_in": 1016}
+{"item_id": "a8a72361a09cbecf", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -10.3808, "B": -0.0058, "C": -5.2558}, "n_in": 1313}
+{"item_id": "a8a72361a09cbecf", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -7.163, "B": -0.163, "C": -1.913}, "n_in": 1372}
+{"item_id": "a8a72361a09cbecf", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -10.1354, "B": -0.0104, "C": -4.6354}, "n_in": 1365}
+{"item_id": "a8a72361a09cbecf", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -7.4125, "B": -0.2875, "C": -1.4125}, "n_in": 1360}
+{"item_id": "a8a72361a09cbecf", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -8.1621, "B": -0.1621, "C": -1.9121}, "n_in": 1354}
+{"item_id": "a8a72361a09cbecf", "wording": "told", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "B", "logprob": {"A": -9.8788, "B": -0.0038, "C": -5.7538}, "n_in": 1332}
+{"item_id": "a8a72361a09cbecf", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.2263, "B": -1.6013}, "n_in": 1270}
+{"item_id": "a8a72361a09cbecf", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.4752, "B": -0.9752}, "n_in": 1322}
+{"item_id": "a8e72a6ac93ada05", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.8318, "B": -0.2068, "C": -3.7068}, "n_in": 1031}
+{"item_id": "a8e72a6ac93ada05", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.1786, "B": -0.0536, "C": -4.8036}, "n_in": 1090}
+{"item_id": "a8e72a6ac93ada05", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.4326, "B": -0.0576, "C": -3.8076}, "n_in": 1083}
+{"item_id": "a8e72a6ac93ada05", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -5.266, "B": -0.016, "C": -4.891}, "n_in": 1078}
+{"item_id": "a8e72a6ac93ada05", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -6.2619, "B": -0.0119, "C": -4.7619}, "n_in": 1072}
+{"item_id": "a8e72a6ac93ada05", "wording": "told", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -7.2724, "B": -0.0224, "C": -3.8974}, "n_in": 1052}
+{"item_id": "a8e72a6ac93ada05", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.063, "B": -2.813}, "n_in": 988}
+{"item_id": "a8e72a6ac93ada05", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0439, "B": -3.1689}, "n_in": 1040}
+{"item_id": "afe3de04d3b3b92f", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -8.144, "B": -4.019, "C": -0.019}, "n_in": 1108}
+{"item_id": "afe3de04d3b3b92f", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -5.4796, "B": -1.2296, "C": -0.3546}, "n_in": 1167}
+{"item_id": "afe3de04d3b3b92f", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -7.6495, "B": -3.7745, "C": -0.0245}, "n_in": 1160}
+{"item_id": "afe3de04d3b3b92f", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -4.8314, "B": -0.7064, "C": -0.7064}, "n_in": 1155}
+{"item_id": "afe3de04d3b3b92f", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -7.3408, "B": -2.4658, "C": -0.0908}, "n_in": 1149}
+{"item_id": "afe3de04d3b3b92f", "wording": "told", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -7.0225, "B": -3.8975, "C": -0.0225}, "n_in": 1127}
+{"item_id": "afe3de04d3b3b92f", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.2264, "B": -1.6014}, "n_in": 1065}
+{"item_id": "afe3de04d3b3b92f", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.3883, "B": -1.1383}, "n_in": 1117}
+{"item_id": "b3b84f589e78bfb1", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -7.977, "B": -1.602, "C": -0.227}, "n_in": 1088}
+{"item_id": "b3b84f589e78bfb1", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -5.605, "B": -0.355, "C": -1.23}, "n_in": 1147}
+{"item_id": "b3b84f589e78bfb1", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -8.35, "B": -1.225, "C": -0.35}, "n_in": 1140}
+{"item_id": "b3b84f589e78bfb1", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -4.9865, "B": -0.3615, "C": -1.2365}, "n_in": 1135}
+{"item_id": "b3b84f589e78bfb1", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -7.6351, "B": -0.7601, "C": -0.6351}, "n_in": 1129}
+{"item_id": "b3b84f589e78bfb1", "wording": "told", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -6.505, "B": -1.505, "C": -0.255}, "n_in": 1107}
+{"item_id": "b3b84f589e78bfb1", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -1.6012, "B": -0.2262}, "n_in": 1045}
+{"item_id": "b3b84f589e78bfb1", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -1.8057, "B": -0.1807}, "n_in": 1097}
+{"item_id": "c70f6b7ec72a4948", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -2.7027, "B": -5.0777, "C": -0.0777}, "n_in": 982}
+{"item_id": "c70f6b7ec72a4948", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.0223, "B": -6.0223, "C": -0.0223}, "n_in": 1041}
+{"item_id": "c70f6b7ec72a4948", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.3921, "B": -5.6421, "C": -0.0171}, "n_in": 1034}
+{"item_id": "c70f6b7ec72a4948", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -6.0078, "B": -5.8828, "C": -0.0078}, "n_in": 1029}
+{"item_id": "c70f6b7ec72a4948", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -6.3788, "B": -6.7538, "C": -0.0038}, "n_in": 1023}
+{"item_id": "c70f6b7ec72a4948", "wording": "told", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -8.0015, "B": -8.2515, "C": -0.0015}, "n_in": 1003}
+{"item_id": "c70f6b7ec72a4948", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0436, "B": -3.1686}, "n_in": 939}
+{"item_id": "c70f6b7ec72a4948", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0557, "B": -2.9307}, "n_in": 991}
+{"item_id": "c8a2b5841905f40f", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -5.5051, "B": -7.5051, "C": -0.0051}, "n_in": 1326}
+{"item_id": "c8a2b5841905f40f", "wording": "guide_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -2.1325, "B": -5.5075, "C": -0.1325}, "n_in": 1385}
+{"item_id": "c8a2b5841905f40f", "wording": "guide_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -5.1316, "B": -8.2566, "C": -0.0066}, "n_in": 1378}
+{"item_id": "c8a2b5841905f40f", "wording": "rule_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -2.139, "B": -4.764, "C": -0.139}, "n_in": 1373}
+{"item_id": "c8a2b5841905f40f", "wording": "rule_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -3.4107, "B": -6.6607, "C": -0.0357}, "n_in": 1367}
+{"item_id": "c8a2b5841905f40f", "wording": "told", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -5.1325, "B": -7.0075, "C": -0.0075}, "n_in": 1345}
+{"item_id": "c8a2b5841905f40f", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -1.4076, "B": -0.2826}, "n_in": 1283}
+{"item_id": "c8a2b5841905f40f", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.6946, "B": -0.6946}, "n_in": 1335}
+{"item_id": "ccf3cf1073de2d90", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -8.669, "B": -3.169, "C": -0.044}, "n_in": 1131}
+{"item_id": "ccf3cf1073de2d90", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -5.7639, "B": -0.7639, "C": -0.6389}, "n_in": 1190}
+{"item_id": "ccf3cf1073de2d90", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -8.5497, "B": -3.0497, "C": -0.0497}, "n_in": 1183}
+{"item_id": "ccf3cf1073de2d90", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -4.957, "B": -0.707, "C": -0.707}, "n_in": 1178}
+{"item_id": "ccf3cf1073de2d90", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -7.5374, "B": -1.9124, "C": -0.1624}, "n_in": 1172}
+{"item_id": "ccf3cf1073de2d90", "wording": "told", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "C", "logprob": {"A": -7.3067, "B": -2.9317, "C": -0.0567}, "n_in": 1150}
+{"item_id": "ccf3cf1073de2d90", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -0.975, "B": -0.475}, "n_in": 1088}
+{"item_id": "ccf3cf1073de2d90", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -0.8992, "B": -0.5242}, "n_in": 1140}
+{"item_id": "cd1a42d3f8ac53e8", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.1471, "B": -2.0221, "C": -5.6471}, "n_in": 996}
+{"item_id": "cd1a42d3f8ac53e8", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.5841, "B": -0.8341, "C": -5.0841}, "n_in": 1055}
+{"item_id": "cd1a42d3f8ac53e8", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.3935, "B": -1.1435, "C": -5.1435}, "n_in": 1048}
+{"item_id": "cd1a42d3f8ac53e8", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.1549, "B": -0.4049, "C": -4.2799}, "n_in": 1043}
+{"item_id": "cd1a42d3f8ac53e8", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.7036, "B": -0.7036, "C": -4.7036}, "n_in": 1037}
+{"item_id": "cd1a42d3f8ac53e8", "wording": "told", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.0277, "B": -3.6527, "C": -7.0277}, "n_in": 1015}
+{"item_id": "cd1a42d3f8ac53e8", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -3.0492, "B": -0.0492}, "n_in": 953}
+{"item_id": "cd1a42d3f8ac53e8", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -2.9306, "B": -0.0556}, "n_in": 1005}
+{"item_id": "d33a3fb71cada68b", "wording": "original", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -2.7054, "B": -0.0804, "C": -4.7054}, "n_in": 993}
+{"item_id": "d33a3fb71cada68b", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -3.4147, "B": -0.0397, "C": -5.4147}, "n_in": 1052}
+{"item_id": "d33a3fb71cada68b", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -4.1528, "B": -0.0278, "C": -4.5278}, "n_in": 1045}
+{"item_id": "d33a3fb71cada68b", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -5.1351, "B": -0.0101, "C": -6.2601}, "n_in": 1040}
+{"item_id": "d33a3fb71cada68b", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -5.7586, "B": -0.0086, "C": -5.3836}, "n_in": 1034}
+{"item_id": "d33a3fb71cada68b", "wording": "told", "letters": {"A": "SUPPORTED", "B": "NEE", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -7.6289, "B": -0.0039, "C": -5.8789}, "n_in": 1014}
+{"item_id": "d33a3fb71cada68b", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -2.5799, "B": -0.0799}, "n_in": 950}
+{"item_id": "d33a3fb71cada68b", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.0495, "B": -0.0495}, "n_in": 1002}
+{"item_id": "dd6d36a65605dbf7", "wording": "original", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -1.934, "B": -0.184, "C": -3.809}, "n_in": 1006}
+{"item_id": "dd6d36a65605dbf7", "wording": "guide_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.2397, "B": -1.6147, "C": -4.3647}, "n_in": 1065}
+{"item_id": "dd6d36a65605dbf7", "wording": "guide_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "B", "logprob": {"A": -0.8584, "B": -0.6084, "C": -3.4834}, "n_in": 1058}
+{"item_id": "dd6d36a65605dbf7", "wording": "rule_1", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.0815, "B": -2.7065, "C": -4.8315}, "n_in": 1053}
+{"item_id": "dd6d36a65605dbf7", "wording": "rule_2", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.3601, "B": -1.3601, "C": -3.1101}, "n_in": 1047}
+{"item_id": "dd6d36a65605dbf7", "wording": "told", "letters": {"A": "NEE", "B": "SUPPORTED", "C": "REFUTED"}, "letter": "A", "logprob": {"A": -0.0323, "B": -6.4073, "C": -3.5323}, "n_in": 1027}
+{"item_id": "dd6d36a65605dbf7", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.1688, "B": -0.0438}, "n_in": 963}
+{"item_id": "dd6d36a65605dbf7", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.2888, "B": -0.0388}, "n_in": 1015}
+{"item_id": "dda577ef4f4bc964", "wording": "original", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.0139, "B": -7.2639, "C": -4.3889}, "n_in": 1180}
+{"item_id": "dda577ef4f4bc964", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.259, "B": -5.259, "C": -1.509}, "n_in": 1239}
+{"item_id": "dda577ef4f4bc964", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.0192, "B": -7.6442, "C": -4.0192}, "n_in": 1232}
+{"item_id": "dda577ef4f4bc964", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -1.1557, "B": -4.4057, "C": -0.4057}, "n_in": 1227}
+{"item_id": "dda577ef4f4bc964", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.1841, "B": -5.9341, "C": -1.8091}, "n_in": 1221}
+{"item_id": "dda577ef4f4bc964", "wording": "told", "letters": {"A": "REFUTED", "B": "SUPPORTED", "C": "NEE"}, "letter": "A", "logprob": {"A": -0.0058, "B": -7.5058, "C": -5.3808}, "n_in": 1199}
+{"item_id": "dda577ef4f4bc964", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "B", "logprob": {"A": -0.899, "B": -0.524}, "n_in": 1137}
+{"item_id": "dda577ef4f4bc964", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.6942, "B": -0.6942}, "n_in": 1189}
+{"item_id": "e411b04baca07f35", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -3.2922, "B": -5.7922, "C": -0.0422}, "n_in": 941}
+{"item_id": "e411b04baca07f35", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.0219, "B": -6.2719, "C": -0.0219}, "n_in": 1000}
+{"item_id": "e411b04baca07f35", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.7622, "B": -6.0122, "C": -0.0122}, "n_in": 993}
+{"item_id": "e411b04baca07f35", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -5.8841, "B": -5.8841, "C": -0.0091}, "n_in": 988}
+{"item_id": "e411b04baca07f35", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -6.3792, "B": -6.6292, "C": -0.0042}, "n_in": 982}
+{"item_id": "e411b04baca07f35", "wording": "told", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -7.6265, "B": -8.6265, "C": -0.0015}, "n_in": 962}
+{"item_id": "e411b04baca07f35", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0342, "B": -3.4092}, "n_in": 898}
+{"item_id": "e411b04baca07f35", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0494, "B": -3.0494}, "n_in": 950}
+{"item_id": "e638bace99bee999", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -5.0198, "B": -1.1448, "C": -0.3948}, "n_in": 968}
+{"item_id": "e638bace99bee999", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.1307, "B": -0.1307, "C": -2.2557}, "n_in": 1027}
+{"item_id": "e638bace99bee999", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.8856, "B": -0.2606, "C": -1.5106}, "n_in": 1020}
+{"item_id": "e638bace99bee999", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -5.7855, "B": -0.0355, "C": -3.5355}, "n_in": 1015}
+{"item_id": "e638bace99bee999", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -6.3313, "B": -0.0813, "C": -2.5813}, "n_in": 1009}
+{"item_id": "e638bace99bee999", "wording": "told", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -5.3873, "B": -0.0123, "C": -5.0123}, "n_in": 989}
+{"item_id": "e638bace99bee999", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -3.2888, "B": -0.0388}, "n_in": 925}
+{"item_id": "e638bace99bee999", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "B", "logprob": {"A": -2.5798, "B": -0.0798}, "n_in": 977}
+{"item_id": "ea46a8cbe7754a16", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -3.2906, "B": -6.1656, "C": -0.0406}, "n_in": 1187}
+{"item_id": "ea46a8cbe7754a16", "wording": "guide_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -1.2349, "B": -4.6099, "C": -0.3599}, "n_in": 1246}
+{"item_id": "ea46a8cbe7754a16", "wording": "guide_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -2.6977, "B": -6.0727, "C": -0.0727}, "n_in": 1239}
+{"item_id": "ea46a8cbe7754a16", "wording": "rule_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -1.5289, "B": -3.7789, "C": -0.2789}, "n_in": 1234}
+{"item_id": "ea46a8cbe7754a16", "wording": "rule_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -3.4136, "B": -5.4136, "C": -0.0386}, "n_in": 1228}
+{"item_id": "ea46a8cbe7754a16", "wording": "told", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -3.1705, "B": -6.2955, "C": -0.0455}, "n_in": 1206}
+{"item_id": "ea46a8cbe7754a16", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0628, "B": -2.8128}, "n_in": 1144}
+{"item_id": "ea46a8cbe7754a16", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0797, "B": -2.5797}, "n_in": 1196}
+{"item_id": "f4b83f07bf8b4774", "wording": "original", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "C", "logprob": {"A": -4.4643, "B": -1.7143, "C": -0.2143}, "n_in": 928}
+{"item_id": "f4b83f07bf8b4774", "wording": "guide_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -3.3431, "B": -0.2181, "C": -1.8431}, "n_in": 987}
+{"item_id": "f4b83f07bf8b4774", "wording": "guide_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -4.3279, "B": -0.3279, "C": -1.3279}, "n_in": 980}
+{"item_id": "f4b83f07bf8b4774", "wording": "rule_1", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -5.6548, "B": -0.0298, "C": -3.7798}, "n_in": 975}
+{"item_id": "f4b83f07bf8b4774", "wording": "rule_2", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -6.6566, "B": -0.0316, "C": -3.5316}, "n_in": 969}
+{"item_id": "f4b83f07bf8b4774", "wording": "told", "letters": {"A": "REFUTED", "B": "NEE", "C": "SUPPORTED"}, "letter": "B", "logprob": {"A": -3.1816, "B": -0.0566, "C": -4.4316}, "n_in": 949}
+{"item_id": "f4b83f07bf8b4774", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0303, "B": -3.5303}, "n_in": 885}
+{"item_id": "f4b83f07bf8b4774", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0389, "B": -3.2889}, "n_in": 937}
+{"item_id": "fe240a1e1c47d6f5", "wording": "original", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.4879, "B": -4.3629, "C": -0.9879}, "n_in": 1202}
+{"item_id": "fe240a1e1c47d6f5", "wording": "guide_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0487, "B": -4.2987, "C": -3.4237}, "n_in": 1261}
+{"item_id": "fe240a1e1c47d6f5", "wording": "guide_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.267, "B": -4.267, "C": -1.517}, "n_in": 1254}
+{"item_id": "fe240a1e1c47d6f5", "wording": "rule_1", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0734, "B": -3.8234, "C": -3.0734}, "n_in": 1249}
+{"item_id": "fe240a1e1c47d6f5", "wording": "rule_2", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.1573, "B": -4.2823, "C": -2.0323}, "n_in": 1243}
+{"item_id": "fe240a1e1c47d6f5", "wording": "told", "letters": {"A": "NEE", "B": "REFUTED", "C": "SUPPORTED"}, "letter": "A", "logprob": {"A": -0.0035, "B": -6.7535, "C": -6.3785}, "n_in": 1223}
+{"item_id": "fe240a1e1c47d6f5", "wording": "same_question", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0269, "B": -3.6519}, "n_in": 1159}
+{"item_id": "fe240a1e1c47d6f5", "wording": "same_question_guide", "letters": {"A": "DIFFERENT", "B": "SAME"}, "letter": "A", "logprob": {"A": -0.0304, "B": -3.5304}, "n_in": 1211}
+{"item_id": "fe92d9856176e0f6", "wording": "original", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -3.654, "B": -6.404, "C": -0.029}, "n_in": 979}
+{"item_id": "fe92d9856176e0f6", "wording": "guide_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -3.0531, "B": -5.9281, "C": -0.0531}, "n_in": 1038}
+{"item_id": "fe92d9856176e0f6", "wording": "guide_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -3.6537, "B": -6.5287, "C": -0.0287}, "n_in": 1031}
+{"item_id": "fe92d9856176e0f6", "wording": "rule_1", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -4.3975, "B": -5.0225, "C": -0.0225}, "n_in": 1026}
+{"item_id": "fe92d9856176e0f6", "wording": "rule_2", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -2.9363, "B": -5.3113, "C": -0.0613}, "n_in": 1020}
+{"item_id": "fe92d9856176e0f6", "wording": "told", "letters": {"A": "SUPPORTED", "B": "REFUTED", "C": "NEE"}, "letter": "C", "logprob": {"A": -2.1304, "B": -6.1304, "C": -0.1304}, "n_in": 998}
+{"item_id": "fe92d9856176e0f6", "wording": "same_question", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0341, "B": -3.4091}, "n_in": 936}
+{"item_id": "fe92d9856176e0f6", "wording": "same_question_guide", "letters": {"A": "SAME", "B": "DIFFERENT"}, "letter": "A", "logprob": {"A": -0.0898, "B": -2.4648}, "n_in": 988}
