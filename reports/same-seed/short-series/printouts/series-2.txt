@@ -1,0 +1,10 @@
+AGREE_PASS e1 c 1 wall 139.7 errors 0 not_stop 33
+AGREE_PASS e2 c 48 wall 4.3 errors 0 not_stop 32
+AGREE_PASS e3 c 48 wall 4.3 errors 0 not_stop 32
+AGREE_PASS e4 c 1 wall 134.3 errors 0 not_stop 32
+AGREE_PAIR REF e1 e4 D 27 D_excl_length 18 shortfall 0.2250
+AGREE_PAIR CONC e1 e2 D 53 D_excl_length 36 shortfall 0.4417
+AGREE_PAIR CONCREP e2 e3 D 51 D_excl_length 34 shortfall 0.4250
+AGREE2_READING CONC NOT SEPARATED bar 57
+AGREE2_READING CONCREP NOT SEPARATED bar 57
+AGREE2_DONE rc=0

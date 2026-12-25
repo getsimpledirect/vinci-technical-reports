@@ -1,0 +1,14 @@
+server,model,vllm,weights,asked_for,caching_in_log,startup_files
+1A,Granite 4.1 8B,0.27.1,bfloat16,default,on,built fresh
+1B,Granite 4.1 8B,0.27.1,bfloat16,default,on,loaded from an earlier start
+1C,Granite 4.1 8B,0.27.1,bfloat16,caching off,off,loaded from an earlier start
+2A,Granite 4.1 8B,0.27.1,bfloat16,caching off,off,built fresh
+3A,Granite 4.1 8B,0.27.1,bfloat16,caching off,off,built fresh
+"later-granite-4.2-8b, first server",Granite 4.2 8B,0.27.1,bfloat16,default,on,built fresh
+"later-granite-4.2-8b, second server",Granite 4.2 8B,0.27.1,bfloat16,caching off,off,loaded from an earlier start
+"later-granite-4.1-8b-arc, first server",Granite 4.1 8B,0.27.1,bfloat16,default,on,built fresh
+"later-granite-4.1-8b-arc, second server",Granite 4.1 8B,0.27.1,bfloat16,caching off,off,loaded from an earlier start
+"later-granite-4.1-30b, first server",Granite 4.1 30B,0.27.1,bfloat16,default,on,built fresh
+"later-granite-4.1-30b, second server",Granite 4.1 30B,0.27.1,bfloat16,caching off,off,loaded from an earlier start
+"later-qwen3.8-27b, first server",Qwen3.8-27B,0.27.1,bfloat16,default,off,built fresh
+"later-qwen3.8-27b, second server",Qwen3.8-27B,0.27.1,bfloat16,caching off,off,loaded from an earlier start

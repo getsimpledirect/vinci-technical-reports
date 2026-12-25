@@ -131,6 +131,7 @@ erratum is exactly that distinction.
 | [Output limits on GSM8K](reports/output-limit/) | [MIT](reports/output-limit/GSM8K-LICENSE) for GSM8K questions and keys, [CC BY 4.0](LICENSE-CC-BY-4.0) for our text, tables and model answers, [Apache 2.0](LICENSE) for code |
 | [reports/loop-04](reports/loop-04/) includes question IDs and scores only for ARC and SQuAD. | [MIT](reports/loop-04/GSM8K-LICENSE) for GSM8K material, [CC BY 4.0](LICENSE-CC-BY-4.0) for Vinci Research text, tables and model answers, and [Apache 2.0](LICENSE) for code. |
 | [reports/outdated-result](reports/outdated-result/) | [MIT](reports/outdated-result/licences/tomli-LICENSE) for tomli material, [BSD 3-Clause](reports/outdated-result/licences/idna-LICENSE.md) for idna material, [CC BY 4.0](LICENSE-CC-BY-4.0) for Vinci Research text, tables and model answers, and [Apache 2.0](LICENSE) for code. |
+| [Same model, same seed, different text](reports/same-seed/) includes fingerprints only for ARC-Challenge. | [MIT](reports/same-seed/GSM8K-LICENSE) for GSM8K questions, keys and worked examples, [CC BY 4.0](LICENSE-CC-BY-4.0) for our text, tables and replies, [Apache 2.0](LICENSE) for code |
 | Validation benchmark items | Controlled access — see [docs/data_access.md](docs/data_access.md) |
 | Upstream model checkpoints | Governed by their own upstream licences; not redistributed here |
 

@@ -1,0 +1,742 @@
+server,seconds_since_first_reading,requests_done,running,reused_percent_so_far
+1A,0,4,1,0.0
+1A,10,12,1,0.0
+1A,20,20,1,0.0
+1A,30,30,1,0.0
+1A,40,38,1,0.0
+1A,50,46,1,0.0
+1A,60,56,1,0.0
+1A,70,64,1,0.0
+1A,80,74,1,0.0
+1A,90,82,1,0.0
+1A,100,92,1,0.0
+1A,110,100,1,0.0
+1A,120,109,1,0.0
+1A,130,118,1,0.0
+1A,140,127,1,5.3
+1A,150,135,0,10.2
+1A,160,144,1,14.9
+1A,170,153,1,18.6
+1A,180,163,1,23.2
+1A,190,172,1,26.6
+1A,200,181,1,29.8
+1A,210,190,1,32.5
+1A,220,198,1,35.0
+1A,230,208,1,37.0
+1A,240,216,1,38.6
+1A,250,226,1,41.1
+1A,260,234,1,43.2
+1A,270,328,32,58.8
+1A,280,484,1,66.4
+1A,290,492,1,66.8
+1A,300,500,1,67.2
+1A,310,510,1,67.4
+1A,320,519,1,67.7
+1A,330,529,1,68.2
+1A,340,538,1,68.6
+1A,350,547,1,68.9
+1A,360,556,1,69.3
+1A,370,565,1,69.4
+1A,380,573,1,69.7
+1A,390,582,1,70.0
+1A,400,590,1,70.3
+1A,410,599,1,70.6
+1A,420,608,1,69.5
+1A,430,616,1,68.5
+1A,440,625,1,67.6
+1A,450,633,1,66.9
+1A,460,643,1,65.8
+1A,470,651,1,65.0
+1A,480,660,1,64.0
+1A,490,668,1,63.2
+1A,500,676,1,62.4
+1A,510,686,1,61.6
+1A,520,694,1,60.9
+1A,530,702,1,60.1
+1A,540,711,1,59.3
+1B,0,2,1,0.0
+1B,10,10,1,0.0
+1B,20,18,1,0.0
+1B,30,27,1,0.0
+1B,40,36,1,0.0
+1B,50,45,1,0.0
+1B,60,53,1,0.0
+1B,70,63,1,0.0
+1B,80,71,1,0.0
+1B,90,79,1,0.0
+1B,100,89,1,0.0
+1B,110,97,1,0.0
+1B,120,106,1,0.0
+1B,130,114,1,0.0
+1B,140,205,35,44.1
+1C,0,6,1,0.0
+1C,10,13,1,0.0
+1C,20,21,1,0.0
+1C,30,31,1,0.0
+1C,40,39,1,0.0
+1C,50,48,1,0.0
+1C,60,58,1,0.0
+1C,70,66,1,0.0
+1C,80,75,1,0.0
+1C,90,84,1,0.0
+1C,100,93,1,0.0
+1C,110,101,1,0.0
+1C,120,110,1,0.0
+1C,130,119,1,0.0
+1C,140,128,1,0.0
+1C,150,136,1,0.0
+1C,160,145,1,0.0
+1C,170,155,1,0.0
+1C,180,163,1,0.0
+1C,190,172,1,0.0
+1C,200,182,1,0.0
+1C,210,190,1,0.0
+1C,220,198,1,0.0
+1C,230,209,1,0.0
+1C,240,216,1,0.0
+1C,250,226,1,0.0
+1C,260,234,1,0.0
+2A,0,4,1,0.0
+2A,10,12,1,0.0
+2A,20,20,1,0.0
+2A,30,30,1,0.0
+2A,40,38,1,0.0
+2A,50,47,1,0.0
+2A,60,56,1,0.0
+2A,70,65,1,0.0
+2A,80,74,1,0.0
+2A,90,81,1,0.0
+2A,100,91,1,0.0
+2A,110,99,1,0.0
+2A,120,107,1,0.0
+2A,130,116,1,0.0
+2A,140,255,48,0.0
+2A,150,366,1,0.0
+2A,160,374,1,0.0
+2A,170,383,1,0.0
+2A,180,393,1,0.0
+2A,190,401,1,0.0
+2A,200,411,1,0.0
+2A,210,420,1,0.0
+2A,220,428,1,0.0
+2A,230,437,1,0.0
+2A,240,447,1,0.0
+2A,250,455,1,0.0
+2A,260,465,1,0.0
+2A,270,474,1,0.0
+3A,0,3,1,0.0
+3A,10,11,1,0.0
+3A,20,18,1,0.0
+3A,30,28,1,0.0
+3A,40,37,1,0.0
+3A,50,45,1,0.0
+3A,60,53,1,0.0
+3A,70,63,1,0.0
+3A,80,71,1,0.0
+3A,90,78,1,0.0
+3A,100,88,1,0.0
+3A,110,95,1,0.0
+3A,120,103,1,0.0
+3A,130,111,1,0.0
+3A,140,119,1,0.0
+3A,150,127,1,0.0
+3A,160,134,1,0.0
+3A,170,142,1,0.0
+3A,180,152,1,0.0
+3A,190,161,1,0.0
+3A,200,170,1,0.0
+3A,210,180,0,0.0
+3A,220,188,1,0.0
+3A,230,196,1,0.0
+3A,240,207,1,0.0
+3A,250,214,1,0.0
+3A,260,223,1,0.0
+3A,270,232,1,0.0
+3A,280,255,48,0.0
+3A,290,366,1,0.0
+3A,300,374,1,0.0
+3A,310,382,1,0.0
+3A,320,392,1,0.0
+3A,330,401,1,0.0
+3A,340,410,1,0.0
+3A,350,420,1,0.0
+3A,360,428,1,0.0
+3A,370,437,1,0.0
+3A,380,447,1,0.0
+3A,390,455,1,0.0
+3A,400,464,1,0.0
+3A,410,472,1,0.0
+3A,420,481,1,0.0
+3A,430,490,1,0.0
+3A,440,498,1,0.0
+3A,450,508,1,0.0
+3A,460,517,1,0.0
+3A,470,525,1,0.0
+3A,480,535,1,0.0
+3A,490,544,1,0.0
+3A,500,553,1,0.0
+3A,510,561,1,0.0
+3A,520,571,1,0.0
+3A,530,579,1,0.0
+3A,540,588,1,0.0
+3A,550,596,1,0.0
+3A,560,782,48,0.0
+3A,570,847,1,0.0
+3A,580,855,1,0.0
+3A,590,864,1,0.0
+3A,600,873,1,0.0
+3A,610,883,1,0.0
+3A,620,892,1,0.0
+3A,630,901,1,0.0
+3A,640,909,1,0.0
+3A,650,918,1,0.0
+3A,660,928,1,0.0
+3A,670,936,1,0.0
+3A,680,946,1,0.0
+3A,690,954,1,0.0
+"later-granite-4.2-8b, first server",0,5,1,0.0
+"later-granite-4.2-8b, first server",10,12,1,0.0
+"later-granite-4.2-8b, first server",20,18,1,0.0
+"later-granite-4.2-8b, first server",30,25,1,0.0
+"later-granite-4.2-8b, first server",40,32,1,0.0
+"later-granite-4.2-8b, first server",50,38,1,0.0
+"later-granite-4.2-8b, first server",60,45,1,0.0
+"later-granite-4.2-8b, first server",70,52,1,0.0
+"later-granite-4.2-8b, first server",80,58,1,0.0
+"later-granite-4.2-8b, first server",90,65,1,0.0
+"later-granite-4.2-8b, first server",100,71,1,0.0
+"later-granite-4.2-8b, first server",110,78,1,0.0
+"later-granite-4.2-8b, first server",120,85,1,0.0
+"later-granite-4.2-8b, first server",130,91,1,0.0
+"later-granite-4.2-8b, first server",140,98,1,0.0
+"later-granite-4.2-8b, first server",150,104,1,0.0
+"later-granite-4.2-8b, first server",160,111,1,0.0
+"later-granite-4.2-8b, first server",170,118,1,0.0
+"later-granite-4.2-8b, first server",180,124,1,3.3
+"later-granite-4.2-8b, first server",190,130,1,7.6
+"later-granite-4.2-8b, first server",200,137,1,12.1
+"later-granite-4.2-8b, first server",210,144,1,15.1
+"later-granite-4.2-8b, first server",220,151,1,18.3
+"later-granite-4.2-8b, first server",230,158,0,20.2
+"later-granite-4.2-8b, first server",240,164,1,23.6
+"later-granite-4.2-8b, first server",250,171,1,26.1
+"later-granite-4.2-8b, first server",260,178,1,28.7
+"later-granite-4.2-8b, first server",270,185,1,30.8
+"later-granite-4.2-8b, first server",280,192,1,32.7
+"later-granite-4.2-8b, first server",290,199,1,34.7
+"later-granite-4.2-8b, first server",300,205,1,36.0
+"later-granite-4.2-8b, first server",310,212,1,37.9
+"later-granite-4.2-8b, first server",320,219,1,39.5
+"later-granite-4.2-8b, first server",330,226,1,40.9
+"later-granite-4.2-8b, first server",340,233,1,42.6
+"later-granite-4.2-8b, first server",350,240,1,43.6
+"later-granite-4.2-8b, first server",360,247,1,42.4
+"later-granite-4.2-8b, first server",370,253,1,41.3
+"later-granite-4.2-8b, first server",380,260,1,40.1
+"later-granite-4.2-8b, first server",390,267,1,39.2
+"later-granite-4.2-8b, first server",400,274,1,38.3
+"later-granite-4.2-8b, first server",410,281,1,37.3
+"later-granite-4.2-8b, first server",420,288,1,36.3
+"later-granite-4.2-8b, first server",430,294,1,35.5
+"later-granite-4.2-8b, first server",440,301,1,34.7
+"later-granite-4.2-8b, first server",450,308,1,33.9
+"later-granite-4.2-8b, first server",460,315,1,33.1
+"later-granite-4.2-8b, first server",470,322,1,32.5
+"later-granite-4.2-8b, first server",480,329,1,31.8
+"later-granite-4.2-8b, first server",490,336,1,31.2
+"later-granite-4.2-8b, first server",500,342,1,30.5
+"later-granite-4.2-8b, first server",510,349,1,29.9
+"later-granite-4.2-8b, first server",520,356,1,29.2
+"later-granite-4.2-8b, second server",0,5,1,0.0
+"later-granite-4.2-8b, second server",10,12,1,0.0
+"later-granite-4.2-8b, second server",20,18,1,0.0
+"later-granite-4.2-8b, second server",30,25,1,0.0
+"later-granite-4.2-8b, second server",40,32,1,0.0
+"later-granite-4.2-8b, second server",50,38,1,0.0
+"later-granite-4.2-8b, second server",60,45,1,0.0
+"later-granite-4.2-8b, second server",70,51,1,0.0
+"later-granite-4.2-8b, second server",80,58,1,0.0
+"later-granite-4.2-8b, second server",90,65,1,0.0
+"later-granite-4.2-8b, second server",100,71,1,0.0
+"later-granite-4.2-8b, second server",110,78,1,0.0
+"later-granite-4.2-8b, second server",120,84,1,0.0
+"later-granite-4.2-8b, second server",130,91,1,0.0
+"later-granite-4.2-8b, second server",140,98,1,0.0
+"later-granite-4.2-8b, second server",150,104,1,0.0
+"later-granite-4.2-8b, second server",160,111,1,0.0
+"later-granite-4.2-8b, second server",170,117,1,0.0
+"later-granite-4.2-8b, second server",180,124,1,0.0
+"later-granite-4.2-8b, second server",190,131,1,0.0
+"later-granite-4.2-8b, second server",200,138,1,0.0
+"later-granite-4.2-8b, second server",210,145,1,0.0
+"later-granite-4.2-8b, second server",220,152,1,0.0
+"later-granite-4.2-8b, second server",230,158,1,0.0
+"later-granite-4.2-8b, second server",240,165,1,0.0
+"later-granite-4.2-8b, second server",250,172,1,0.0
+"later-granite-4.2-8b, second server",260,179,1,0.0
+"later-granite-4.2-8b, second server",270,185,1,0.0
+"later-granite-4.2-8b, second server",280,192,1,0.0
+"later-granite-4.2-8b, second server",290,198,1,0.0
+"later-granite-4.2-8b, second server",300,204,1,0.0
+"later-granite-4.2-8b, second server",310,210,1,0.0
+"later-granite-4.2-8b, second server",320,216,1,0.0
+"later-granite-4.2-8b, second server",330,223,1,0.0
+"later-granite-4.2-8b, second server",340,229,1,0.0
+"later-granite-4.2-8b, second server",350,236,1,0.0
+"later-granite-4.2-8b, second server",360,336,24,0.0
+"later-granite-4.1-8b-arc, first server",0,0,1,0.0
+"later-granite-4.1-8b-arc, first server",10,8,1,0.0
+"later-granite-4.1-8b-arc, first server",20,16,1,0.0
+"later-granite-4.1-8b-arc, first server",30,23,1,0.0
+"later-granite-4.1-8b-arc, first server",40,31,1,0.0
+"later-granite-4.1-8b-arc, first server",50,39,1,0.0
+"later-granite-4.1-8b-arc, first server",60,46,1,0.0
+"later-granite-4.1-8b-arc, first server",70,53,1,0.0
+"later-granite-4.1-8b-arc, first server",80,61,1,0.0
+"later-granite-4.1-8b-arc, first server",90,68,1,0.0
+"later-granite-4.1-8b-arc, first server",100,75,1,0.0
+"later-granite-4.1-8b-arc, first server",110,83,1,0.0
+"later-granite-4.1-8b-arc, first server",120,90,1,0.0
+"later-granite-4.1-8b-arc, first server",130,97,1,0.0
+"later-granite-4.1-8b-arc, first server",140,104,1,0.0
+"later-granite-4.1-8b-arc, first server",150,111,1,0.0
+"later-granite-4.1-8b-arc, first server",160,119,1,0.0
+"later-granite-4.1-8b-arc, first server",170,125,1,6.3
+"later-granite-4.1-8b-arc, first server",180,133,1,11.4
+"later-granite-4.1-8b-arc, first server",190,141,1,16.0
+"later-granite-4.1-8b-arc, first server",200,149,1,19.4
+"later-granite-4.1-8b-arc, first server",210,157,1,21.7
+"later-granite-4.1-8b-arc, first server",220,165,1,23.8
+"later-granite-4.1-8b-arc, first server",230,172,1,25.4
+"later-granite-4.1-8b-arc, first server",240,180,1,28.0
+"later-granite-4.1-8b-arc, first server",250,188,1,30.1
+"later-granite-4.1-8b-arc, first server",260,195,1,31.2
+"later-granite-4.1-8b-arc, first server",270,201,1,32.6
+"later-granite-4.1-8b-arc, first server",280,209,1,34.6
+"later-granite-4.1-8b-arc, first server",290,215,1,35.9
+"later-granite-4.1-8b-arc, first server",300,222,1,36.6
+"later-granite-4.1-8b-arc, first server",310,230,1,38.2
+"later-granite-4.1-8b-arc, first server",320,238,1,38.8
+"later-granite-4.1-8b-arc, first server",330,246,1,37.1
+"later-granite-4.1-8b-arc, first server",340,254,1,35.8
+"later-granite-4.1-8b-arc, first server",350,263,1,34.2
+"later-granite-4.1-8b-arc, first server",360,270,1,33.2
+"later-granite-4.1-8b-arc, first server",370,280,1,32.3
+"later-granite-4.1-8b-arc, first server",380,287,1,31.7
+"later-granite-4.1-8b-arc, first server",390,294,1,31.0
+"later-granite-4.1-8b-arc, first server",400,302,1,30.1
+"later-granite-4.1-8b-arc, first server",410,309,1,29.4
+"later-granite-4.1-8b-arc, first server",420,316,1,28.7
+"later-granite-4.1-8b-arc, first server",430,323,1,28.2
+"later-granite-4.1-8b-arc, first server",440,332,1,27.3
+"later-granite-4.1-8b-arc, first server",450,339,1,26.8
+"later-granite-4.1-8b-arc, first server",460,346,1,26.3
+"later-granite-4.1-8b-arc, first server",470,355,1,25.7
+"later-granite-4.1-8b-arc, second server",0,2,0,0.0
+"later-granite-4.1-8b-arc, second server",10,9,1,0.0
+"later-granite-4.1-8b-arc, second server",20,17,1,0.0
+"later-granite-4.1-8b-arc, second server",30,26,1,0.0
+"later-granite-4.1-8b-arc, second server",40,33,1,0.0
+"later-granite-4.1-8b-arc, second server",50,41,1,0.0
+"later-granite-4.1-8b-arc, second server",60,48,1,0.0
+"later-granite-4.1-8b-arc, second server",70,56,1,0.0
+"later-granite-4.1-8b-arc, second server",80,64,1,0.0
+"later-granite-4.1-8b-arc, second server",90,71,1,0.0
+"later-granite-4.1-8b-arc, second server",100,77,1,0.0
+"later-granite-4.1-8b-arc, second server",110,85,1,0.0
+"later-granite-4.1-8b-arc, second server",120,91,1,0.0
+"later-granite-4.1-8b-arc, second server",130,98,1,0.0
+"later-granite-4.1-8b-arc, second server",140,105,1,0.0
+"later-granite-4.1-8b-arc, second server",150,114,1,0.0
+"later-granite-4.1-8b-arc, second server",160,122,1,0.0
+"later-granite-4.1-8b-arc, second server",170,130,1,0.0
+"later-granite-4.1-8b-arc, second server",180,138,1,0.0
+"later-granite-4.1-8b-arc, second server",190,146,1,0.0
+"later-granite-4.1-8b-arc, second server",200,153,1,0.0
+"later-granite-4.1-8b-arc, second server",210,161,1,0.0
+"later-granite-4.1-8b-arc, second server",220,168,1,0.0
+"later-granite-4.1-8b-arc, second server",230,176,1,0.0
+"later-granite-4.1-8b-arc, second server",240,184,1,0.0
+"later-granite-4.1-8b-arc, second server",250,191,1,0.0
+"later-granite-4.1-8b-arc, second server",260,198,1,0.0
+"later-granite-4.1-8b-arc, second server",270,206,1,0.0
+"later-granite-4.1-8b-arc, second server",280,213,1,0.0
+"later-granite-4.1-8b-arc, second server",290,220,1,0.0
+"later-granite-4.1-8b-arc, second server",300,229,1,0.0
+"later-granite-4.1-8b-arc, second server",310,236,1,0.0
+"later-granite-4.1-30b, first server",0,1,1,0.0
+"later-granite-4.1-30b, first server",10,5,1,0.0
+"later-granite-4.1-30b, first server",20,7,1,0.0
+"later-granite-4.1-30b, first server",30,10,1,0.0
+"later-granite-4.1-30b, first server",40,13,1,0.0
+"later-granite-4.1-30b, first server",50,15,1,0.0
+"later-granite-4.1-30b, first server",60,18,1,0.0
+"later-granite-4.1-30b, first server",70,21,1,0.0
+"later-granite-4.1-30b, first server",80,25,1,0.0
+"later-granite-4.1-30b, first server",90,29,1,0.0
+"later-granite-4.1-30b, first server",100,32,1,0.0
+"later-granite-4.1-30b, first server",110,36,1,0.0
+"later-granite-4.1-30b, first server",120,39,1,0.0
+"later-granite-4.1-30b, first server",130,42,1,0.0
+"later-granite-4.1-30b, first server",140,45,1,0.0
+"later-granite-4.1-30b, first server",150,47,1,0.0
+"later-granite-4.1-30b, first server",160,51,1,0.0
+"later-granite-4.1-30b, first server",170,54,1,0.0
+"later-granite-4.1-30b, first server",180,57,1,0.0
+"later-granite-4.1-30b, first server",190,61,1,0.0
+"later-granite-4.1-30b, first server",200,64,1,0.0
+"later-granite-4.1-30b, first server",210,67,1,0.0
+"later-granite-4.1-30b, first server",220,71,1,0.0
+"later-granite-4.1-30b, first server",230,74,1,0.0
+"later-granite-4.1-30b, first server",240,76,1,0.0
+"later-granite-4.1-30b, first server",250,81,1,0.0
+"later-granite-4.1-30b, first server",260,84,1,0.0
+"later-granite-4.1-30b, first server",270,88,1,0.0
+"later-granite-4.1-30b, first server",280,91,1,0.0
+"later-granite-4.1-30b, first server",290,94,1,0.0
+"later-granite-4.1-30b, first server",300,97,1,0.0
+"later-granite-4.1-30b, first server",310,100,1,0.0
+"later-granite-4.1-30b, first server",320,103,1,0.0
+"later-granite-4.1-30b, first server",330,107,1,0.0
+"later-granite-4.1-30b, first server",340,109,1,0.0
+"later-granite-4.1-30b, first server",350,112,1,0.0
+"later-granite-4.1-30b, first server",360,116,1,0.0
+"later-granite-4.1-30b, first server",370,119,1,0.0
+"later-granite-4.1-30b, first server",380,122,1,1.8
+"later-granite-4.1-30b, first server",390,126,1,4.6
+"later-granite-4.1-30b, first server",400,128,1,6.4
+"later-granite-4.1-30b, first server",410,131,1,8.4
+"later-granite-4.1-30b, first server",420,134,1,10.2
+"later-granite-4.1-30b, first server",430,137,1,12.0
+"later-granite-4.1-30b, first server",440,140,1,13.5
+"later-granite-4.1-30b, first server",450,144,1,14.9
+"later-granite-4.1-30b, first server",460,148,1,16.8
+"later-granite-4.1-30b, first server",470,151,1,18.1
+"later-granite-4.1-30b, first server",480,155,1,19.2
+"later-granite-4.1-30b, first server",490,158,1,20.4
+"later-granite-4.1-30b, first server",500,161,1,22.3
+"later-granite-4.1-30b, first server",510,164,1,23.6
+"later-granite-4.1-30b, first server",520,167,1,25.2
+"later-granite-4.1-30b, first server",530,170,1,25.9
+"later-granite-4.1-30b, first server",540,173,1,27.2
+"later-granite-4.1-30b, first server",550,176,1,28.2
+"later-granite-4.1-30b, first server",560,180,1,29.4
+"later-granite-4.1-30b, first server",570,183,1,30.5
+"later-granite-4.1-30b, first server",580,186,1,31.6
+"later-granite-4.1-30b, first server",590,189,1,32.2
+"later-granite-4.1-30b, first server",600,193,1,33.2
+"later-granite-4.1-30b, first server",610,196,1,34.5
+"later-granite-4.1-30b, first server",620,199,1,35.2
+"later-granite-4.1-30b, first server",630,203,1,35.8
+"later-granite-4.1-30b, first server",640,207,1,36.9
+"later-granite-4.1-30b, first server",650,210,1,37.6
+"later-granite-4.1-30b, first server",660,214,1,38.4
+"later-granite-4.1-30b, first server",670,217,1,38.8
+"later-granite-4.1-30b, first server",680,220,1,39.9
+"later-granite-4.1-30b, first server",690,223,1,40.7
+"later-granite-4.1-30b, first server",700,226,1,41.1
+"later-granite-4.1-30b, first server",710,228,1,41.9
+"later-granite-4.1-30b, first server",720,231,1,42.6
+"later-granite-4.1-30b, first server",730,235,1,43.4
+"later-granite-4.1-30b, first server",740,238,1,43.9
+"later-granite-4.1-30b, first server",750,241,1,43.8
+"later-granite-4.1-30b, first server",760,244,1,43.2
+"later-granite-4.1-30b, first server",770,247,1,42.7
+"later-granite-4.1-30b, first server",780,250,1,42.1
+"later-granite-4.1-30b, first server",790,252,1,41.7
+"later-granite-4.1-30b, first server",800,255,1,41.2
+"later-granite-4.1-30b, first server",810,258,1,40.8
+"later-granite-4.1-30b, first server",820,260,1,40.4
+"later-granite-4.1-30b, first server",830,263,1,40.1
+"later-granite-4.1-30b, first server",840,267,1,39.5
+"later-granite-4.1-30b, first server",850,270,1,39.1
+"later-granite-4.1-30b, first server",860,273,1,38.8
+"later-granite-4.1-30b, first server",870,276,1,38.4
+"later-granite-4.1-30b, first server",880,279,1,38.0
+"later-granite-4.1-30b, first server",890,283,1,37.3
+"later-granite-4.1-30b, first server",900,285,1,36.9
+"later-granite-4.1-30b, first server",910,288,1,36.5
+"later-granite-4.1-30b, first server",920,291,1,36.3
+"later-granite-4.1-30b, first server",930,294,1,35.8
+"later-granite-4.1-30b, first server",940,297,1,35.4
+"later-granite-4.1-30b, first server",950,301,1,35.0
+"later-granite-4.1-30b, first server",960,304,1,34.6
+"later-granite-4.1-30b, first server",970,306,1,34.3
+"later-granite-4.1-30b, first server",980,310,1,34.0
+"later-granite-4.1-30b, first server",990,313,1,33.7
+"later-granite-4.1-30b, first server",1000,316,1,33.2
+"later-granite-4.1-30b, first server",1010,318,1,33.1
+"later-granite-4.1-30b, first server",1020,321,1,32.8
+"later-granite-4.1-30b, first server",1030,325,1,32.5
+"later-granite-4.1-30b, first server",1040,329,0,32.2
+"later-granite-4.1-30b, first server",1050,331,1,31.9
+"later-granite-4.1-30b, first server",1060,334,1,31.6
+"later-granite-4.1-30b, first server",1070,337,1,31.4
+"later-granite-4.1-30b, first server",1080,340,1,31.0
+"later-granite-4.1-30b, first server",1090,342,1,30.7
+"later-granite-4.1-30b, first server",1100,345,1,30.5
+"later-granite-4.1-30b, first server",1110,348,1,30.2
+"later-granite-4.1-30b, first server",1120,351,1,29.9
+"later-granite-4.1-30b, first server",1130,354,1,29.6
+"later-granite-4.1-30b, first server",1140,357,1,29.4
+"later-granite-4.1-30b, second server",0,1,1,0.0
+"later-granite-4.1-30b, second server",10,5,1,0.0
+"later-granite-4.1-30b, second server",20,7,1,0.0
+"later-granite-4.1-30b, second server",30,10,1,0.0
+"later-granite-4.1-30b, second server",40,13,1,0.0
+"later-granite-4.1-30b, second server",50,15,1,0.0
+"later-granite-4.1-30b, second server",60,18,1,0.0
+"later-granite-4.1-30b, second server",70,20,1,0.0
+"later-granite-4.1-30b, second server",80,25,1,0.0
+"later-granite-4.1-30b, second server",90,29,1,0.0
+"later-granite-4.1-30b, second server",100,32,1,0.0
+"later-granite-4.1-30b, second server",110,36,1,0.0
+"later-granite-4.1-30b, second server",120,38,1,0.0
+"later-granite-4.1-30b, second server",130,42,1,0.0
+"later-granite-4.1-30b, second server",140,45,1,0.0
+"later-granite-4.1-30b, second server",150,47,1,0.0
+"later-granite-4.1-30b, second server",160,51,1,0.0
+"later-granite-4.1-30b, second server",170,54,1,0.0
+"later-granite-4.1-30b, second server",180,57,1,0.0
+"later-granite-4.1-30b, second server",190,61,1,0.0
+"later-granite-4.1-30b, second server",200,64,1,0.0
+"later-granite-4.1-30b, second server",210,67,1,0.0
+"later-granite-4.1-30b, second server",220,70,1,0.0
+"later-granite-4.1-30b, second server",230,74,1,0.0
+"later-granite-4.1-30b, second server",240,76,1,0.0
+"later-granite-4.1-30b, second server",250,80,1,0.0
+"later-granite-4.1-30b, second server",260,84,1,0.0
+"later-granite-4.1-30b, second server",270,87,1,0.0
+"later-granite-4.1-30b, second server",280,91,1,0.0
+"later-granite-4.1-30b, second server",290,94,1,0.0
+"later-granite-4.1-30b, second server",300,97,1,0.0
+"later-granite-4.1-30b, second server",310,100,1,0.0
+"later-granite-4.1-30b, second server",320,103,1,0.0
+"later-granite-4.1-30b, second server",330,106,1,0.0
+"later-granite-4.1-30b, second server",340,109,1,0.0
+"later-granite-4.1-30b, second server",350,112,1,0.0
+"later-granite-4.1-30b, second server",360,115,1,0.0
+"later-granite-4.1-30b, second server",370,119,1,0.0
+"later-granite-4.1-30b, second server",380,122,1,0.0
+"later-granite-4.1-30b, second server",390,125,1,0.0
+"later-granite-4.1-30b, second server",400,128,1,0.0
+"later-granite-4.1-30b, second server",410,131,1,0.0
+"later-granite-4.1-30b, second server",420,134,1,0.0
+"later-granite-4.1-30b, second server",430,137,1,0.0
+"later-granite-4.1-30b, second server",440,139,1,0.0
+"later-granite-4.1-30b, second server",450,142,1,0.0
+"later-granite-4.1-30b, second server",460,146,1,0.0
+"later-granite-4.1-30b, second server",470,150,1,0.0
+"later-granite-4.1-30b, second server",480,154,1,0.0
+"later-granite-4.1-30b, second server",490,157,1,0.0
+"later-granite-4.1-30b, second server",500,159,1,0.0
+"later-granite-4.1-30b, second server",510,163,1,0.0
+"later-granite-4.1-30b, second server",520,166,1,0.0
+"later-granite-4.1-30b, second server",530,169,1,0.0
+"later-granite-4.1-30b, second server",540,172,1,0.0
+"later-granite-4.1-30b, second server",550,175,1,0.0
+"later-granite-4.1-30b, second server",560,179,1,0.0
+"later-granite-4.1-30b, second server",570,182,1,0.0
+"later-granite-4.1-30b, second server",580,185,1,0.0
+"later-granite-4.1-30b, second server",590,188,1,0.0
+"later-granite-4.1-30b, second server",600,192,1,0.0
+"later-granite-4.1-30b, second server",610,195,1,0.0
+"later-granite-4.1-30b, second server",620,198,1,0.0
+"later-granite-4.1-30b, second server",630,202,1,0.0
+"later-granite-4.1-30b, second server",640,206,1,0.0
+"later-granite-4.1-30b, second server",650,209,1,0.0
+"later-granite-4.1-30b, second server",660,212,1,0.0
+"later-granite-4.1-30b, second server",670,215,1,0.0
+"later-granite-4.1-30b, second server",680,218,1,0.0
+"later-granite-4.1-30b, second server",690,221,1,0.0
+"later-granite-4.1-30b, second server",700,224,1,0.0
+"later-granite-4.1-30b, second server",710,227,1,0.0
+"later-granite-4.1-30b, second server",720,230,1,0.0
+"later-granite-4.1-30b, second server",730,234,1,0.0
+"later-granite-4.1-30b, second server",740,236,1,0.0
+"later-granite-4.1-30b, second server",750,240,48,0.0
+"later-granite-4.1-30b, second server",760,355,5,0.0
+"later-qwen3.8-27b, first server",0,2,1,0.0
+"later-qwen3.8-27b, first server",10,6,1,0.0
+"later-qwen3.8-27b, first server",20,9,1,0.0
+"later-qwen3.8-27b, first server",30,12,1,0.0
+"later-qwen3.8-27b, first server",40,15,1,0.0
+"later-qwen3.8-27b, first server",50,18,1,0.0
+"later-qwen3.8-27b, first server",60,21,1,0.0
+"later-qwen3.8-27b, first server",70,25,1,0.0
+"later-qwen3.8-27b, first server",80,29,1,0.0
+"later-qwen3.8-27b, first server",90,32,1,0.0
+"later-qwen3.8-27b, first server",100,35,1,0.0
+"later-qwen3.8-27b, first server",110,38,1,0.0
+"later-qwen3.8-27b, first server",120,41,1,0.0
+"later-qwen3.8-27b, first server",130,44,1,0.0
+"later-qwen3.8-27b, first server",140,46,1,0.0
+"later-qwen3.8-27b, first server",150,50,1,0.0
+"later-qwen3.8-27b, first server",160,53,1,0.0
+"later-qwen3.8-27b, first server",170,57,1,0.0
+"later-qwen3.8-27b, first server",180,60,1,0.0
+"later-qwen3.8-27b, first server",190,63,1,0.0
+"later-qwen3.8-27b, first server",200,66,1,0.0
+"later-qwen3.8-27b, first server",210,70,1,0.0
+"later-qwen3.8-27b, first server",220,74,1,0.0
+"later-qwen3.8-27b, first server",230,76,1,0.0
+"later-qwen3.8-27b, first server",240,80,1,0.0
+"later-qwen3.8-27b, first server",250,85,1,0.0
+"later-qwen3.8-27b, first server",260,88,1,0.0
+"later-qwen3.8-27b, first server",270,92,1,0.0
+"later-qwen3.8-27b, first server",280,94,1,0.0
+"later-qwen3.8-27b, first server",290,98,1,0.0
+"later-qwen3.8-27b, first server",300,100,1,0.0
+"later-qwen3.8-27b, first server",310,103,1,0.0
+"later-qwen3.8-27b, first server",320,107,1,0.0
+"later-qwen3.8-27b, first server",330,110,1,0.0
+"later-qwen3.8-27b, first server",340,113,0,0.0
+"later-qwen3.8-27b, first server",350,115,1,0.0
+"later-qwen3.8-27b, first server",360,119,1,0.0
+"later-qwen3.8-27b, first server",370,123,1,0.0
+"later-qwen3.8-27b, first server",380,127,1,0.0
+"later-qwen3.8-27b, first server",390,129,1,0.0
+"later-qwen3.8-27b, first server",400,132,1,0.0
+"later-qwen3.8-27b, first server",410,135,1,0.0
+"later-qwen3.8-27b, first server",420,139,1,0.0
+"later-qwen3.8-27b, first server",430,141,1,0.0
+"later-qwen3.8-27b, first server",440,146,1,0.0
+"later-qwen3.8-27b, first server",450,149,1,0.0
+"later-qwen3.8-27b, first server",460,153,1,0.0
+"later-qwen3.8-27b, first server",470,156,1,0.0
+"later-qwen3.8-27b, first server",480,159,1,0.0
+"later-qwen3.8-27b, first server",490,161,1,0.0
+"later-qwen3.8-27b, first server",500,164,1,0.0
+"later-qwen3.8-27b, first server",510,167,1,0.0
+"later-qwen3.8-27b, first server",520,171,1,0.0
+"later-qwen3.8-27b, first server",530,174,1,0.0
+"later-qwen3.8-27b, first server",540,177,1,0.0
+"later-qwen3.8-27b, first server",550,181,1,0.0
+"later-qwen3.8-27b, first server",560,183,1,0.0
+"later-qwen3.8-27b, first server",570,187,1,0.0
+"later-qwen3.8-27b, first server",580,191,1,0.0
+"later-qwen3.8-27b, first server",590,194,1,0.0
+"later-qwen3.8-27b, first server",600,197,1,0.0
+"later-qwen3.8-27b, first server",610,201,1,0.0
+"later-qwen3.8-27b, first server",620,206,1,0.0
+"later-qwen3.8-27b, first server",630,209,1,0.0
+"later-qwen3.8-27b, first server",640,213,1,0.0
+"later-qwen3.8-27b, first server",650,215,1,0.0
+"later-qwen3.8-27b, first server",660,218,1,0.0
+"later-qwen3.8-27b, first server",670,221,1,0.0
+"later-qwen3.8-27b, first server",680,224,1,0.0
+"later-qwen3.8-27b, first server",690,228,1,0.0
+"later-qwen3.8-27b, first server",700,231,1,0.0
+"later-qwen3.8-27b, first server",710,234,1,0.0
+"later-qwen3.8-27b, first server",720,238,1,0.0
+"later-qwen3.8-27b, first server",730,241,1,0.0
+"later-qwen3.8-27b, first server",740,245,1,0.0
+"later-qwen3.8-27b, first server",750,248,1,0.0
+"later-qwen3.8-27b, first server",760,251,1,0.0
+"later-qwen3.8-27b, first server",770,254,1,0.0
+"later-qwen3.8-27b, first server",780,257,0,0.0
+"later-qwen3.8-27b, first server",790,260,1,0.0
+"later-qwen3.8-27b, first server",800,264,1,0.0
+"later-qwen3.8-27b, first server",810,268,1,0.0
+"later-qwen3.8-27b, first server",820,271,1,0.0
+"later-qwen3.8-27b, first server",830,275,1,0.0
+"later-qwen3.8-27b, first server",840,278,1,0.0
+"later-qwen3.8-27b, first server",850,281,1,0.0
+"later-qwen3.8-27b, first server",860,284,1,0.0
+"later-qwen3.8-27b, first server",870,287,1,0.0
+"later-qwen3.8-27b, first server",880,291,1,0.0
+"later-qwen3.8-27b, first server",890,293,1,0.0
+"later-qwen3.8-27b, first server",900,297,1,0.0
+"later-qwen3.8-27b, first server",910,301,1,0.0
+"later-qwen3.8-27b, first server",920,303,1,0.0
+"later-qwen3.8-27b, first server",930,307,1,0.0
+"later-qwen3.8-27b, first server",940,310,1,0.0
+"later-qwen3.8-27b, first server",950,314,1,0.0
+"later-qwen3.8-27b, first server",960,317,1,0.0
+"later-qwen3.8-27b, first server",970,321,1,0.0
+"later-qwen3.8-27b, first server",980,326,1,0.0
+"later-qwen3.8-27b, first server",990,329,1,0.0
+"later-qwen3.8-27b, first server",1000,333,1,0.0
+"later-qwen3.8-27b, first server",1010,335,1,0.0
+"later-qwen3.8-27b, first server",1020,339,1,0.0
+"later-qwen3.8-27b, first server",1030,341,1,0.0
+"later-qwen3.8-27b, first server",1040,344,1,0.0
+"later-qwen3.8-27b, first server",1050,347,1,0.0
+"later-qwen3.8-27b, first server",1060,350,1,0.0
+"later-qwen3.8-27b, first server",1070,354,1,0.0
+"later-qwen3.8-27b, first server",1080,357,1,0.0
+"later-qwen3.8-27b, second server",0,0,1,0.0
+"later-qwen3.8-27b, second server",10,4,1,0.0
+"later-qwen3.8-27b, second server",20,7,1,0.0
+"later-qwen3.8-27b, second server",30,10,1,0.0
+"later-qwen3.8-27b, second server",40,13,1,0.0
+"later-qwen3.8-27b, second server",50,16,1,0.0
+"later-qwen3.8-27b, second server",60,19,1,0.0
+"later-qwen3.8-27b, second server",70,24,1,0.0
+"later-qwen3.8-27b, second server",80,27,1,0.0
+"later-qwen3.8-27b, second server",90,30,1,0.0
+"later-qwen3.8-27b, second server",100,34,1,0.0
+"later-qwen3.8-27b, second server",110,37,1,0.0
+"later-qwen3.8-27b, second server",120,40,1,0.0
+"later-qwen3.8-27b, second server",130,43,1,0.0
+"later-qwen3.8-27b, second server",140,46,1,0.0
+"later-qwen3.8-27b, second server",150,50,1,0.0
+"later-qwen3.8-27b, second server",160,53,1,0.0
+"later-qwen3.8-27b, second server",170,57,0,0.0
+"later-qwen3.8-27b, second server",180,60,1,0.0
+"later-qwen3.8-27b, second server",190,62,1,0.0
+"later-qwen3.8-27b, second server",200,66,1,0.0
+"later-qwen3.8-27b, second server",210,70,1,0.0
+"later-qwen3.8-27b, second server",220,74,1,0.0
+"later-qwen3.8-27b, second server",230,76,1,0.0
+"later-qwen3.8-27b, second server",240,80,1,0.0
+"later-qwen3.8-27b, second server",250,85,1,0.0
+"later-qwen3.8-27b, second server",260,88,1,0.0
+"later-qwen3.8-27b, second server",270,92,1,0.0
+"later-qwen3.8-27b, second server",280,95,1,0.0
+"later-qwen3.8-27b, second server",290,98,1,0.0
+"later-qwen3.8-27b, second server",300,100,1,0.0
+"later-qwen3.8-27b, second server",310,103,1,0.0
+"later-qwen3.8-27b, second server",320,107,1,0.0
+"later-qwen3.8-27b, second server",330,110,1,0.0
+"later-qwen3.8-27b, second server",340,114,1,0.0
+"later-qwen3.8-27b, second server",350,116,1,0.0
+"later-qwen3.8-27b, second server",360,120,1,0.0
+"later-qwen3.8-27b, second server",370,124,1,0.0
+"later-qwen3.8-27b, second server",380,127,1,0.0
+"later-qwen3.8-27b, second server",390,131,0,0.0
+"later-qwen3.8-27b, second server",400,133,1,0.0
+"later-qwen3.8-27b, second server",410,136,1,0.0
+"later-qwen3.8-27b, second server",420,139,1,0.0
+"later-qwen3.8-27b, second server",430,144,1,0.0
+"later-qwen3.8-27b, second server",440,147,1,0.0
+"later-qwen3.8-27b, second server",450,150,1,0.0
+"later-qwen3.8-27b, second server",460,154,1,0.0
+"later-qwen3.8-27b, second server",470,157,1,0.0
+"later-qwen3.8-27b, second server",480,160,1,0.0
+"later-qwen3.8-27b, second server",490,163,1,0.0
+"later-qwen3.8-27b, second server",500,166,1,0.0
+"later-qwen3.8-27b, second server",510,170,1,0.0
+"later-qwen3.8-27b, second server",520,173,1,0.0
+"later-qwen3.8-27b, second server",530,176,1,0.0
+"later-qwen3.8-27b, second server",540,180,1,0.0
+"later-qwen3.8-27b, second server",550,182,1,0.0
+"later-qwen3.8-27b, second server",560,186,1,0.0
+"later-qwen3.8-27b, second server",570,190,1,0.0
+"later-qwen3.8-27b, second server",580,194,1,0.0
+"later-qwen3.8-27b, second server",590,196,1,0.0
+"later-qwen3.8-27b, second server",600,200,1,0.0
+"later-qwen3.8-27b, second server",610,205,1,0.0
+"later-qwen3.8-27b, second server",620,208,1,0.0
+"later-qwen3.8-27b, second server",630,212,1,0.0
+"later-qwen3.8-27b, second server",640,214,1,0.0
+"later-qwen3.8-27b, second server",650,218,1,0.0
+"later-qwen3.8-27b, second server",660,220,1,0.0
+"later-qwen3.8-27b, second server",670,223,1,0.0
+"later-qwen3.8-27b, second server",680,227,1,0.0
+"later-qwen3.8-27b, second server",690,230,1,0.0
+"later-qwen3.8-27b, second server",700,233,1,0.0
+"later-qwen3.8-27b, second server",710,236,1,0.0
+"later-qwen3.8-27b, second server",720,240,0,0.0
+"later-qwen3.8-27b, second server",730,258,47,0.0
+"later-qwen3.8-27b, second server",740,356,4,0.0

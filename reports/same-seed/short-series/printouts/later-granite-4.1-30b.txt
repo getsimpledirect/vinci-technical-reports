@@ -1,0 +1,18 @@
+AGREE_PASS a1 c 1 wall 375.3 errors 0 not_stop 32
+AGREE_PASS a2 c 1 wall 373.3 errors 0 not_stop 32
+AGREE_PASS d1 c 1 wall 403.7 errors 0 not_stop 36
+AGREE_PASS c1 c 1 wall 376.8 errors 0 not_stop 32
+AGREE_PASS c2 c 1 wall 376.2 errors 0 not_stop 32
+AGREE_PASS e2 c 48 wall 11.6 errors 0 not_stop 33
+AGREE_PAIR REF c1 c2 D 0 D_excl_length 0 shortfall 0.0000
+AGREE_PAIR CACHE a1 a2 D 32 D_excl_length 18 shortfall 0.2667
+AGREE_PAIR COLD a1 c1 D 0 D_excl_length 0 shortfall 0.0000
+AGREE_PAIR CONC c1 e2 D 41 D_excl_length 26 shortfall 0.3417
+AGREE_PAIR CONTROL a1 d1 D 113 D_excl_length 71 shortfall 0.9417
+AGREE_READING COMPLETE AT REPEAT on this form
+AGREE_READING CACHE MOVES bar 3
+AGREE_READING CACHE STOPPING MOVES IT 32 18
+AGREE_READING COLD NOT SEPARATED bar 3
+AGREE_READING CONC MOVES bar 3
+AGREE_READING CONC STOPPING MOVES IT 41 26
+AGREEW_DONE rc=0

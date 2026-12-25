@@ -1,0 +1,10 @@
+AGREECMP_PAIR e1 e4 D 27 finish_differs 1
+AGREECMP_PAIR f1 c1 D 0 finish_differs 0
+AGREECMP_PAIR e1 f1 D 17 finish_differs 1
+AGREECMP_PAIR e1 c1 D 17 finish_differs 1
+AGREECMP_PAIR e4 f1 D 17 finish_differs 0
+AGREECMP_PAIR e4 c1 D 17 finish_differs 0
+AGREECMP_READING ref f1 NOT SEPARATED
+AGREECMP_READING ref c1 NOT SEPARATED
+AGREECMP_FOOTING f1-c1 D 0 ; across server processes, resting on AGREE RESTART D 0, flag-default server. No claim follows.
+AGREECMP_DONE
