@@ -1,0 +1,45 @@
+part,series,model,questions,comparison,pass_1,pass_2,differ,out_of,printout
+main,Series 1,Granite 4.1 8B,GSM8K,quiet against quiet,c1,c2,0,120,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,"cache on, first against second",a1,a2,39,120,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,quiet against busy,a1,a3,43,120,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,busy against busy,a3,a4,31,120,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,"cache on, first run on two servers",a1,b1,0,120,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,busy against busy,a3,b2,43,120,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,"cache on, first against a later run",a1,a5,39,120,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,one extra word,a1,d1,116,120,series-1.txt
+main,Series 2,Granite 4.1 8B,GSM8K,quiet against quiet,e1,e4,27,120,series-2.txt
+main,Series 2,Granite 4.1 8B,GSM8K,quiet against busy,e1,e2,53,120,series-2.txt
+main,Series 2,Granite 4.1 8B,GSM8K,busy against busy,e2,e3,51,120,series-2.txt
+main,Series 3,Granite 4.1 8B,GSM8K,quiet against quiet,f1,f2,0,120,series-3.txt
+main,Series 3,Granite 4.1 8B,GSM8K,quiet against quiet,f2,f4,0,120,series-3.txt
+main,Series 3,Granite 4.1 8B,GSM8K,quiet against quiet,f4,f5,0,120,series-3.txt
+main,Series 3,Granite 4.1 8B,GSM8K,quiet against quiet,f5,f8,0,120,series-3.txt
+main,Series 3,Granite 4.1 8B,GSM8K,quiet against busy,f2,f3,50,120,series-3.txt
+main,Series 3,Granite 4.1 8B,GSM8K,busy against busy,f6,f7,31,120,series-3.txt
+main,Series 3,Granite 4.1 8B,GSM8K,busy against busy,f3,f6,36,120,series-3.txt
+main,Across series,Granite 4.1 8B,GSM8K,repeat of the series 2 pair,e1,e4,27,120,across-series.txt
+main,Across series,Granite 4.1 8B,GSM8K,across series,f1,c1,0,120,across-series.txt
+main,Across series,Granite 4.1 8B,GSM8K,across series,e1,f1,17,120,across-series.txt
+main,Across series,Granite 4.1 8B,GSM8K,across series,e1,c1,17,120,across-series.txt
+main,Across series,Granite 4.1 8B,GSM8K,across series,e4,f1,17,120,across-series.txt
+main,Across series,Granite 4.1 8B,GSM8K,across series,e4,c1,17,120,across-series.txt
+later,Later check,Granite 4.2 8B,GSM8K,quiet against quiet,c1,c2,0,120,later-granite-4.2-8b.txt
+later,Later check,Granite 4.2 8B,GSM8K,"cache on, first against second",a1,a2,71,120,later-granite-4.2-8b.txt
+later,Later check,Granite 4.2 8B,GSM8K,cache on against cache off,a1,c1,0,120,later-granite-4.2-8b.txt
+later,Later check,Granite 4.2 8B,GSM8K,quiet against busy,c1,e2,80,120,later-granite-4.2-8b.txt
+later,Later check,Granite 4.2 8B,GSM8K,one extra word,a1,d1,118,120,later-granite-4.2-8b.txt
+later,Later check,Granite 4.1 8B,ARC-Challenge,quiet against quiet,c1,c2,0,120,later-granite-4.1-8b-arc.txt
+later,Later check,Granite 4.1 8B,ARC-Challenge,"cache on, first against second",a1,a2,68,120,later-granite-4.1-8b-arc.txt
+later,Later check,Granite 4.1 8B,ARC-Challenge,cache on against cache off,a1,c1,0,120,later-granite-4.1-8b-arc.txt
+later,Later check,Granite 4.1 8B,ARC-Challenge,quiet against busy,c1,e2,96,120,later-granite-4.1-8b-arc.txt
+later,Later check,Granite 4.1 8B,ARC-Challenge,one extra word,a1,d1,119,120,later-granite-4.1-8b-arc.txt
+later,Later check,Granite 4.1 30B,GSM8K,quiet against quiet,c1,c2,0,120,later-granite-4.1-30b.txt
+later,Later check,Granite 4.1 30B,GSM8K,"cache on, first against second",a1,a2,32,120,later-granite-4.1-30b.txt
+later,Later check,Granite 4.1 30B,GSM8K,cache on against cache off,a1,c1,0,120,later-granite-4.1-30b.txt
+later,Later check,Granite 4.1 30B,GSM8K,quiet against busy,c1,e2,41,120,later-granite-4.1-30b.txt
+later,Later check,Granite 4.1 30B,GSM8K,one extra word,a1,d1,113,120,later-granite-4.1-30b.txt
+later,Later check,Qwen3.8-27B,GSM8K,quiet against quiet,c1,c2,0,120,later-qwen3.8-27b.txt
+later,Later check,Qwen3.8-27B,GSM8K,"same server, caching off by default",a1,a2,0,120,later-qwen3.8-27b.txt
+later,Later check,Qwen3.8-27B,GSM8K,"two servers, both with caching off",a1,c1,43,120,later-qwen3.8-27b.txt
+later,Later check,Qwen3.8-27B,GSM8K,quiet against busy,c1,e2,45,120,later-qwen3.8-27b.txt
+later,Later check,Qwen3.8-27B,GSM8K,one extra word,a1,d1,104,120,later-qwen3.8-27b.txt

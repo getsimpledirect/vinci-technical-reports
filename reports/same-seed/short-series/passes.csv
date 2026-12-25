@@ -1,0 +1,47 @@
+part,series,model,questions,pass,at_once,cache,server,seconds,errors,not_stopped_normally,printout
+main,Series 1,Granite 4.1 8B,GSM8K,a1,1,on,1A,136.9,0,32,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,a2,1,on,1A,134.8,0,31,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,a3,48,on,1A,4.2,0,30,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,a4,48,on,1A,4.2,0,34,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,a5,1,on,1A,135.0,0,31,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,d1,1,on,1A,139.4,0,39,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,b1,1,on,1B,139.5,0,32,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,b2,48,on,1B,4.3,0,34,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,c1,1,off,1C,137.5,0,32,series-1.txt
+main,Series 1,Granite 4.1 8B,GSM8K,c2,1,off,1C,136.1,0,32,series-1.txt
+main,Series 2,Granite 4.1 8B,GSM8K,e1,1,off,2A,139.7,0,33,series-2.txt
+main,Series 2,Granite 4.1 8B,GSM8K,e2,48,off,2A,4.3,0,32,series-2.txt
+main,Series 2,Granite 4.1 8B,GSM8K,e3,48,off,2A,4.3,0,32,series-2.txt
+main,Series 2,Granite 4.1 8B,GSM8K,e4,1,off,2A,134.3,0,32,series-2.txt
+main,Series 3,Granite 4.1 8B,GSM8K,f1,1,off,3A,144.2,0,32,series-3.txt
+main,Series 3,Granite 4.1 8B,GSM8K,f2,1,off,3A,138.0,0,32,series-3.txt
+main,Series 3,Granite 4.1 8B,GSM8K,f3,48,off,3A,4.5,0,32,series-3.txt
+main,Series 3,Granite 4.1 8B,GSM8K,f4,1,off,3A,135.1,0,32,series-3.txt
+main,Series 3,Granite 4.1 8B,GSM8K,f5,1,off,3A,135.0,0,32,series-3.txt
+main,Series 3,Granite 4.1 8B,GSM8K,f6,48,off,3A,4.3,0,32,series-3.txt
+main,Series 3,Granite 4.1 8B,GSM8K,f7,48,off,3A,4.3,0,33,series-3.txt
+main,Series 3,Granite 4.1 8B,GSM8K,f8,1,off,3A,134.9,0,32,series-3.txt
+later,Later check,Granite 4.2 8B,GSM8K,a1,1,on,"later-granite-4.2-8b, first server",181.4,0,119,later-granite-4.2-8b.txt
+later,Later check,Granite 4.2 8B,GSM8K,a2,1,on,"later-granite-4.2-8b, first server",177.0,0,119,later-granite-4.2-8b.txt
+later,Later check,Granite 4.2 8B,GSM8K,d1,1,on,"later-granite-4.2-8b, first server",175.2,0,119,later-granite-4.2-8b.txt
+later,Later check,Granite 4.2 8B,GSM8K,c1,1,off,"later-granite-4.2-8b, second server",181.7,0,119,later-granite-4.2-8b.txt
+later,Later check,Granite 4.2 8B,GSM8K,c2,1,off,"later-granite-4.2-8b, second server",182.4,0,119,later-granite-4.2-8b.txt
+later,Later check,Granite 4.2 8B,GSM8K,e2,48,off,"later-granite-4.2-8b, second server",5.4,0,119,later-granite-4.2-8b.txt
+later,Later check,Granite 4.1 8B,ARC-Challenge,a1,1,on,"later-granite-4.1-8b-arc, first server",162.6,0,80,later-granite-4.1-8b-arc.txt
+later,Later check,Granite 4.1 8B,ARC-Challenge,a2,1,on,"later-granite-4.1-8b-arc, first server",160.4,0,78,later-granite-4.1-8b-arc.txt
+later,Later check,Granite 4.1 8B,ARC-Challenge,d1,1,on,"later-granite-4.1-8b-arc, first server",153.7,0,86,later-granite-4.1-8b-arc.txt
+later,Later check,Granite 4.1 8B,ARC-Challenge,c1,1,off,"later-granite-4.1-8b-arc, second server",160.4,0,80,later-granite-4.1-8b-arc.txt
+later,Later check,Granite 4.1 8B,ARC-Challenge,c2,1,off,"later-granite-4.1-8b-arc, second server",156.5,0,80,later-granite-4.1-8b-arc.txt
+later,Later check,Granite 4.1 8B,ARC-Challenge,e2,48,off,"later-granite-4.1-8b-arc, second server",4.8,0,77,later-granite-4.1-8b-arc.txt
+later,Later check,Granite 4.1 30B,GSM8K,a1,1,on,"later-granite-4.1-30b, first server",375.3,0,32,later-granite-4.1-30b.txt
+later,Later check,Granite 4.1 30B,GSM8K,a2,1,on,"later-granite-4.1-30b, first server",373.3,0,32,later-granite-4.1-30b.txt
+later,Later check,Granite 4.1 30B,GSM8K,d1,1,on,"later-granite-4.1-30b, first server",403.7,0,36,later-granite-4.1-30b.txt
+later,Later check,Granite 4.1 30B,GSM8K,c1,1,off,"later-granite-4.1-30b, second server",376.8,0,32,later-granite-4.1-30b.txt
+later,Later check,Granite 4.1 30B,GSM8K,c2,1,off,"later-granite-4.1-30b, second server",376.2,0,32,later-granite-4.1-30b.txt
+later,Later check,Granite 4.1 30B,GSM8K,e2,48,off,"later-granite-4.1-30b, second server",11.6,0,33,later-granite-4.1-30b.txt
+later,Later check,Qwen3.8-27B,GSM8K,a1,1,off,"later-qwen3.8-27b, first server",368.5,0,49,later-qwen3.8-27b.txt
+later,Later check,Qwen3.8-27B,GSM8K,a2,1,off,"later-qwen3.8-27b, first server",365.0,0,49,later-qwen3.8-27b.txt
+later,Later check,Qwen3.8-27B,GSM8K,d1,1,off,"later-qwen3.8-27b, first server",361.0,0,50,later-qwen3.8-27b.txt
+later,Later check,Qwen3.8-27B,GSM8K,c1,1,off,"later-qwen3.8-27b, second server",360.4,0,49,later-qwen3.8-27b.txt
+later,Later check,Qwen3.8-27B,GSM8K,c2,1,off,"later-qwen3.8-27b, second server",360.7,0,49,later-qwen3.8-27b.txt
+later,Later check,Qwen3.8-27B,GSM8K,e2,48,off,"later-qwen3.8-27b, second server",21.0,0,48,later-qwen3.8-27b.txt

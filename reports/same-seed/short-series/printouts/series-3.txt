@@ -1,0 +1,18 @@
+AGREE_PASS f1 c 1 wall 144.2 errors 0 not_stop 32
+AGREE_PASS f2 c 1 wall 138.0 errors 0 not_stop 32
+AGREE_PASS f3 c 48 wall 4.5 errors 0 not_stop 32
+AGREE_PASS f4 c 1 wall 135.1 errors 0 not_stop 32
+AGREE_PASS f5 c 1 wall 135.0 errors 0 not_stop 32
+AGREE_PASS f6 c 48 wall 4.3 errors 0 not_stop 32
+AGREE_PASS f7 c 48 wall 4.3 errors 0 not_stop 33
+AGREE_PASS f8 c 1 wall 134.9 errors 0 not_stop 32
+AGREE_PAIR ADJ0 f1 f2 D 0 D_excl_length 0 shortfall 0.0000
+AGREE_PAIR ACROSS1 f2 f4 D 0 D_excl_length 0 shortfall 0.0000
+AGREE_PAIR ADJ1 f4 f5 D 0 D_excl_length 0 shortfall 0.0000
+AGREE_PAIR ACROSS2 f5 f8 D 0 D_excl_length 0 shortfall 0.0000
+AGREE_PAIR CONC f2 f3 D 50 D_excl_length 34 shortfall 0.4167
+AGREE_PAIR C48ADJ f6 f7 D 31 D_excl_length 19 shortfall 0.2583
+AGREE_PAIR C48GAP f3 f6 D 36 D_excl_length 20 shortfall 0.3000
+AGREE3_READING AFTER_C48 NOT SEEN bar 3
+AGREE3_READING C1_AFTER_C48 EXACT bar 3
+AGREE3_DONE rc=0
