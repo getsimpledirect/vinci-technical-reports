@@ -21,9 +21,28 @@ technical reports.
 
 | No. | Title | Version | Published | DOI |
 |---|---|---|---|---|
+| 4 | [What Extra Computation Buys in a Looped Language Model](reports/tr4/) | 1.0 | 27 December 2026 | — |
 | 3 | [Runtime Pass Is Not Correctness](reports/tr3/) | 1.0 | 1 September 2026 | [10.5281/zenodo.22241477](https://doi.org/10.5281/zenodo.22241477) |
 | 2 | [Character Transfer Across Three Model Families](reports/tr2/) | 1.0 | 1 September 2026 | [10.5281/zenodo.22236690](https://doi.org/10.5281/zenodo.22236690) |
 | 1 | Transferring Character Post-Training to Mistral 7B | 1.0 | 13 August 2026 | — |
+
+## Technical Report No. 4
+
+**What Extra Computation Buys in a Looped Language Model**
+*Accuracy at every depth from one to eight, ten tests, and the attempts that failed*
+
+George Pu · 27 December 2026 · Version 1.0
+
+**Report page** https://www.getsimpledirect.com/research/papers/what-extra-computation-buys ·
+**PDF** [reports/tr4/report/Vinci_Technical_Report_No_4_v1.0.pdf](reports/tr4/report/Vinci_Technical_Report_No_4_v1.0.pdf)
+
+Running the middle layers of one open-weight model eight times instead of three gained 15 to 33
+points on a latest-value task, and most of that gain had arrived by the fifth pass. The same extra
+computation gave no useful gain on short reading questions or on the main version of a revision test.
+
+Development-tier evidence on one model, mostly on tests we wrote. Four of the studies are public in
+full in `reports/loop-01`, `reports/loop-02` and `reports/loop-03`. The others are published as
+totals with a script that rebuilds the report's figures from them. No external peer review was performed.
 
 ## Technical Report No. 3
 
