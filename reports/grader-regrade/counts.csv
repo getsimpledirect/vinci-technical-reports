@@ -1,0 +1,32 @@
+section,what,count,of
+run,gpt-oss-20b passed,2,57
+run,Devstral Small 2 24B passed,1,57
+run,gpt-oss-20b finished normally,45,57
+run,Devstral Small 2 24B finished normally,48,57
+run,ended early: ran out of context,8,114
+run,ended early: hit the work budget,6,114
+run,ended early: client error,6,114
+run,ended early: returned nothing,1,114
+run,answers where the original found its section,2,114
+run,answers where only the repaired version found one,40,114
+run,answers with no heading either version recognized,72,114
+run,answers where the graded text changed,95,114
+run,verdicts that changed,0,114
+run,answers that met none of the required checks,65,114
+run,required checks met by no attempt,38,62
+older runs pooled with this one,gpt-oss-20b passed,34,459
+older runs pooled with this one,Devstral Small 2 24B passed,25,439
+one task marked again,passed by the original grader,909,1597
+one task marked again,passed by the replacement,171,1597
+one task marked again,went from pass to fail,740,1597
+one task marked again a day earlier,went from pass to fail,459,1162
+one task marked again a day earlier,went from fail to pass,2,1162
+all saved attempts,passed,1060,22242
+all saved attempts,tasks with no passes,16,19
+stricter checks,gpt-oss-20b and Devstral answers the original grader passed,41,52
+stricter checks,of those passes that named the real problem,39,41
+stricter checks,Qwen answers the original grader passed,210,446
+stricter checks,Qwen answers that named the real problem,61,446
+rewording,checks that moved by more than ten points,32,45
+grader tests,required checks that could be forced to yes unnoticed,141,148
+grader code checked for this article,graders that read the whole answer without a label,1,19
