@@ -1,0 +1,745 @@
+{
+ "training experiment": {
+  "counts (original, original again, version 1, 2, 3)": {
+   "question-only | hash | as text": [
+    0,
+    0,
+    1062,
+    1097,
+    1067
+   ],
+   "question-only | hash | as number": [
+    0,
+    0,
+    1062,
+    1097,
+    1067
+   ],
+   "question-only | last | as text": [
+    1008,
+    1012,
+    1062,
+    1097,
+    1067
+   ],
+   "question-only | last | as number": [
+    1096,
+    1100,
+    1062,
+    1097,
+    1067
+   ],
+   "question-only | stated | as text": [
+    1089,
+    1093,
+    1062,
+    1097,
+    1067
+   ],
+   "question-only | stated | as number": [
+    1183,
+    1188,
+    1062,
+    1097,
+    1067
+   ],
+   "with-instruction | hash | as text": [
+    1143,
+    1142,
+    1094,
+    1102,
+    1073
+   ],
+   "with-instruction | hash | as number": [
+    1232,
+    1231,
+    1096,
+    1107,
+    1104
+   ],
+   "with-instruction | last | as text": [
+    1142,
+    1141,
+    1092,
+    1101,
+    1072
+   ],
+   "with-instruction | last | as number": [
+    1231,
+    1230,
+    1094,
+    1106,
+    1103
+   ],
+   "with-instruction | stated | as text": [
+    1143,
+    1142,
+    1094,
+    1102,
+    1074
+   ],
+   "with-instruction | stated | as number": [
+    1232,
+    1231,
+    1096,
+    1107,
+    1105
+   ],
+   "question-only | stated, with the rest read | as number": [
+    1223,
+    null,
+    1062,
+    1097,
+    1067
+   ]
+  },
+  "gaps": {
+   "last, text": {
+    "version-1": {
+     "net": 54,
+     "points": 4.1,
+     "range": [
+      1.3,
+      6.8
+     ],
+     "only_other_right": 207,
+     "only_first_right": 153,
+     "p": 0.0051
+    },
+    "version-2": {
+     "net": 89,
+     "points": 6.7,
+     "range": [
+      4.0,
+      9.6
+     ],
+     "only_other_right": 220,
+     "only_first_right": 131,
+     "p": 2.3e-06
+    },
+    "version-3": {
+     "net": 59,
+     "points": 4.5,
+     "range": [
+      1.6,
+      7.3
+     ],
+     "only_other_right": 211,
+     "only_first_right": 152,
+     "p": 0.0023
+    }
+   },
+   "last, number": {
+    "version-1": {
+     "net": -34,
+     "points": -2.6,
+     "range": [
+      -5.2,
+      0.0
+     ],
+     "only_other_right": 139,
+     "only_first_right": 173,
+     "p": 0.062
+    },
+    "version-2": {
+     "net": 1,
+     "points": 0.1,
+     "range": [
+      -2.4,
+      2.6
+     ],
+     "only_other_right": 143,
+     "only_first_right": 142,
+     "p": 1.0
+    },
+    "version-3": {
+     "net": -29,
+     "points": -2.2,
+     "range": [
+      -4.7,
+      0.4
+     ],
+     "only_other_right": 131,
+     "only_first_right": 160,
+     "p": 0.1
+    }
+   },
+   "stated, text": {
+    "version-1": {
+     "net": -27,
+     "points": -2.0,
+     "range": [
+      -4.7,
+      0.5
+     ],
+     "only_other_right": 145,
+     "only_first_right": 172,
+     "p": 0.14
+    },
+    "version-2": {
+     "net": 8,
+     "points": 0.6,
+     "range": [
+      -2.0,
+      3.2
+     ],
+     "only_other_right": 160,
+     "only_first_right": 152,
+     "p": 0.69
+    },
+    "version-3": {
+     "net": -22,
+     "points": -1.7,
+     "range": [
+      -4.3,
+      1.0
+     ],
+     "only_other_right": 147,
+     "only_first_right": 169,
+     "p": 0.24
+    }
+   },
+   "stated, number": {
+    "version-1": {
+     "net": -121,
+     "points": -9.2,
+     "range": [
+      -11.6,
+      -6.9
+     ],
+     "only_other_right": 70,
+     "only_first_right": 191,
+     "p": 3.8e-14
+    },
+    "version-2": {
+     "net": -86,
+     "points": -6.5,
+     "range": [
+      -8.8,
+      -4.3
+     ],
+     "only_other_right": 75,
+     "only_first_right": 161,
+     "p": 2.2e-08
+    },
+    "version-3": {
+     "net": -116,
+     "points": -8.8,
+     "range": [
+      -11.1,
+      -6.6
+     ],
+     "only_other_right": 65,
+     "only_first_right": 181,
+     "p": 7.7e-14
+    }
+   },
+   "read": {
+    "version-1": {
+     "net": -161,
+     "points": -12.2,
+     "range": [
+      -14.5,
+      -10.0
+     ],
+     "only_other_right": 42,
+     "only_first_right": 203,
+     "p": 1.7e-26
+    },
+    "version-2": {
+     "net": -126,
+     "points": -9.6,
+     "range": [
+      -11.7,
+      -7.4
+     ],
+     "only_other_right": 46,
+     "only_first_right": 172,
+     "p": 2.6e-18
+    },
+    "version-3": {
+     "net": -156,
+     "points": -11.8,
+     "range": [
+      -14.0,
+      -9.7
+     ],
+     "only_other_right": 35,
+     "only_first_right": 191,
+     "p": 3.4e-27
+    }
+   },
+   "with instruction, stated, text": {
+    "version-1": {
+     "net": -49,
+     "points": -3.7,
+     "range": [
+      -6.1,
+      -1.3
+     ],
+     "only_other_right": 110,
+     "only_first_right": 159,
+     "p": 0.0034
+    },
+    "version-2": {
+     "net": -41,
+     "points": -3.1,
+     "range": [
+      -5.5,
+      -0.7
+     ],
+     "only_other_right": 113,
+     "only_first_right": 154,
+     "p": 0.014
+    },
+    "version-3": {
+     "net": -69,
+     "points": -5.2,
+     "range": [
+      -7.6,
+      -3.0
+     ],
+     "only_other_right": 87,
+     "only_first_right": 156,
+     "p": 1.1e-05
+    }
+   },
+   "with instruction, hash, number": {
+    "version-1": {
+     "net": -136,
+     "points": -10.3,
+     "range": [
+      -12.4,
+      -8.3
+     ],
+     "only_other_right": 36,
+     "only_first_right": 172,
+     "p": 1.9e-22
+    },
+    "version-2": {
+     "net": -125,
+     "points": -9.5,
+     "range": [
+      -11.5,
+      -7.4
+     ],
+     "only_other_right": 37,
+     "only_first_right": 162,
+     "p": 7.5e-20
+    },
+    "version-3": {
+     "net": -128,
+     "points": -9.7,
+     "range": [
+      -11.8,
+      -7.7
+     ],
+     "only_other_right": 38,
+     "only_first_right": 166,
+     "p": 2.8e-20
+    }
+   }
+  },
+  "average gap": {
+   "last, text": {
+    "points": 5.1,
+    "range": [
+     2.2,
+     8.1
+    ],
+    "t_interval": [
+     1.5,
+     8.7
+    ]
+   },
+   "read": {
+    "points": -11.2,
+    "range": [
+     -13.4,
+     -8.7
+    ],
+    "t_interval": [
+     -14.8,
+     -7.6
+    ]
+   },
+   "with instruction, hash, number": {
+    "points": -9.8,
+    "range": [
+     -11.7,
+     -7.9
+    ],
+    "t_interval": [
+     -10.9,
+     -8.8
+    ]
+   }
+  },
+  "reading": {
+   "read": 136,
+   "right": 43,
+   "different": 87,
+   "unclear": 6,
+   "credited in error": 3,
+   "right answers the plan missed": 217,
+   "replies the plan marked wrong": 311
+  },
+  "instruction, original only": {
+   "net": 9,
+   "points": 0.7,
+   "range": [
+    -0.3,
+    1.7
+   ],
+   "only_other_right": 27,
+   "only_first_right": 18,
+   "p": 0.23
+  },
+  "instruction, repeat run": 3,
+  "original always used hash marks when asked": true,
+  "trained replies with no hash answer, question only": 10,
+  "replies cut off": {
+   "question-only original": 0,
+   "question-only original-repeat": 0,
+   "question-only version-1": 4,
+   "question-only version-2": 4,
+   "question-only version-3": 3,
+   "with-instruction original": 0,
+   "with-instruction original-repeat": 0,
+   "with-instruction version-1": 3,
+   "with-instruction version-2": 2,
+   "with-instruction version-3": 1
+  },
+  "median tokens": {
+   "question-only original": 238.0,
+   "question-only original-repeat": 238.0,
+   "question-only version-1": 109.0,
+   "question-only version-2": 110.0,
+   "question-only version-3": 107.0,
+   "with-instruction original": 276.0,
+   "with-instruction original-repeat": 276.0,
+   "with-instruction version-1": 108.0,
+   "with-instruction version-2": 114.0,
+   "with-instruction version-3": 110.0
+  },
+  "groups by length": [
+   {
+    "questions": 329,
+    "tokens": [
+     92,
+     215
+    ],
+    "original": 97.0,
+    "trained": 95.5,
+    "points": -1.4,
+    "range": [
+     -3.4,
+     0.6
+    ],
+    "t_interval": [
+     -1.9,
+     -1.0
+    ]
+   },
+   {
+    "questions": 330,
+    "tokens": [
+     215,
+     276
+    ],
+    "original": 95.5,
+    "trained": 89.2,
+    "points": -6.3,
+    "range": [
+     -9.7,
+     -3.2
+    ],
+    "t_interval": [
+     -10.5,
+     -2.0
+    ]
+   },
+   {
+    "questions": 330,
+    "tokens": [
+     276,
+     354
+    ],
+    "original": 95.2,
+    "trained": 81.9,
+    "points": -13.2,
+    "range": [
+     -17.5,
+     -9.1
+    ],
+    "t_interval": [
+     -17.4,
+     -9.1
+    ]
+   },
+   {
+    "questions": 330,
+    "tokens": [
+     354,
+     1849
+    ],
+    "original": 86.1,
+    "trained": 67.7,
+    "points": -18.4,
+    "range": [
+     -23.8,
+     -13.0
+    ],
+    "t_interval": [
+     -23.5,
+     -13.3
+    ]
+   }
+  ],
+  "wrong sums": {
+   "version-1": {
+    "wrong_replies": 223,
+    "with_a_wrong_sum": 5,
+    "sums_worked_out": 880,
+    "sums_unread": 1
+   },
+   "version-2": {
+    "wrong_replies": 212,
+    "with_a_wrong_sum": 11,
+    "sums_worked_out": 891,
+    "sums_unread": 13
+   },
+   "version-3": {
+    "wrong_replies": 215,
+    "with_a_wrong_sum": 17,
+    "sums_worked_out": 754,
+    "sums_unread": 5
+   }
+  }
+ },
+ "five other models": {
+  "four models, 1,024 tokens (hash, last, stated)": {
+   "Granite 4.1 8B": {
+    "right": [
+     1201,
+     1201,
+     1201
+    ],
+    "rules disagree": 0,
+    "as text": [
+     1201,
+     1201,
+     1201
+    ],
+    "disagreements cut off": 0
+   },
+   "Granite 4.2 8B": {
+    "right": [
+     1197,
+     1204,
+     1205
+    ],
+    "rules disagree": 8,
+    "as text": [
+     1195,
+     1202,
+     1203
+    ],
+    "disagreements cut off": 7
+   },
+   "Granite 4.1 30B": {
+    "right": [
+     1230,
+     1230,
+     1231
+    ],
+    "rules disagree": 2,
+    "as text": [
+     1229,
+     1229,
+     1230
+    ],
+    "disagreements cut off": 0
+   },
+   "Qwen3.8 27B": {
+    "right": [
+     1275,
+     1278,
+     1277
+    ],
+    "rules disagree": 3,
+    "as text": [
+     1275,
+     1278,
+     1277
+    ],
+    "disagreements cut off": 2
+   }
+  },
+  "same model twice": {
+   "Granite 4.1 8B, hash": {
+    "net": 0,
+    "points": 0.0,
+    "range": [
+     -0.5,
+     0.5
+    ],
+    "only_other_right": 7,
+    "only_first_right": 7,
+    "p": 1.0
+   },
+   "Granite 4.1 8B, last": {
+    "net": 1,
+    "points": 0.1,
+    "range": [
+     -0.5,
+     0.6
+    ],
+    "only_other_right": 8,
+    "only_first_right": 7,
+    "p": 1.0
+   },
+   "Granite 4.1 8B, stated": {
+    "net": 1,
+    "points": 0.1,
+    "range": [
+     -0.5,
+     0.6
+    ],
+    "only_other_right": 8,
+    "only_first_right": 7,
+    "p": 1.0
+   },
+   "Granite 4.2 8B, hash": {
+    "net": 1,
+    "points": 0.1,
+    "range": [
+     -0.7,
+     0.8
+    ],
+    "only_other_right": 14,
+    "only_first_right": 13,
+    "p": 1.0
+   },
+   "Granite 4.2 8B, last": {
+    "net": -2,
+    "points": -0.2,
+    "range": [
+     -1.0,
+     0.7
+    ],
+    "only_other_right": 14,
+    "only_first_right": 16,
+    "p": 0.86
+   },
+   "Granite 4.2 8B, stated": {
+    "net": -1,
+    "points": -0.1,
+    "range": [
+     -0.9,
+     0.8
+    ],
+    "only_other_right": 15,
+    "only_first_right": 16,
+    "p": 1.0
+   },
+   "Granite 4.1 30B, hash": {
+    "net": 9,
+    "points": 0.7,
+    "range": [
+     0.1,
+     1.4
+    ],
+    "only_other_right": 14,
+    "only_first_right": 5,
+    "p": 0.064
+   },
+   "Granite 4.1 30B, last": {
+    "net": 8,
+    "points": 0.6,
+    "range": [
+     0.0,
+     1.3
+    ],
+    "only_other_right": 13,
+    "only_first_right": 5,
+    "p": 0.096
+   },
+   "Granite 4.1 30B, stated": {
+    "net": 8,
+    "points": 0.6,
+    "range": [
+     0.0,
+     1.3
+    ],
+    "only_other_right": 13,
+    "only_first_right": 5,
+    "p": 0.096
+   },
+   "Qwen3.8 27B, hash": {
+    "net": -5,
+    "points": -0.4,
+    "range": [
+     -0.9,
+     0.1
+    ],
+    "only_other_right": 3,
+    "only_first_right": 8,
+    "p": 0.23
+   },
+   "Qwen3.8 27B, last": {
+    "net": -7,
+    "points": -0.5,
+    "range": [
+     -1.1,
+     0.0
+    ],
+    "only_other_right": 3,
+    "only_first_right": 10,
+    "p": 0.092
+   },
+   "Qwen3.8 27B, stated": {
+    "net": -7,
+    "points": -0.5,
+    "range": [
+     -1.1,
+     0.0
+    ],
+    "only_other_right": 3,
+    "only_first_right": 10,
+    "p": 0.092
+   }
+  },
+  "pairs where the rule changes the winner, of 12": 2,
+  "OLMo-2": {
+   "replies": 1119,
+   "stopped": 648,
+   "kept going": 471,
+   "hash marks": {
+    "right": 0,
+    "stopped": 0,
+    "kept going": 0
+   },
+   "last number": {
+    "right": 420,
+    "stopped": 395,
+    "kept going": 25
+   },
+   "stated": {
+    "right": 423,
+    "stopped": 395,
+    "kept going": 28
+   },
+   "stated, only the answer is": {
+    "right": 592,
+    "stopped": 395,
+    "kept going": 197
+   },
+   "stated, before a new problem": {
+    "right": 625,
+    "stopped": 395,
+    "kept going": 230
+   }
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "base_model": "google/gemma-4-E4B-it",
+ "base_revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+ "dataset": "openai/gsm8k",
+ "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+ "split": "main/train",
+ "training_problems": 7462,
+ "supervision": "Original question plus gold worked answer and EOS. Chat template, thinking off. Prompt and padding labels masked (-100).",
+ "method": "LoRA",
+ "rank": 16,
+ "alpha": 32.0,
+ "dropout": 0.0,
+ "target_modules": [
+  "q_proj",
+  "k_proj",
+  "v_proj",
+  "o_proj",
+  "gate_proj",
+  "up_proj",
+  "down_proj"
+ ],
+ "optimizer": "torch.optim.AdamW with lr only, constant, other optimizer settings inherited from torch",
+ "learning_rate": 0.0001,
+ "batch_size": 8,
+ "steps": 933,
+ "updates": "One optimizer step per batch. Seeded shuffles, fill last batch from next shuffle.",
+ "max_training_tokens": 1024,
+ "precision": "bf16",
+ "max_answer_tokens": 4096,
+ "decoding": "Temperature 0, thinking off",
+ "versions": [
+  {
+   "name": "version-1",
+   "seed": 0,
+   "minutes_of_training": 15.1,
+   "first_loss": 1.765,
+   "last_loss": 0.333,
+   "adapter_sha256": "6fdf1301b58811e43efdbfb186fc5ccc523b66dc70afc5bf1b9b603a3369c4e9"
+  },
+  {
+   "name": "version-2",
+   "seed": 1,
+   "minutes_of_training": 16.2,
+   "first_loss": 1.706,
+   "last_loss": 0.401,
+   "adapter_sha256": "da80e8a48535408693f06e690b66612719c648b53b3cd01093dab97940eb11fc"
+  },
+  {
+   "name": "version-3",
+   "seed": 2,
+   "minutes_of_training": 16.8,
+   "first_loss": 1.959,
+   "last_loss": 0.383,
+   "adapter_sha256": "c2dba0d11d7604dbfc650eeebca2f30ade0bd860d8a5d3c5f065a3b59f9f6832"
+  }
+ ]
+}
