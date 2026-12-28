@@ -1,0 +1,5 @@
+test,what_we_changed,times_tried,times_the_score_changed
+messages,"a different message, in all 31 worked examples",806,0
+messages,"a different message, in the 6 examples that deserve full marks",156,0
+record,"one wrong value, in the 6 examples that deserve full marks",110,110
+record,"the test run left out, in the 5 of those that have one",5,0
