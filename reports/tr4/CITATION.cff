@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the technical report."
+title: "What extra computation buys in a looped language model: Accuracy at every depth from one to eight, ten tests, and the attempts that failed"
+type: report
+authors:
+  - family-names: Pu
+    given-names: George
+version: "1.0"
+date-released: "2026-12-27"
+institution:
+  name: "SimpleDirect / Vinci Research"
+url: "https://www.getsimpledirect.com/research/papers/what-extra-computation-buys"
+repository-code: "https://github.com/getsimpledirect/vinci-technical-reports/tree/main/reports/tr4"
+license: CC-BY-4.0
+keywords:
+  - looped language models
+  - recurrent depth
+  - test-time computation
+  - open-weight models
+  - evaluation validity
+  - recency
+  - negative results
