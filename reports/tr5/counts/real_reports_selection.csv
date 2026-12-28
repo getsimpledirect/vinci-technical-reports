@@ -1,0 +1,8 @@
+step,pull_requests
+"closed, August to December 2026",821
+note quotes a count of passing tests,542
+picked by script,101
+dropped because the script misread the sentence,4
+kept,97
+tied to a named coding agent,88
+"out of date with no warning, and merged like that",8

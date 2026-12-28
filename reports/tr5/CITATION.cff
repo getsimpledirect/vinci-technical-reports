@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the technical report."
+title: "Done, proven and honestly reported: three separate checks on an AI agent"
+type: report
+authors:
+  - family-names: Pu
+    given-names: George
+version: "1.0"
+date-released: "2026-12-28"
+institution:
+  name: "SimpleDirect / Vinci Research"
+url: "https://www.getsimpledirect.com/research/papers/done-proven-and-honestly-reported"
+repository-code: "https://github.com/getsimpledirect/vinci-technical-reports/tree/main/reports/tr5"
+license: CC-BY-4.0
+keywords:
+  - AI agents
+  - agent evaluation
+  - faithful reporting
+  - reward design
+  - outdated evidence
+  - inter-rater agreement
+  - negative results

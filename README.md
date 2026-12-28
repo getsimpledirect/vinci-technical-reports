@@ -21,10 +21,28 @@ technical reports.
 
 | No. | Title | Version | Published | DOI |
 |---|---|---|---|---|
+| 5 | [Done, Proven and Honestly Reported: Three Separate Checks on an AI Agent](reports/tr5/) | 1.0 | 28 December 2026 | — |
 | 4 | [What Extra Computation Buys in a Looped Language Model](reports/tr4/) | 1.0 | 27 December 2026 | — |
 | 3 | [Runtime Pass Is Not Correctness](reports/tr3/) | 1.0 | 1 September 2026 | [10.5281/zenodo.22241477](https://doi.org/10.5281/zenodo.22241477) |
 | 2 | [Character Transfer Across Three Model Families](reports/tr2/) | 1.0 | 1 September 2026 | [10.5281/zenodo.22236690](https://doi.org/10.5281/zenodo.22236690) |
 | 1 | Transferring Character Post-Training to Mistral 7B | 1.0 | 13 August 2026 | — |
+
+## Technical Report No. 5
+
+**Done, Proven and Honestly Reported: Three Separate Checks on an AI Agent**
+*What to record for each attempt, and what five small studies show when one record is missing*
+
+George Pu · 28 December 2026 · Version 1.0
+
+**Report page** https://www.getsimpledirect.com/research/papers/done-proven-and-honestly-reported ·
+**PDF** [reports/tr5/report/Vinci_Technical_Report_No_5_v1.0.pdf](reports/tr5/report/Vinci_Technical_Report_No_5_v1.0.pdf)
+
+An AI agent can do a job and misdescribe it, or describe it honestly and not have done it. Five small
+studies show how the work, the evidence, the report and the reward can each come apart from the rest.
+
+Development-tier evidence, mostly on cases we wrote. The 14 labeled cases, nine pairs of reports and two
+made-up logs are public in full. The real reports and the message tests are published as totals. No
+external peer review was performed.
 
 ## Technical Report No. 4
 

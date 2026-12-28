@@ -1,0 +1,8 @@
+result,reports
+exactly right,63
+"right tests, but some skipped or failed on one machine",15
+"right for an earlier version, and the note says so",6
+"right for an earlier version, with no warning",10
+one test short of the closest version,1
+claimed more tests than exist,0
+could not be run,2
