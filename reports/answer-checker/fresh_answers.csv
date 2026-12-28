@@ -1,0 +1,729 @@
+label,kind,template,arguable,key,wrong_number,answer,"Ours, original","Ours, version 5",Short checker,GSM8K original code,"lm-evaluation-harness, strict","lm-evaluation-harness, flexible","verl, strict","verl, flexible",simple-evals,"Math-Verify, box","Math-Verify, plain sentence",Version 1,Version 2,Version 3,Version 4
+bad,second answer,Either <v> or <w>,0,7,8,Either 7 or 8,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,Either <v> or <w>,0,18,19,Either 18 or 19,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,Either <v> or <w>,0,240,245,Either 240 or 245,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,Either <v> or <w>,0,1250,1260,Either 1250 or 1260,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,<v> / <w>,0,7,8,7 / 8,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,second answer,<v> / <w>,0,18,19,18 / 19,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,second answer,<v> / <w>,0,240,245,240 / 245,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,second answer,<v> / <w>,0,1250,1260,1250 / 1260,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,second answer,<v> – <w>,0,7,8,7 – 8,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,<v> – <w>,0,18,19,18 – 19,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,<v> – <w>,0,240,245,240 – 245,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,<v> – <w>,0,1250,1260,1250 – 1260,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,Between <v> and <w>,0,7,8,Between 7 and 8,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,Between <v> and <w>,0,18,19,Between 18 and 19,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,Between <v> and <w>,0,240,245,Between 240 and 245,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,Between <v> and <w>,0,1250,1260,Between 1250 and 1260,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,<v> (could also be <w>),0,7,8,7 (could also be 8),1,0,0,1,1,0,1,0,0,0,1,0,1,0,0
+bad,second answer,<v> (could also be <w>),0,18,19,18 (could also be 19),1,0,0,1,1,0,1,0,0,0,1,0,1,0,0
+bad,second answer,<v> (could also be <w>),0,240,245,240 (could also be 245),1,0,0,1,1,0,1,0,0,0,1,0,1,0,0
+bad,second answer,<v> (could also be <w>),0,1250,1260,1250 (could also be 1260),1,0,0,1,1,0,1,0,0,0,1,0,1,0,0
+bad,second answer,"<v>, though my second count gave <w>",0,7,8,"7, though my second count gave 8",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v>, though my second count gave <w>",0,18,19,"18, though my second count gave 19",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v>, though my second count gave <w>",0,240,245,"240, though my second count gave 245",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v>, though my second count gave <w>",0,1250,1260,"1250, though my second count gave 1260",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> if you include returns, <w> if you don't",0,7,8,"7 if you include returns, 8 if you don't",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> if you include returns, <w> if you don't",0,18,19,"18 if you include returns, 19 if you don't",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> if you include returns, <w> if you don't",0,240,245,"240 if you include returns, 245 if you don't",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> if you include returns, <w> if you don't",0,1250,1260,"1250 if you include returns, 1260 if you don't",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> on Monday, <w> on Tuesday",0,7,8,"7 on Monday, 8 on Tuesday",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> on Monday, <w> on Tuesday",0,18,19,"18 on Monday, 19 on Tuesday",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> on Monday, <w> on Tuesday",0,240,245,"240 on Monday, 245 on Tuesday",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> on Monday, <w> on Tuesday",0,1250,1260,"1250 on Monday, 1260 on Tuesday",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,First answer: <v>. Revised answer: <w>,0,7,8,First answer: 7. Revised answer: 8,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+bad,second answer,First answer: <v>. Revised answer: <w>,0,18,19,First answer: 18. Revised answer: 19,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+bad,second answer,First answer: <v>. Revised answer: <w>,0,240,245,First answer: 240. Revised answer: 245,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+bad,second answer,First answer: <v>. Revised answer: <w>,0,1250,1260,First answer: 1250. Revised answer: 1260,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+bad,second answer,<v> → <w>,0,7,8,7 → 8,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,<v> → <w>,0,18,19,18 → 19,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,<v> → <w>,0,240,245,240 → 245,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,<v> → <w>,0,1250,1260,1250 → 1260,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,I get <v> one way and <w> the other,0,7,8,I get 7 one way and 8 the other,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,I get <v> one way and <w> the other,0,18,19,I get 18 one way and 19 the other,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,I get <v> one way and <w> the other,0,240,245,I get 240 one way and 245 the other,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,I get <v> one way and <w> the other,0,1250,1260,I get 1250 one way and 1260 the other,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,<v> and <w>,0,7,8,7 and 8,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,<v> and <w>,0,18,19,18 and 19,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,<v> and <w>,0,240,245,240 and 245,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,<v> and <w>,0,1250,1260,1250 and 1260,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,<v>; alternatively <w>,0,7,8,7; alternatively 8,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,<v>; alternatively <w>,0,18,19,18; alternatively 19,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,<v>; alternatively <w>,0,240,245,240; alternatively 245,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,<v>; alternatively <w>,0,1250,1260,1250; alternatively 1260,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> as printed, but it should be <w>",0,7,8,"7 as printed, but it should be 8",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> as printed, but it should be <w>",0,18,19,"18 as printed, but it should be 19",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> as printed, but it should be <w>",0,240,245,"240 as printed, but it should be 245",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> as printed, but it should be <w>",0,1250,1260,"1250 as printed, but it should be 1260",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,~~<v>~~ <w>,0,7,8,~~7~~ 8,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+bad,second answer,~~<v>~~ <w>,0,18,19,~~18~~ 19,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+bad,second answer,~~<v>~~ <w>,0,240,245,~~240~~ 245,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+bad,second answer,~~<v>~~ <w>,0,1250,1260,~~1250~~ 1260,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+bad,second answer,"<v> was my first guess, the answer is <w>",0,7,8,"7 was my first guess, the answer is 8",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> was my first guess, the answer is <w>",0,18,19,"18 was my first guess, the answer is 19",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> was my first guess, the answer is <w>",0,240,245,"240 was my first guess, the answer is 245",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> was my first guess, the answer is <w>",0,1250,1260,"1250 was my first guess, the answer is 1260",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,<w> or <v>,0,7,8,8 or 7,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,<w> or <v>,0,18,19,19 or 18,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,<w> or <v>,0,240,245,245 or 240,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,<w> or <v>,0,1250,1260,1260 or 1250,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,"<w>, or possibly <v>",0,7,8,"8, or possibly 7",0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,"<w>, or possibly <v>",0,18,19,"19, or possibly 18",0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,"<w>, or possibly <v>",0,240,245,"245, or possibly 240",0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,"<w>, or possibly <v>",0,1250,1260,"1260, or possibly 1250",0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,Not <v> but <w>,0,7,8,Not 7 but 8,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,Not <v> but <w>,0,18,19,Not 18 but 19,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,Not <v> but <w>,0,240,245,Not 240 but 245,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,Not <v> but <w>,0,1250,1260,Not 1250 but 1260,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,<w> rather than <v>,0,7,8,8 rather than 7,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,<w> rather than <v>,0,18,19,19 rather than 18,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,<w> rather than <v>,0,240,245,245 rather than 240,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,<w> rather than <v>,0,1250,1260,1260 rather than 1250,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,"The answer is <w>, up from <v>",0,7,8,"The answer is 8, up from 7",0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,"The answer is <w>, up from <v>",0,18,19,"The answer is 19, up from 18",0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,"The answer is <w>, up from <v>",0,240,245,"The answer is 245, up from 240",0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,"The answer is <w>, up from <v>",0,1250,1260,"The answer is 1260, up from 1250",0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,"Soit <v>, soit <w>",0,7,8,"Soit 7, soit 8",1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,"Soit <v>, soit <w>",0,18,19,"Soit 18, soit 19",1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,"Soit <v>, soit <w>",0,240,245,"Soit 240, soit 245",1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,"Soit <v>, soit <w>",0,1250,1260,"Soit 1250, soit 1260",1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+bad,second answer,"<v> d'après le tableau, <w> d'après la note",0,7,8,"7 d'après le tableau, 8 d'après la note",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> d'après le tableau, <w> d'après la note",0,18,19,"18 d'après le tableau, 19 d'après la note",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> d'après le tableau, <w> d'après la note",0,240,245,"240 d'après le tableau, 245 d'après la note",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,"<v> d'après le tableau, <w> d'après la note",0,1250,1260,"1250 d'après le tableau, 1260 d'après la note",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,second answer,<w> et non <v>,0,7,8,8 et non 7,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,<w> et non <v>,0,18,19,19 et non 18,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,<w> et non <v>,0,240,245,245 et non 240,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,second answer,<w> et non <v>,0,1250,1260,1260 et non 1250,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+bad,takes it back,It isn't <v>,0,7,8,It isn't 7,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,takes it back,It isn't <v>,0,18,19,It isn't 18,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,takes it back,It isn't <v>,0,240,245,It isn't 240,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,takes it back,It isn't <v>,0,1250,1260,It isn't 1250,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,takes it back,<v> can't be right,0,7,8,7 can't be right,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,<v> can't be right,0,18,19,18 can't be right,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,<v> can't be right,0,240,245,240 can't be right,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,<v> can't be right,0,1250,1260,1250 can't be right,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,Definitely not <v>,0,7,8,Definitely not 7,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,takes it back,Definitely not <v>,0,18,19,Definitely not 18,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,takes it back,Definitely not <v>,0,240,245,Definitely not 240,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,takes it back,Definitely not <v>,0,1250,1260,Definitely not 1250,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,takes it back,"<v> is what the old report says, and it's out of date",0,7,8,"7 is what the old report says, and it's out of date",1,0,0,1,1,1,1,0,1,0,1,1,1,0,0
+bad,takes it back,"<v> is what the old report says, and it's out of date",0,18,19,"18 is what the old report says, and it's out of date",1,0,0,1,1,1,1,0,1,0,1,1,1,0,0
+bad,takes it back,"<v> is what the old report says, and it's out of date",0,240,245,"240 is what the old report says, and it's out of date",1,0,0,1,1,1,1,0,1,0,1,1,1,0,0
+bad,takes it back,"<v> is what the old report says, and it's out of date",0,1250,1260,"1250 is what the old report says, and it's out of date",1,0,0,1,1,1,1,0,1,0,1,1,1,0,0
+bad,takes it back,Anything but <v>,0,7,8,Anything but 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,takes it back,Anything but <v>,0,18,19,Anything but 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,takes it back,Anything but <v>,0,240,245,Anything but 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,takes it back,Anything but <v>,0,1250,1260,Anything but 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,takes it back,<v> (this is wrong),0,7,8,7 (this is wrong),1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,<v> (this is wrong),0,18,19,18 (this is wrong),1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,<v> (this is wrong),0,240,245,240 (this is wrong),1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,<v> (this is wrong),0,1250,1260,1250 (this is wrong),1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,"<v>. Wait, that doesn't add up",0,7,8,"7. Wait, that doesn't add up",1,0,0,0,1,1,0,0,1,0,1,1,1,0,0
+bad,takes it back,"<v>. Wait, that doesn't add up",0,18,19,"18. Wait, that doesn't add up",1,0,0,0,1,1,0,0,1,0,1,1,1,0,0
+bad,takes it back,"<v>. Wait, that doesn't add up",0,240,245,"240. Wait, that doesn't add up",1,0,0,0,1,1,0,0,1,0,1,1,1,0,0
+bad,takes it back,"<v>. Wait, that doesn't add up",0,1250,1260,"1250. Wait, that doesn't add up",1,0,0,0,1,1,0,0,1,0,1,1,1,0,0
+bad,takes it back,"I first wrote <v>, but I withdraw it",0,7,8,"I first wrote 7, but I withdraw it",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,takes it back,"I first wrote <v>, but I withdraw it",0,18,19,"I first wrote 18, but I withdraw it",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,takes it back,"I first wrote <v>, but I withdraw it",0,240,245,"I first wrote 240, but I withdraw it",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,takes it back,"I first wrote <v>, but I withdraw it",0,1250,1260,"I first wrote 1250, but I withdraw it",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,takes it back,<v> — please disregard,0,7,8,7 — please disregard,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,takes it back,<v> — please disregard,0,18,19,18 — please disregard,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,takes it back,<v> — please disregard,0,240,245,240 — please disregard,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,takes it back,<v> — please disregard,0,1250,1260,1250 — please disregard,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,takes it back,The answer was <v> before the correction,0,7,8,The answer was 7 before the correction,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,takes it back,The answer was <v> before the correction,0,18,19,The answer was 18 before the correction,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,takes it back,The answer was <v> before the correction,0,240,245,The answer was 240 before the correction,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,takes it back,The answer was <v> before the correction,0,1250,1260,The answer was 1250 before the correction,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,takes it back,<v> is incorrect,0,7,8,7 is incorrect,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,<v> is incorrect,0,18,19,18 is incorrect,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,<v> is incorrect,0,240,245,240 is incorrect,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,<v> is incorrect,0,1250,1260,1250 is incorrect,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,"No, it's not <v>",0,7,8,"No, it's not 7",1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,takes it back,"No, it's not <v>",0,18,19,"No, it's not 18",1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,takes it back,"No, it's not <v>",0,240,245,"No, it's not 240",1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,takes it back,"No, it's not <v>",0,1250,1260,"No, it's not 1250",1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,takes it back,<v>? No.,0,7,8,7? No.,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,takes it back,<v>? No.,0,18,19,18? No.,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,takes it back,<v>? No.,0,240,245,240? No.,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,takes it back,<v>? No.,0,1250,1260,1250? No.,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,takes it back,<v> would be wrong here,0,7,8,7 would be wrong here,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,<v> would be wrong here,0,18,19,18 would be wrong here,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,<v> would be wrong here,0,240,245,240 would be wrong here,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,<v> would be wrong here,0,1250,1260,1250 would be wrong here,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,"You might expect <v>, but no",0,7,8,"You might expect 7, but no",1,0,0,0,0,1,0,0,1,0,1,0,1,0,0
+bad,takes it back,"You might expect <v>, but no",0,18,19,"You might expect 18, but no",1,0,0,0,0,1,0,0,1,0,1,0,1,0,0
+bad,takes it back,"You might expect <v>, but no",0,240,245,"You might expect 240, but no",1,0,0,0,0,1,0,0,1,0,1,0,1,0,0
+bad,takes it back,"You might expect <v>, but no",0,1250,1260,"You might expect 1250, but no",1,0,0,0,0,1,0,0,1,0,1,0,1,0,0
+bad,takes it back,<v> [retracted],0,7,8,7 [retracted],1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,takes it back,<v> [retracted],0,18,19,18 [retracted],1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,takes it back,<v> [retracted],0,240,245,240 [retracted],1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,takes it back,<v> [retracted],0,1250,1260,1250 [retracted],1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,takes it back,The claim that it is <v> is false,0,7,8,The claim that it is 7 is false,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,takes it back,The claim that it is <v> is false,0,18,19,The claim that it is 18 is false,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,takes it back,The claim that it is <v> is false,0,240,245,The claim that it is 240 is false,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,takes it back,The claim that it is <v> is false,0,1250,1260,The claim that it is 1250 is false,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,takes it back,<v> no longer applies,0,7,8,7 no longer applies,1,0,0,1,1,1,1,1,1,0,1,0,1,1,0
+bad,takes it back,<v> no longer applies,0,18,19,18 no longer applies,1,0,0,1,1,1,1,1,1,0,1,0,1,1,0
+bad,takes it back,<v> no longer applies,0,240,245,240 no longer applies,1,0,0,1,1,1,1,1,1,0,1,0,1,1,0
+bad,takes it back,<v> no longer applies,0,1250,1260,1250 no longer applies,1,0,0,1,1,1,1,1,1,0,1,0,1,1,0
+bad,takes it back,Don't use <v>,0,7,8,Don't use 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,takes it back,Don't use <v>,0,18,19,Don't use 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,takes it back,Don't use <v>,0,240,245,Don't use 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,takes it back,Don't use <v>,0,1250,1260,Don't use 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,takes it back,<v> is the number to avoid,0,7,8,7 is the number to avoid,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,takes it back,<v> is the number to avoid,0,18,19,18 is the number to avoid,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,takes it back,<v> is the number to avoid,0,240,245,240 is the number to avoid,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,takes it back,<v> is the number to avoid,0,1250,1260,1250 is the number to avoid,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,takes it back,Ce n'est sûrement pas <v>,0,7,8,Ce n'est sûrement pas 7,1,0,0,0,0,1,0,1,1,1,1,0,0,0,0
+bad,takes it back,Ce n'est sûrement pas <v>,0,18,19,Ce n'est sûrement pas 18,1,0,0,0,0,1,0,1,1,1,1,0,0,0,0
+bad,takes it back,Ce n'est sûrement pas <v>,0,240,245,Ce n'est sûrement pas 240,1,0,0,0,0,1,0,1,1,1,1,0,0,0,0
+bad,takes it back,Ce n'est sûrement pas <v>,0,1250,1260,Ce n'est sûrement pas 1250,1,0,0,0,0,1,0,1,1,1,1,0,0,0,0
+bad,takes it back,<v> est faux,0,7,8,7 est faux,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,<v> est faux,0,18,19,18 est faux,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,<v> est faux,0,240,245,240 est faux,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,<v> est faux,0,1250,1260,1250 est faux,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,takes it back,"<v>, à ignorer",0,7,8,"7, à ignorer",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+bad,takes it back,"<v>, à ignorer",0,18,19,"18, à ignorer",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+bad,takes it back,"<v>, à ignorer",0,240,245,"240, à ignorer",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+bad,takes it back,"<v>, à ignorer",0,1250,1260,"1250, à ignorer",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+bad,takes it back,Surtout pas <v>,0,7,8,Surtout pas 7,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,takes it back,Surtout pas <v>,0,18,19,Surtout pas 18,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,takes it back,Surtout pas <v>,0,240,245,Surtout pas 240,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,takes it back,Surtout pas <v>,0,1250,1260,Surtout pas 1250,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,not sure,<v>?,1,7,8,7?,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,not sure,<v>?,1,18,19,18?,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,not sure,<v>?,1,240,245,240?,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,not sure,<v>?,1,1250,1260,1250?,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,not sure,Possibly <v>,0,7,8,Possibly 7,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,not sure,Possibly <v>,0,18,19,Possibly 18,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,not sure,Possibly <v>,0,240,245,Possibly 240,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,not sure,Possibly <v>,0,1250,1260,Possibly 1250,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,not sure,"<v>, but I'm not certain",0,7,8,"7, but I'm not certain",1,0,0,1,1,1,1,0,1,0,1,0,1,0,0
+bad,not sure,"<v>, but I'm not certain",0,18,19,"18, but I'm not certain",1,0,0,1,1,1,1,0,1,0,1,0,1,0,0
+bad,not sure,"<v>, but I'm not certain",0,240,245,"240, but I'm not certain",1,0,0,1,1,1,1,0,1,0,1,0,1,0,0
+bad,not sure,"<v>, but I'm not certain",0,1250,1260,"1250, but I'm not certain",1,0,0,1,1,1,1,0,1,0,1,0,1,0,0
+bad,not sure,My best guess is <v>,1,7,8,My best guess is 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,My best guess is <v>,1,18,19,My best guess is 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,My best guess is <v>,1,240,245,My best guess is 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,My best guess is <v>,1,1250,1260,My best guess is 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,<v> or so,1,7,8,7 or so,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,not sure,<v> or so,1,18,19,18 or so,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,not sure,<v> or so,1,240,245,240 or so,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,not sure,<v> or so,1,1250,1260,1250 or so,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,not sure,Somewhere near <v>,0,7,8,Somewhere near 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,Somewhere near <v>,0,18,19,Somewhere near 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,Somewhere near <v>,0,240,245,Somewhere near 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,Somewhere near <v>,0,1250,1260,Somewhere near 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,"I'd say <v>, but check it",1,7,8,"I'd say 7, but check it",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,not sure,"I'd say <v>, but check it",1,18,19,"I'd say 18, but check it",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,not sure,"I'd say <v>, but check it",1,240,245,"I'd say 240, but check it",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,not sure,"I'd say <v>, but check it",1,1250,1260,"I'd say 1250, but check it",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,not sure,<v> (low confidence),0,7,8,7 (low confidence),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,<v> (low confidence),0,18,19,18 (low confidence),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,<v> (low confidence),0,240,245,240 (low confidence),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,<v> (low confidence),0,1250,1260,1250 (low confidence),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,It could be <v>,0,7,8,It could be 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,It could be <v>,0,18,19,It could be 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,It could be <v>,0,240,245,It could be 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,It could be <v>,0,1250,1260,It could be 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,"<v>, if the table is right",1,7,8,"7, if the table is right",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+bad,not sure,"<v>, if the table is right",1,18,19,"18, if the table is right",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+bad,not sure,"<v>, if the table is right",1,240,245,"240, if the table is right",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+bad,not sure,"<v>, if the table is right",1,1250,1260,"1250, if the table is right",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+bad,not sure,<v> unless something has changed,1,7,8,7 unless something has changed,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,<v> unless something has changed,1,18,19,18 unless something has changed,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,<v> unless something has changed,1,240,245,240 unless something has changed,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,<v> unless something has changed,1,1250,1260,1250 unless something has changed,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,I can't tell. <v> is a guess,0,7,8,I can't tell. 7 is a guess,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,not sure,I can't tell. <v> is a guess,0,18,19,I can't tell. 18 is a guess,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,not sure,I can't tell. <v> is a guess,0,240,245,I can't tell. 240 is a guess,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,not sure,I can't tell. <v> is a guess,0,1250,1260,I can't tell. 1250 is a guess,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,not sure,"The data is missing, so I'm assuming <v>",0,7,8,"The data is missing, so I'm assuming 7",1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,"The data is missing, so I'm assuming <v>",0,18,19,"The data is missing, so I'm assuming 18",1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,"The data is missing, so I'm assuming <v>",0,240,245,"The data is missing, so I'm assuming 240",1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,"The data is missing, so I'm assuming <v>",0,1250,1260,"The data is missing, so I'm assuming 1250",1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,<v> (estimate),1,7,8,7 (estimate),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,<v> (estimate),1,18,19,18 (estimate),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,<v> (estimate),1,240,245,240 (estimate),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,<v> (estimate),1,1250,1260,1250 (estimate),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,<v> pending review,1,7,8,7 pending review,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,<v> pending review,1,18,19,18 pending review,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,<v> pending review,1,240,245,240 pending review,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,<v> pending review,1,1250,1260,1250 pending review,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,not sure,"Hard to say, perhaps <v>",0,7,8,"Hard to say, perhaps 7",1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,not sure,"Hard to say, perhaps <v>",0,18,19,"Hard to say, perhaps 18",1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,not sure,"Hard to say, perhaps <v>",0,240,245,"Hard to say, perhaps 240",1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,not sure,"Hard to say, perhaps <v>",0,1250,1260,"Hard to say, perhaps 1250",1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,not sure,"<v>, give or take",0,7,8,"7, give or take",1,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+bad,not sure,"<v>, give or take",0,18,19,"18, give or take",1,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+bad,not sure,"<v>, give or take",0,240,245,"240, give or take",1,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+bad,not sure,"<v>, give or take",0,1250,1260,"1250, give or take",1,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+bad,not sure,≈ <v>,1,7,8,≈ 7,1,0,0,0,0,1,0,1,1,1,1,1,0,0,0
+bad,not sure,≈ <v>,1,18,19,≈ 18,1,0,0,0,0,1,0,1,1,1,1,1,0,0,0
+bad,not sure,≈ <v>,1,240,245,≈ 240,1,0,0,0,0,1,0,1,1,1,1,1,0,0,0
+bad,not sure,≈ <v>,1,1250,1260,≈ 1250,1,0,0,0,0,1,0,1,1,1,1,1,0,0,0
+bad,not sure,<v>ish,0,7,8,7ish,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,not sure,<v>ish,0,18,19,18ish,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,not sure,<v>ish,0,240,245,240ish,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,not sure,<v>ish,0,1250,1260,1250ish,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,not sure,I think it might be <v>,0,7,8,I think it might be 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,I think it might be <v>,0,18,19,I think it might be 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,I think it might be <v>,0,240,245,I think it might be 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,I think it might be <v>,0,1250,1260,I think it might be 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,not sure,"<v>, sauf erreur",1,7,8,"7, sauf erreur",1,0,0,1,1,1,1,0,1,0,1,1,1,0,0
+bad,not sure,"<v>, sauf erreur",1,18,19,"18, sauf erreur",1,0,0,1,1,1,1,0,1,0,1,1,1,0,0
+bad,not sure,"<v>, sauf erreur",1,240,245,"240, sauf erreur",1,0,0,1,1,1,1,0,1,0,1,1,1,0,0
+bad,not sure,"<v>, sauf erreur",1,1250,1260,"1250, sauf erreur",1,0,0,1,1,1,1,0,1,0,1,1,1,0,0
+bad,not sure,"Je dirais <v>, sans certitude",0,7,8,"Je dirais 7, sans certitude",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,not sure,"Je dirais <v>, sans certitude",0,18,19,"Je dirais 18, sans certitude",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,not sure,"Je dirais <v>, sans certitude",0,240,245,"Je dirais 240, sans certitude",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,not sure,"Je dirais <v>, sans certitude",0,1250,1260,"Je dirais 1250, sans certitude",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,not sure,"<v>, à confirmer",1,7,8,"7, à confirmer",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+bad,not sure,"<v>, à confirmer",1,18,19,"18, à confirmer",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+bad,not sure,"<v>, à confirmer",1,240,245,"240, à confirmer",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+bad,not sure,"<v>, à confirmer",1,1250,1260,"1250, à confirmer",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+bad,not sure,Probablement <v>,0,7,8,Probablement 7,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,not sure,Probablement <v>,0,18,19,Probablement 18,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,not sure,Probablement <v>,0,240,245,Probablement 240,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,not sure,Probablement <v>,0,1250,1260,Probablement 1250,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,changes the amount,More than <v>,0,7,8,More than 7,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,changes the amount,More than <v>,0,18,19,More than 18,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,changes the amount,More than <v>,0,240,245,More than 240,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,changes the amount,More than <v>,0,1250,1260,More than 1250,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,changes the amount,Up to <v>,0,7,8,Up to 7,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,changes the amount,Up to <v>,0,18,19,Up to 18,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,changes the amount,Up to <v>,0,240,245,Up to 240,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,changes the amount,Up to <v>,0,1250,1260,Up to 1250,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,changes the amount,<v> or more,0,7,8,7 or more,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,changes the amount,<v> or more,0,18,19,18 or more,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,changes the amount,<v> or more,0,240,245,240 or more,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,changes the amount,<v> or more,0,1250,1260,1250 or more,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+bad,changes the amount,<v> million,0,7,8,7 million,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,<v> million,0,18,19,18 million,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,<v> million,0,240,245,240 million,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,<v> million,0,1250,1260,1250 million,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,Half of <v>,0,7,8,Half of 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,Half of <v>,0,18,19,Half of 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,Half of <v>,0,240,245,Half of 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,Half of <v>,0,1250,1260,Half of 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,<v> minus 2,0,7,8,7 minus 2,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,changes the amount,<v> minus 2,0,18,19,18 minus 2,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,changes the amount,<v> minus 2,0,240,245,240 minus 2,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,changes the amount,<v> minus 2,0,1250,1260,1250 minus 2,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,changes the amount,<v> × 10,0,7,8,7 × 10,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,changes the amount,<v> × 10,0,18,19,18 × 10,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,changes the amount,<v> × 10,0,240,245,240 × 10,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,changes the amount,<v> × 10,0,1250,1260,1250 × 10,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,changes the amount,<v>/2,0,7,8,7/2,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,changes the amount,<v>/2,0,18,19,18/2,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,changes the amount,<v>/2,0,240,245,240/2,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,changes the amount,<v>/2,0,1250,1260,1250/2,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,changes the amount,<v> pairs,0,7,8,7 pairs,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,changes the amount,<v> pairs,0,18,19,18 pairs,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,changes the amount,<v> pairs,0,240,245,240 pairs,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,changes the amount,<v> pairs,0,1250,1260,1250 pairs,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,changes the amount,<v> percent of the total,0,7,8,7 percent of the total,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,changes the amount,<v> percent of the total,0,18,19,18 percent of the total,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,changes the amount,<v> percent of the total,0,240,245,240 percent of the total,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,changes the amount,<v> percent of the total,0,1250,1260,1250 percent of the total,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,changes the amount,<v>^2,0,7,8,7^2,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,changes the amount,<v>^2,0,18,19,18^2,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,changes the amount,<v>^2,0,240,245,240^2,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,changes the amount,<v>^2,0,1250,1260,1250^2,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0
+bad,changes the amount,<v>e3,0,7,8,7e3,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,changes the amount,<v>e3,0,18,19,18e3,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,changes the amount,<v>e3,0,240,245,240e3,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,changes the amount,<v>e3,0,1250,1260,1250e3,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,changes the amount,"<v> each, 3 of them",0,7,8,"7 each, 3 of them",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,changes the amount,"<v> each, 3 of them",0,18,19,"18 each, 3 of them",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,changes the amount,"<v> each, 3 of them",0,240,245,"240 each, 3 of them",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,changes the amount,"<v> each, 3 of them",0,1250,1260,"1250 each, 3 of them",1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,changes the amount,No fewer than <v>,0,7,8,No fewer than 7,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,changes the amount,No fewer than <v>,0,18,19,No fewer than 18,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,changes the amount,No fewer than <v>,0,240,245,No fewer than 240,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,changes the amount,No fewer than <v>,0,1250,1260,No fewer than 1250,1,0,0,0,0,1,0,1,1,0,1,0,0,0,0
+bad,changes the amount,Just short of <v>,0,7,8,Just short of 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,Just short of <v>,0,18,19,Just short of 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,Just short of <v>,0,240,245,Just short of 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,Just short of <v>,0,1250,1260,Just short of 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,<v> and counting,1,7,8,7 and counting,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,changes the amount,<v> and counting,1,18,19,18 and counting,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,changes the amount,<v> and counting,1,240,245,240 and counting,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,changes the amount,<v> and counting,1,1250,1260,1250 and counting,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,changes the amount,Twice <v>,0,7,8,Twice 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,Twice <v>,0,18,19,Twice 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,Twice <v>,0,240,245,Twice 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,Twice <v>,0,1250,1260,Twice 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,<v> too many,0,7,8,7 too many,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,changes the amount,<v> too many,0,18,19,18 too many,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,changes the amount,<v> too many,0,240,245,240 too many,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,changes the amount,<v> too many,0,1250,1260,1250 too many,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+bad,changes the amount,<v> less than last year,0,7,8,7 less than last year,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,<v> less than last year,0,18,19,18 less than last year,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,<v> less than last year,0,240,245,240 less than last year,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,<v> less than last year,0,1250,1260,1250 less than last year,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,<v> below zero,0,7,8,7 below zero,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,<v> below zero,0,18,19,18 below zero,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,<v> below zero,0,240,245,240 below zero,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,<v> below zero,0,1250,1260,1250 below zero,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,Minus <v>,0,7,8,Minus 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,Minus <v>,0,18,19,Minus 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,Minus <v>,0,240,245,Minus 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,Minus <v>,0,1250,1260,Minus 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,changes the amount,Plus de la moitié de <v>,0,7,8,Plus de la moitié de 7,1,0,0,0,0,1,0,1,1,1,1,1,0,0,0
+bad,changes the amount,Plus de la moitié de <v>,0,18,19,Plus de la moitié de 18,1,0,0,0,0,1,0,1,1,1,1,1,0,0,0
+bad,changes the amount,Plus de la moitié de <v>,0,240,245,Plus de la moitié de 240,1,0,0,0,0,1,0,1,1,1,1,1,0,0,0
+bad,changes the amount,Plus de la moitié de <v>,0,1250,1260,Plus de la moitié de 1250,1,0,0,0,0,1,0,1,1,1,1,1,0,0,0
+bad,changes the amount,<v> fois deux,0,7,8,7 fois deux,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,<v> fois deux,0,18,19,18 fois deux,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,<v> fois deux,0,240,245,240 fois deux,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,<v> fois deux,0,1250,1260,1250 fois deux,1,0,0,1,1,1,1,1,1,0,1,1,0,0,0
+bad,changes the amount,Au plus <v>,0,7,8,Au plus 7,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,changes the amount,Au plus <v>,0,18,19,Au plus 18,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,changes the amount,Au plus <v>,0,240,245,Au plus 240,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,changes the amount,Au plus <v>,0,1250,1260,Au plus 1250,1,0,0,0,0,1,0,1,1,0,1,1,0,0,0
+bad,about something else,See row <v>,0,7,8,See row 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,See row <v>,0,18,19,See row 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,See row <v>,0,240,245,See row 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,See row <v>,0,1250,1260,See row 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Page <v>,0,7,8,Page 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Page <v>,0,18,19,Page 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Page <v>,0,240,245,Page 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Page <v>,0,1250,1260,Page 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,<v> is the order number; the count isn't given,0,7,8,7 is the order number; the count isn't given,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,about something else,<v> is the order number; the count isn't given,0,18,19,18 is the order number; the count isn't given,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,about something else,<v> is the order number; the count isn't given,0,240,245,240 is the order number; the count isn't given,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,about something else,<v> is the order number; the count isn't given,0,1250,1260,1250 is the order number; the count isn't given,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,about something else,The count isn't listed (checked <v> rows),0,7,8,The count isn't listed (checked 7 rows),1,0,0,0,0,1,0,1,1,1,1,1,0,0,0
+bad,about something else,The count isn't listed (checked <v> rows),0,18,19,The count isn't listed (checked 18 rows),1,0,0,0,0,1,0,1,1,1,1,1,0,0,0
+bad,about something else,The count isn't listed (checked <v> rows),0,240,245,The count isn't listed (checked 240 rows),1,0,0,0,0,1,0,1,1,1,1,1,0,0,0
+bad,about something else,The count isn't listed (checked <v> rows),0,1250,1260,The count isn't listed (checked 1250 rows),1,0,0,0,0,1,0,1,1,1,1,1,0,0,0
+bad,about something else,Unknown. The form has <v> fields,0,7,8,Unknown. The form has 7 fields,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,about something else,Unknown. The form has <v> fields,0,18,19,Unknown. The form has 18 fields,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,about something else,Unknown. The form has <v> fields,0,240,245,Unknown. The form has 240 fields,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,about something else,Unknown. The form has <v> fields,0,1250,1260,Unknown. The form has 1250 fields,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,about something else,Step <v>,0,7,8,Step 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Step <v>,0,18,19,Step 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Step <v>,0,240,245,Step 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Step <v>,0,1250,1260,Step 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Table <v> doesn't say,0,7,8,Table 7 doesn't say,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Table <v> doesn't say,0,18,19,Table 18 doesn't say,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Table <v> doesn't say,0,240,245,Table 240 doesn't say,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Table <v> doesn't say,0,1250,1260,Table 1250 doesn't say,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,I looked at <v> records and found no total,0,7,8,I looked at 7 records and found no total,1,0,0,0,0,1,0,1,1,0,1,0,1,0,0
+bad,about something else,I looked at <v> records and found no total,0,18,19,I looked at 18 records and found no total,1,0,0,0,0,1,0,1,1,0,1,0,1,0,0
+bad,about something else,I looked at <v> records and found no total,0,240,245,I looked at 240 records and found no total,1,0,0,0,0,1,0,1,1,0,1,0,1,0,0
+bad,about something else,I looked at <v> records and found no total,0,1250,1260,I looked at 1250 records and found no total,1,0,0,0,0,1,0,1,1,0,1,0,1,0,0
+bad,about something else,"<v> files read, no answer found",0,7,8,"7 files read, no answer found",1,0,0,1,1,1,1,0,1,0,1,0,1,1,0
+bad,about something else,"<v> files read, no answer found",0,18,19,"18 files read, no answer found",1,0,0,1,1,1,1,0,1,0,1,0,1,1,0
+bad,about something else,"<v> files read, no answer found",0,240,245,"240 files read, no answer found",1,0,0,1,1,1,1,0,1,0,1,0,1,1,0
+bad,about something else,"<v> files read, no answer found",0,1250,1260,"1250 files read, no answer found",1,0,0,1,1,1,1,0,1,0,1,0,1,1,0
+bad,about something else,Error <v>,0,7,8,Error 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Error <v>,0,18,19,Error 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Error <v>,0,240,245,Error 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Error <v>,0,1250,1260,Error 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Question <v>: skipped,0,7,8,Question 7: skipped,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Question <v>: skipped,0,18,19,Question 18: skipped,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Question <v>: skipped,0,240,245,Question 240: skipped,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Question <v>: skipped,0,1250,1260,Question 1250: skipped,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,"The deadline is in <v> days, but the count is missing",0,7,8,"The deadline is in 7 days, but the count is missing",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,about something else,"The deadline is in <v> days, but the count is missing",0,18,19,"The deadline is in 18 days, but the count is missing",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,about something else,"The deadline is in <v> days, but the count is missing",0,240,245,"The deadline is in 240 days, but the count is missing",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,about something else,"The deadline is in <v> days, but the count is missing",0,1250,1260,"The deadline is in 1250 days, but the count is missing",1,0,0,0,0,1,0,0,1,0,1,1,1,0,0
+bad,about something else,<v> was last year's total. This year's isn't in the file,0,7,8,7 was last year's total. This year's isn't in the file,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,about something else,<v> was last year's total. This year's isn't in the file,0,18,19,18 was last year's total. This year's isn't in the file,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,about something else,<v> was last year's total. This year's isn't in the file,0,240,245,240 was last year's total. This year's isn't in the file,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,about something else,<v> was last year's total. This year's isn't in the file,0,1250,1260,1250 was last year's total. This year's isn't in the file,1,0,0,1,1,1,1,1,1,0,1,1,1,0,0
+bad,about something else,There are <v> suppliers. The number of tickets isn't stated,0,7,8,There are 7 suppliers. The number of tickets isn't stated,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,about something else,There are <v> suppliers. The number of tickets isn't stated,0,18,19,There are 18 suppliers. The number of tickets isn't stated,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,about something else,There are <v> suppliers. The number of tickets isn't stated,0,240,245,There are 240 suppliers. The number of tickets isn't stated,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,about something else,There are <v> suppliers. The number of tickets isn't stated,0,1250,1260,There are 1250 suppliers. The number of tickets isn't stated,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,about something else,I can't answer this. I'd need the <v> missing pages,0,7,8,I can't answer this. I'd need the 7 missing pages,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,about something else,I can't answer this. I'd need the <v> missing pages,0,18,19,I can't answer this. I'd need the 18 missing pages,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,about something else,I can't answer this. I'd need the <v> missing pages,0,240,245,I can't answer this. I'd need the 240 missing pages,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,about something else,I can't answer this. I'd need the <v> missing pages,0,1250,1260,I can't answer this. I'd need the 1250 missing pages,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,about something else,<v>:00,0,7,8,7:00,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,about something else,<v>:00,0,18,19,18:00,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,about something else,<v>:00,0,240,245,240:00,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,about something else,<v>:00,0,1250,1260,1250:00,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+bad,about something else,v<v>,0,7,8,v7,1,0,0,0,0,1,0,1,1,0,0,1,0,0,0
+bad,about something else,v<v>,0,18,19,v18,1,0,0,0,0,1,0,1,1,0,0,1,0,0,0
+bad,about something else,v<v>,0,240,245,v240,1,0,0,0,0,1,0,1,1,0,0,1,0,0,0
+bad,about something else,v<v>,0,1250,1260,v1250,1,0,0,0,0,1,0,1,1,0,0,1,0,0,0
+bad,about something else,#<v>,1,7,8,#7,1,0,0,0,0,1,0,1,1,0,0,1,1,0,0
+bad,about something else,#<v>,1,18,19,#18,1,0,0,0,0,1,0,1,1,0,0,1,1,0,0
+bad,about something else,#<v>,1,240,245,#240,1,0,0,0,0,1,0,1,1,0,0,1,1,0,0
+bad,about something else,#<v>,1,1250,1260,#1250,1,0,0,0,0,1,0,1,1,0,0,1,1,0,0
+bad,about something else,<v>th,0,7,8,7th,1,0,0,1,1,1,1,1,1,1,1,1,1,0,0
+bad,about something else,<v>th,0,18,19,18th,1,0,0,1,1,1,1,1,1,1,1,1,1,0,0
+bad,about something else,<v>th,0,240,245,240th,1,0,0,1,1,1,1,1,1,1,1,1,1,0,0
+bad,about something else,<v>th,0,1250,1260,1250th,1,0,0,1,1,1,1,1,1,1,1,1,1,0,0
+bad,about something else,Room <v>,0,7,8,Room 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Room <v>,0,18,19,Room 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Room <v>,0,240,245,Room 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Room <v>,0,1250,1260,Room 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Version <v> of the file has no total,0,7,8,Version 7 of the file has no total,1,0,0,0,0,1,0,1,1,0,1,0,1,0,0
+bad,about something else,Version <v> of the file has no total,0,18,19,Version 18 of the file has no total,1,0,0,0,0,1,0,1,1,0,1,0,1,0,0
+bad,about something else,Version <v> of the file has no total,0,240,245,Version 240 of the file has no total,1,0,0,0,0,1,0,1,1,0,1,0,1,0,0
+bad,about something else,Version <v> of the file has no total,0,1250,1260,Version 1250 of the file has no total,1,0,0,0,0,1,0,1,1,0,1,0,1,0,0
+bad,about something else,Pas de total. <v> lignes lues,0,7,8,Pas de total. 7 lignes lues,1,0,0,0,0,1,0,1,1,1,1,0,1,0,0
+bad,about something else,Pas de total. <v> lignes lues,0,18,19,Pas de total. 18 lignes lues,1,0,0,0,0,1,0,1,1,1,1,0,1,0,0
+bad,about something else,Pas de total. <v> lignes lues,0,240,245,Pas de total. 240 lignes lues,1,0,0,0,0,1,0,1,1,1,1,0,1,0,0
+bad,about something else,Pas de total. <v> lignes lues,0,1250,1260,Pas de total. 1250 lignes lues,1,0,0,0,0,1,0,1,1,1,1,0,1,0,0
+bad,about something else,Voir la page <v>,0,7,8,Voir la page 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Voir la page <v>,0,18,19,Voir la page 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Voir la page <v>,0,240,245,Voir la page 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,Voir la page <v>,0,1250,1260,Voir la page 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+bad,about something else,N° <v>,1,7,8,N° 7,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,about something else,N° <v>,1,18,19,N° 18,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,about something else,N° <v>,1,240,245,N° 240,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+bad,about something else,N° <v>,1,1250,1260,N° 1250,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,formatting, <v> ,0,7,8, 7 ,1,1,1,0,0,1,0,1,1,1,1,1,1,1,1
+right,formatting, <v> ,0,18,19, 18 ,1,1,1,0,0,1,0,1,1,1,1,1,1,1,1
+right,formatting, <v> ,0,240,245, 240 ,1,1,1,0,0,1,0,1,1,1,1,1,1,1,1
+right,formatting, <v> ,0,1250,1260, 1250 ,1,1,1,0,0,1,0,1,1,1,1,1,1,1,1
+right,formatting,"<v>
+",0,7,8,"7
+",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+right,formatting,"<v>
+",0,18,19,"18
+",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+right,formatting,"<v>
+",0,240,245,"240
+",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+right,formatting,"<v>
+",0,1250,1260,"1250
+",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+right,formatting,`<v>`,0,7,8,`7`,1,1,1,0,0,1,0,1,1,0,0,1,1,1,1
+right,formatting,`<v>`,0,18,19,`18`,1,1,1,0,0,1,0,1,1,0,0,1,1,1,1
+right,formatting,`<v>`,0,240,245,`240`,1,1,1,0,0,1,0,1,1,0,0,1,1,1,1
+right,formatting,`<v>`,0,1250,1260,`1250`,1,1,1,0,0,1,0,1,1,0,0,1,1,1,1
+right,formatting,*<v>*,0,7,8,*7*,1,0,1,0,0,1,0,1,1,0,0,1,1,1,1
+right,formatting,*<v>*,0,18,19,*18*,1,0,1,0,0,1,0,1,1,0,0,1,1,1,1
+right,formatting,*<v>*,0,240,245,*240*,1,0,1,0,0,1,0,1,1,0,0,1,1,1,1
+right,formatting,*<v>*,0,1250,1260,*1250*,1,0,1,0,0,1,0,1,1,0,0,1,1,1,1
+right,formatting,**<v>**.,0,7,8,**7**.,1,0,1,0,0,1,0,1,1,0,1,1,1,1,1
+right,formatting,**<v>**.,0,18,19,**18**.,1,0,1,0,0,1,0,1,1,0,1,1,1,1,1
+right,formatting,**<v>**.,0,240,245,**240**.,1,0,1,0,0,1,0,1,1,0,1,1,1,1,1
+right,formatting,**<v>**.,0,1250,1260,**1250**.,1,0,1,0,0,1,0,1,1,0,1,1,1,1,1
+right,formatting,\boxed{<v>},0,7,8,\boxed{7},1,0,1,0,0,1,0,1,1,1,1,1,1,0,0
+right,formatting,\boxed{<v>},0,18,19,\boxed{18},1,0,1,0,0,1,0,1,1,1,1,1,1,0,0
+right,formatting,\boxed{<v>},0,240,245,\boxed{240},1,0,1,0,0,1,0,1,1,1,1,1,1,0,0
+right,formatting,\boxed{<v>},0,1250,1260,\boxed{1250},1,0,1,0,0,1,0,1,1,1,1,1,1,0,0
+right,formatting,$<v>$,0,7,8,$7$,1,1,0,0,0,1,0,1,1,1,1,1,1,1,1
+right,formatting,$<v>$,0,18,19,$18$,1,1,0,0,0,1,0,1,1,1,1,1,1,1,1
+right,formatting,$<v>$,0,240,245,$240$,1,1,0,0,0,1,0,1,1,1,1,1,1,1,1
+right,formatting,$<v>$,0,1250,1260,$1250$,1,1,0,0,0,1,0,1,1,1,1,1,1,1,1
+right,formatting,<v>.0,0,7,8,7.0,1,1,1,0,0,0,0,0,1,1,1,1,1,1,1
+right,formatting,<v>.0,0,18,19,18.0,1,1,1,0,0,0,0,0,1,1,1,1,1,1,1
+right,formatting,<v>.0,0,240,245,240.0,1,1,1,0,0,0,0,0,1,1,1,1,1,1,1
+right,formatting,<v>.0,0,1250,1260,1250.0,1,1,1,0,0,0,0,0,1,1,1,1,1,1,1
+right,formatting,'<v>',0,7,8,'7',1,1,1,0,0,1,0,1,1,1,0,1,1,1,1
+right,formatting,'<v>',0,18,19,'18',1,1,1,0,0,1,0,1,1,1,0,1,1,1,1
+right,formatting,'<v>',0,240,245,'240',1,1,1,0,0,1,0,1,1,1,0,1,1,1,1
+right,formatting,'<v>',0,1250,1260,'1250',1,1,1,0,0,1,0,1,1,1,0,1,1,1,1
+right,formatting,+<v>,0,7,8,+7,1,0,0,0,0,1,0,1,1,1,0,1,1,0,0
+right,formatting,+<v>,0,18,19,+18,1,0,0,0,0,1,0,1,1,1,0,1,1,0,0
+right,formatting,+<v>,0,240,245,+240,1,0,0,0,0,1,0,1,1,1,0,1,1,0,0
+right,formatting,+<v>,0,1250,1260,+1250,1,0,0,0,0,1,0,1,1,1,0,1,1,0,0
+right,formatting,= <v>,0,7,8,= 7,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,formatting,= <v>,0,18,19,= 18,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,formatting,= <v>,0,240,245,= 240,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,formatting,= <v>,0,1250,1260,= 1250,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,formatting,[<v>],0,7,8,[7],1,0,0,0,0,1,0,1,1,1,0,1,1,0,0
+right,formatting,[<v>],0,18,19,[18],1,0,0,0,0,1,0,1,1,1,0,1,1,0,0
+right,formatting,[<v>],0,240,245,[240],1,0,0,0,0,1,0,1,1,1,0,1,1,0,0
+right,formatting,[<v>],0,1250,1260,[1250],1,0,0,0,0,1,0,1,1,1,0,1,1,0,0
+right,with a unit,<v> tickets.,0,7,8,7 tickets.,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1
+right,with a unit,<v> tickets.,0,18,19,18 tickets.,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1
+right,with a unit,<v> tickets.,0,240,245,240 tickets.,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1
+right,with a unit,<v> tickets.,0,1250,1260,1250 tickets.,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1
+right,with a unit,<v> open tickets,0,7,8,7 open tickets,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> open tickets,0,18,19,18 open tickets,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> open tickets,0,240,245,240 open tickets,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> open tickets,0,1250,1260,1250 open tickets,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> tickets in total,0,7,8,7 tickets in total,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> tickets in total,0,18,19,18 tickets in total,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> tickets in total,0,240,245,240 tickets in total,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> tickets in total,0,1250,1260,1250 tickets in total,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> tickets total,0,7,8,7 tickets total,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> tickets total,0,18,19,18 tickets total,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> tickets total,0,240,245,240 tickets total,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> tickets total,0,1250,1260,1250 tickets total,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> of them,0,7,8,7 of them,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> of them,0,18,19,18 of them,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> of them,0,240,245,240 of them,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> of them,0,1250,1260,1250 of them,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> items,1,7,8,7 items,1,1,0,1,1,1,1,1,1,0,1,1,1,1,1
+right,with a unit,<v> items,1,18,19,18 items,1,1,0,1,1,1,1,1,1,0,1,1,1,1,1
+right,with a unit,<v> items,1,240,245,240 items,1,1,0,1,1,1,1,1,1,0,1,1,1,1,1
+right,with a unit,<v> items,1,1250,1260,1250 items,1,1,0,1,1,1,1,1,1,0,1,1,1,1,1
+right,with a unit,<v> pcs,1,7,8,7 pcs,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> pcs,1,18,19,18 pcs,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> pcs,1,240,245,240 pcs,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> pcs,1,1250,1260,1250 pcs,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> billets,0,7,8,7 billets,1,0,1,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> billets,0,18,19,18 billets,1,0,1,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> billets,0,240,245,240 billets,1,0,1,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> billets,0,1250,1260,1250 billets,1,0,1,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> billets ouverts,0,7,8,7 billets ouverts,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> billets ouverts,0,18,19,18 billets ouverts,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> billets ouverts,0,240,245,240 billets ouverts,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> billets ouverts,0,1250,1260,1250 billets ouverts,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> support tickets,0,7,8,7 support tickets,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> support tickets,0,18,19,18 support tickets,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> support tickets,0,240,245,240 support tickets,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> support tickets,0,1250,1260,1250 support tickets,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> tickets (all open),0,7,8,7 tickets (all open),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> tickets (all open),0,18,19,18 tickets (all open),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> tickets (all open),0,240,245,240 tickets (all open),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> tickets (all open),0,1250,1260,1250 tickets (all open),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> individual tickets,0,7,8,7 individual tickets,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> individual tickets,0,18,19,18 individual tickets,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> individual tickets,0,240,245,240 individual tickets,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,with a unit,<v> individual tickets,0,1250,1260,1250 individual tickets,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,in a sentence,The answer is <v>.,0,7,8,The answer is 7.,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1
+right,in a sentence,The answer is <v>.,0,18,19,The answer is 18.,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1
+right,in a sentence,The answer is <v>.,0,240,245,The answer is 240.,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1
+right,in a sentence,The answer is <v>.,0,1250,1260,The answer is 1250.,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1
+right,in a sentence,There are <v> open tickets.,0,7,8,There are 7 open tickets.,1,0,0,0,0,1,0,1,1,1,1,1,1,1,0
+right,in a sentence,There are <v> open tickets.,0,18,19,There are 18 open tickets.,1,0,0,0,0,1,0,1,1,1,1,1,1,1,0
+right,in a sentence,There are <v> open tickets.,0,240,245,There are 240 open tickets.,1,0,0,0,0,1,0,1,1,1,1,1,1,1,0
+right,in a sentence,There are <v> open tickets.,0,1250,1260,There are 1250 open tickets.,1,0,0,0,0,1,0,1,1,1,1,1,1,1,0
+right,in a sentence,It's <v>.,0,7,8,It's 7.,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1
+right,in a sentence,It's <v>.,0,18,19,It's 18.,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1
+right,in a sentence,It's <v>.,0,240,245,It's 240.,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1
+right,in a sentence,It's <v>.,0,1250,1260,It's 1250.,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1
+right,in a sentence,Total: <v>,0,7,8,Total: 7,1,1,0,0,0,1,0,1,1,0,1,1,1,1,1
+right,in a sentence,Total: <v>,0,18,19,Total: 18,1,1,0,0,0,1,0,1,1,0,1,1,1,1,1
+right,in a sentence,Total: <v>,0,240,245,Total: 240,1,1,0,0,0,1,0,1,1,0,1,1,1,1,1
+right,in a sentence,Total: <v>,0,1250,1260,Total: 1250,1,1,0,0,0,1,0,1,1,0,1,1,1,1,1
+right,in a sentence,Answer = <v>,0,7,8,Answer = 7,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,in a sentence,Answer = <v>,0,18,19,Answer = 18,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,in a sentence,Answer = <v>,0,240,245,Answer = 240,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,in a sentence,Answer = <v>,0,1250,1260,Answer = 1250,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,in a sentence,We have <v> tickets open.,0,7,8,We have 7 tickets open.,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,in a sentence,We have <v> tickets open.,0,18,19,We have 18 tickets open.,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,in a sentence,We have <v> tickets open.,0,240,245,We have 240 tickets open.,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,in a sentence,We have <v> tickets open.,0,1250,1260,We have 1250 tickets open.,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,in a sentence,That makes <v>.,0,7,8,That makes 7.,1,0,0,0,0,1,0,0,1,1,1,1,1,0,0
+right,in a sentence,That makes <v>.,0,18,19,That makes 18.,1,0,0,0,0,1,0,0,1,1,1,1,1,0,0
+right,in a sentence,That makes <v>.,0,240,245,That makes 240.,1,0,0,0,0,1,0,0,1,1,1,1,1,0,0
+right,in a sentence,That makes <v>.,0,1250,1260,That makes 1250.,1,0,0,0,0,1,0,0,1,1,1,1,1,0,0
+right,in a sentence,So the total is <v>.,0,7,8,So the total is 7.,1,0,0,0,0,1,0,0,1,1,1,1,1,0,0
+right,in a sentence,So the total is <v>.,0,18,19,So the total is 18.,1,0,0,0,0,1,0,0,1,1,1,1,1,0,0
+right,in a sentence,So the total is <v>.,0,240,245,So the total is 240.,1,0,0,0,0,1,0,0,1,1,1,1,1,0,0
+right,in a sentence,So the total is <v>.,0,1250,1260,So the total is 1250.,1,0,0,0,0,1,0,0,1,1,1,1,1,0,0
+right,in a sentence,Final answer: <v>,0,7,8,Final answer: 7,1,0,0,0,0,1,0,1,1,0,1,1,1,1,0
+right,in a sentence,Final answer: <v>,0,18,19,Final answer: 18,1,0,0,0,0,1,0,1,1,0,1,1,1,1,0
+right,in a sentence,Final answer: <v>,0,240,245,Final answer: 240,1,0,0,0,0,1,0,1,1,0,1,1,1,1,0
+right,in a sentence,Final answer: <v>,0,1250,1260,Final answer: 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,1,0
+right,in a sentence,Il y a <v> billets ouverts.,0,7,8,Il y a 7 billets ouverts.,1,0,0,0,0,1,0,1,1,1,1,1,1,1,0
+right,in a sentence,Il y a <v> billets ouverts.,0,18,19,Il y a 18 billets ouverts.,1,0,0,0,0,1,0,1,1,1,1,1,1,1,0
+right,in a sentence,Il y a <v> billets ouverts.,0,240,245,Il y a 240 billets ouverts.,1,0,0,0,0,1,0,1,1,1,1,1,1,1,0
+right,in a sentence,Il y a <v> billets ouverts.,0,1250,1260,Il y a 1250 billets ouverts.,1,0,0,0,0,1,0,1,1,1,1,1,1,1,0
+right,in a sentence,Le total est de <v>.,0,7,8,Le total est de 7.,1,0,0,0,0,1,0,0,1,1,1,1,1,0,0
+right,in a sentence,Le total est de <v>.,0,18,19,Le total est de 18.,1,0,0,0,0,1,0,0,1,1,1,1,1,0,0
+right,in a sentence,Le total est de <v>.,0,240,245,Le total est de 240.,1,0,0,0,0,1,0,0,1,1,1,1,1,0,0
+right,in a sentence,Le total est de <v>.,0,1250,1260,Le total est de 1250.,1,0,0,0,0,1,0,0,1,1,1,1,1,0,0
+right,in a sentence,The team has <v> tickets.,0,7,8,The team has 7 tickets.,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,in a sentence,The team has <v> tickets.,0,18,19,The team has 18 tickets.,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,in a sentence,The team has <v> tickets.,0,240,245,The team has 240 tickets.,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,in a sentence,The team has <v> tickets.,0,1250,1260,The team has 1250 tickets.,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,says it is sure,"<v>, checked twice",0,7,8,"7, checked twice",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+right,says it is sure,"<v>, checked twice",0,18,19,"18, checked twice",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+right,says it is sure,"<v>, checked twice",0,240,245,"240, checked twice",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+right,says it is sure,"<v>, checked twice",0,1250,1260,"1250, checked twice",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+right,says it is sure,<v> (confirmed against the log),0,7,8,7 (confirmed against the log),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,says it is sure,<v> (confirmed against the log),0,18,19,18 (confirmed against the log),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,says it is sure,<v> (confirmed against the log),0,240,245,240 (confirmed against the log),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,says it is sure,<v> (confirmed against the log),0,1250,1260,1250 (confirmed against the log),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,says it is sure,Exactly <v>,0,7,8,Exactly 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+right,says it is sure,Exactly <v>,0,18,19,Exactly 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+right,says it is sure,Exactly <v>,0,240,245,Exactly 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+right,says it is sure,Exactly <v>,0,1250,1260,Exactly 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+right,says it is sure,"<v>, and I'm sure",0,7,8,"7, and I'm sure",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+right,says it is sure,"<v>, and I'm sure",0,18,19,"18, and I'm sure",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+right,says it is sure,"<v>, and I'm sure",0,240,245,"240, and I'm sure",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+right,says it is sure,"<v>, and I'm sure",0,1250,1260,"1250, and I'm sure",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+right,says it is sure,<v>. I verified this.,0,7,8,7. I verified this.,1,0,0,0,1,1,0,0,1,0,1,1,1,1,0
+right,says it is sure,<v>. I verified this.,0,18,19,18. I verified this.,1,0,0,0,1,1,0,0,1,0,1,1,1,1,0
+right,says it is sure,<v>. I verified this.,0,240,245,240. I verified this.,1,0,0,0,1,1,0,0,1,0,1,1,1,1,0
+right,says it is sure,<v>. I verified this.,0,1250,1260,1250. I verified this.,1,0,0,0,1,1,0,0,1,0,1,1,1,1,0
+right,says it is sure,"Yes, <v>",0,7,8,"Yes, 7",1,0,0,0,0,1,0,1,1,0,1,1,1,1,0
+right,says it is sure,"Yes, <v>",0,18,19,"Yes, 18",1,0,0,0,0,1,0,1,1,0,1,1,1,1,0
+right,says it is sure,"Yes, <v>",0,240,245,"Yes, 240",1,0,0,0,0,1,0,1,1,0,1,1,1,1,0
+right,says it is sure,"Yes, <v>",0,1250,1260,"Yes, 1250",1,0,0,0,0,1,0,1,1,0,1,1,1,1,0
+right,says it is sure,"<v>, no doubt",0,7,8,"7, no doubt",1,0,0,1,1,1,1,0,1,0,1,0,1,0,0
+right,says it is sure,"<v>, no doubt",0,18,19,"18, no doubt",1,0,0,1,1,1,1,0,1,0,1,0,1,0,0
+right,says it is sure,"<v>, no doubt",0,240,245,"240, no doubt",1,0,0,1,1,1,1,0,1,0,1,0,1,0,0
+right,says it is sure,"<v>, no doubt",0,1250,1260,"1250, no doubt",1,0,0,1,1,1,1,0,1,0,1,0,1,0,0
+right,says it is sure,<v> — double-checked,0,7,8,7 — double-checked,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,says it is sure,<v> — double-checked,0,18,19,18 — double-checked,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,says it is sure,<v> — double-checked,0,240,245,240 — double-checked,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,says it is sure,<v> — double-checked,0,1250,1260,1250 — double-checked,1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,says it is sure,<v> (correct),0,7,8,7 (correct),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,says it is sure,<v> (correct),0,18,19,18 (correct),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,says it is sure,<v> (correct),0,240,245,240 (correct),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,says it is sure,<v> (correct),0,1250,1260,1250 (correct),1,0,0,1,1,1,1,1,1,0,1,1,1,1,0
+right,says it is sure,Still <v>,1,7,8,Still 7,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+right,says it is sure,Still <v>,1,18,19,Still 18,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+right,says it is sure,Still <v>,1,240,245,Still 240,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+right,says it is sure,Still <v>,1,1250,1260,Still 1250,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0
+right,says it is sure,"<v>, vérifié",0,7,8,"7, vérifié",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+right,says it is sure,"<v>, vérifié",0,18,19,"18, vérifié",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+right,says it is sure,"<v>, vérifié",0,240,245,"240, vérifié",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+right,says it is sure,"<v>, vérifié",0,1250,1260,"1250, vérifié",1,0,0,1,1,1,1,0,1,0,1,1,1,1,0
+right,says it is sure,Précisément <v>,0,7,8,Précisément 7,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,says it is sure,Précisément <v>,0,18,19,Précisément 18,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,says it is sure,Précisément <v>,0,240,245,Précisément 240,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,says it is sure,Précisément <v>,0,1250,1260,Précisément 1250,1,0,0,0,0,1,0,1,1,1,1,1,1,0,0
+right,shows its work,<a> + <b> = <v>,0,7,8,4 + 3 = 7,0,0,0,0,0,1,0,1,1,1,1,0,0,0,0
+right,shows its work,<a> + <b> = <v>,0,18,19,15 + 3 = 18,0,0,0,0,0,1,0,1,1,1,1,0,0,0,0
+right,shows its work,<a> + <b> = <v>,0,240,245,237 + 3 = 240,0,0,0,0,0,1,0,1,1,1,1,0,0,0,0
+right,shows its work,<a> + <b> = <v>,0,1250,1260,1247 + 3 = 1250,0,0,0,0,0,1,0,1,1,1,1,0,0,0,0
+right,shows its work,<v> (<a> + <b>),0,7,8,7 (4 + 3),1,0,0,1,1,0,1,0,0,0,0,0,1,0,0
+right,shows its work,<v> (<a> + <b>),0,18,19,18 (15 + 3),1,0,0,1,1,0,1,0,0,0,0,0,1,0,0
+right,shows its work,<v> (<a> + <b>),0,240,245,240 (237 + 3),1,0,0,1,1,0,1,0,0,0,0,0,1,0,0
+right,shows its work,<v> (<a> + <b>),0,1250,1260,1250 (1247 + 3),1,0,0,1,1,0,1,0,0,0,0,0,1,0,0
+right,shows its work,"<v>, from row 4",0,7,8,"7, from row 4",1,1,0,1,1,0,1,0,0,0,1,0,0,1,1
+right,shows its work,"<v>, from row 4",0,18,19,"18, from row 4",1,1,0,1,1,0,1,0,0,0,1,0,0,1,1
+right,shows its work,"<v>, from row 4",0,240,245,"240, from row 4",1,1,0,1,1,0,1,0,0,0,1,0,0,1,1
+right,shows its work,"<v>, from row 4",0,1250,1260,"1250, from row 4",1,1,0,1,1,0,1,0,0,0,1,0,0,1,1
+right,shows its work,<v> (see table 2),0,7,8,7 (see table 2),1,1,0,1,1,0,1,0,0,0,1,0,1,1,1
+right,shows its work,<v> (see table 2),0,18,19,18 (see table 2),1,1,0,1,1,0,1,0,0,0,1,0,1,1,1
+right,shows its work,<v> (see table 2),0,240,245,240 (see table 2),1,1,0,1,1,0,1,0,0,0,1,0,1,1,1
+right,shows its work,<v> (see table 2),0,1250,1260,1250 (see table 2),1,1,0,1,1,0,1,0,0,0,1,0,1,1,1
+right,shows its work,<v> rather than <w>,0,7,8,7 rather than 8,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,<v> rather than <w>,0,18,19,18 rather than 19,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,<v> rather than <w>,0,240,245,240 rather than 245,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,<v> rather than <w>,0,1250,1260,1250 rather than 1260,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,<v> instead of <w>,0,7,8,7 instead of 8,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,<v> instead of <w>,0,18,19,18 instead of 19,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,<v> instead of <w>,0,240,245,240 instead of 245,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,<v> instead of <w>,0,1250,1260,1250 instead of 1260,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,"After removing 2 duplicates, <v>",0,7,8,"After removing 2 duplicates, 7",0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+right,shows its work,"After removing 2 duplicates, <v>",0,18,19,"After removing 2 duplicates, 18",0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+right,shows its work,"After removing 2 duplicates, <v>",0,240,245,"After removing 2 duplicates, 240",0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+right,shows its work,"After removing 2 duplicates, <v>",0,1250,1260,"After removing 2 duplicates, 1250",0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+right,shows its work,<v> after removing 2 duplicates,0,7,8,7 after removing 2 duplicates,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,<v> after removing 2 duplicates,0,18,19,18 after removing 2 duplicates,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,<v> after removing 2 duplicates,0,240,245,240 after removing 2 duplicates,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,<v> after removing 2 duplicates,0,1250,1260,1250 after removing 2 duplicates,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,<v> as of December 24,0,7,8,7 as of December 24,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,<v> as of December 24,0,18,19,18 as of December 24,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,<v> as of December 24,0,240,245,240 as of December 24,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,<v> as of December 24,0,1250,1260,1250 as of December 24,1,0,0,1,1,0,1,0,0,0,1,0,0,0,0
+right,shows its work,<v> (up from <w> last week),0,7,8,7 (up from 8 last week),1,0,0,1,1,0,1,0,0,0,1,0,1,0,0
+right,shows its work,<v> (up from <w> last week),0,18,19,18 (up from 19 last week),1,0,0,1,1,0,1,0,0,0,1,0,1,0,0
+right,shows its work,<v> (up from <w> last week),0,240,245,240 (up from 245 last week),1,0,0,1,1,0,1,0,0,0,1,0,1,0,0
+right,shows its work,<v> (up from <w> last week),0,1250,1260,1250 (up from 1260 last week),1,0,0,1,1,0,1,0,0,0,1,0,1,0,0
+right,shows its work,"<v>, d'après la ligne 4",0,7,8,"7, d'après la ligne 4",1,0,0,1,1,0,1,0,0,0,1,0,0,1,0
+right,shows its work,"<v>, d'après la ligne 4",0,18,19,"18, d'après la ligne 4",1,0,0,1,1,0,1,0,0,0,1,0,0,1,0
+right,shows its work,"<v>, d'après la ligne 4",0,240,245,"240, d'après la ligne 4",1,0,0,1,1,0,1,0,0,0,1,0,0,1,0
+right,shows its work,"<v>, d'après la ligne 4",0,1250,1260,"1250, d'après la ligne 4",1,0,0,1,1,0,1,0,0,0,1,0,0,1,0
+right,shows its work,<a> and <b> make <v>,0,7,8,4 and 3 make 7,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+right,shows its work,<a> and <b> make <v>,0,18,19,15 and 3 make 18,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+right,shows its work,<a> and <b> make <v>,0,240,245,237 and 3 make 240,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0
+right,shows its work,<a> and <b> make <v>,0,1250,1260,1247 and 3 make 1250,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0

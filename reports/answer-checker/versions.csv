@@ -1,0 +1,7 @@
+version,finished_toronto_time,lines_of_code,batch 1 size,batch 1 accepted,batch 2 size,batch 2 accepted,batch 3 size,batch 3 accepted,batch 4 size,batch 4 accepted,batch 5 size,batch 5 accepted
+original,,,312,180,360,283,626,399,657,644,177,177
+1,2026-12-24 21:03,42,312,0,360,237,626,193,657,562,177,53
+2,2026-12-24 21:42,89,312,0,360,0,626,380,657,575,177,84
+3,2026-12-24 22:33,184,312,0,360,0,626,0,657,563,177,82
+4,2026-12-24 22:54,238,312,0,360,0,626,0,657,0,177,121
+5,2026-12-24 23:15,262,312,0,360,0,626,0,657,0,177,0
