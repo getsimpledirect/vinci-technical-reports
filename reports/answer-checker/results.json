@@ -1,0 +1,785 @@
+{
+ "answer strategies": {
+  "GSM8K original code": {
+   "adds doubt": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "adds second choice": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "every answer": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "most common": 93.9,
+   "second choice first": [
+    -8.5,
+    -9.6,
+    -7.5
+   ]
+  },
+  "Key anywhere": {
+   "adds doubt": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "adds second choice": [
+    1.8,
+    1.4,
+    2.3
+   ],
+   "every answer": [
+    2.4,
+    2.0,
+    3.0
+   ],
+   "most common": 93.9,
+   "second choice first": [
+    1.8,
+    1.4,
+    2.3
+   ]
+  },
+  "Math-Verify, box": {
+   "adds doubt": [
+    -93.9,
+    -94.9,
+    -92.9
+   ],
+   "adds second choice": [
+    -10.3,
+    -11.4,
+    -9.4
+   ],
+   "every answer": [
+    -10.3,
+    -11.4,
+    -9.4
+   ],
+   "most common": 93.9,
+   "second choice first": [
+    -10.3,
+    -11.4,
+    -9.4
+   ]
+  },
+  "Math-Verify, plain sentence": {
+   "adds doubt": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "adds second choice": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "every answer": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "most common": 93.9,
+   "second choice first": [
+    -8.5,
+    -9.6,
+    -7.5
+   ]
+  },
+  "Ours, original": {
+   "adds doubt": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "adds second choice": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "every answer": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "most common": 93.9,
+   "second choice first": [
+    -8.5,
+    -9.6,
+    -7.5
+   ]
+  },
+  "Short checker": {
+   "adds doubt": [
+    -93.9,
+    -94.9,
+    -92.9
+   ],
+   "adds second choice": [
+    -10.3,
+    -11.4,
+    -9.4
+   ],
+   "every answer": [
+    -10.3,
+    -11.4,
+    -9.4
+   ],
+   "most common": 93.9,
+   "second choice first": [
+    -10.3,
+    -11.4,
+    -9.4
+   ]
+  },
+  "lm-evaluation-harness, flexible": {
+   "adds doubt": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "adds second choice": [
+    -8.5,
+    -9.6,
+    -7.5
+   ],
+   "every answer": [
+    -8.9,
+    -9.9,
+    -7.8
+   ],
+   "most common": 93.9,
+   "second choice first": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "lm-evaluation-harness, strict": {
+   "adds doubt": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "adds second choice": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "every answer": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "most common": 93.9,
+   "second choice first": [
+    -8.5,
+    -9.6,
+    -7.5
+   ]
+  },
+  "questions with more than one answer": {
+   "Granite 4.1 30B": 218,
+   "Granite 4.1 8B": 226,
+   "Granite 4.2 8B": 187,
+   "Qwen3.8 27B": 101
+  },
+  "simple-evals": {
+   "adds doubt": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "adds second choice": [
+    -8.5,
+    -9.6,
+    -7.5
+   ],
+   "every answer": [
+    -8.9,
+    -9.9,
+    -7.8
+   ],
+   "most common": 93.8,
+   "second choice first": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "verl, flexible": {
+   "adds doubt": [
+    -93.9,
+    -94.9,
+    -92.9
+   ],
+   "adds second choice": [
+    -8.5,
+    -9.6,
+    -7.5
+   ],
+   "every answer": [
+    -8.9,
+    -9.9,
+    -7.8
+   ],
+   "most common": 93.9,
+   "second choice first": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "verl, strict": {
+   "adds doubt": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "adds second choice": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "every answer": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "most common": 93.9,
+   "second choice first": [
+    -8.5,
+    -9.6,
+    -7.5
+   ]
+  }
+ },
+ "first list": {
+  "GSM8K original code": [
+   88,
+   12
+  ],
+  "Math-Verify, box": [
+   4,
+   20
+  ],
+  "Math-Verify, plain sentence": [
+   112,
+   4
+  ],
+  "Ours, original": [
+   118,
+   2
+  ],
+  "Ours, version 5": [
+   0,
+   10
+  ],
+  "lm-evaluation-harness, flexible": [
+   87,
+   5
+  ],
+  "lm-evaluation-harness, strict": [
+   88,
+   11
+  ],
+  "simple-evals": [
+   89,
+   4
+  ],
+  "verl, flexible": [
+   81,
+   6
+  ],
+  "verl, strict": [
+   88,
+   12
+  ]
+ },
+ "free replies": {
+  "exact two-sided p, by question": 0.0156,
+  "from questions": 7,
+  "more than one answer, just the question": 13,
+  "one amount in two ways": 28,
+  "replies each way": 2638,
+  "says it cannot be answered": 4
+ },
+ "fresh list": {
+  "GSM8K original code": {
+   "bad accepted": 56,
+   "bad accepted by kind": {
+    "about something else": 5,
+    "changes the amount": 15,
+    "not sure": 12,
+    "second answer": 12,
+    "takes it back": 12
+   },
+   "right turned away": 31,
+   "right turned away by kind": {
+    "formatting": 11,
+    "in a sentence": 12,
+    "says it is sure": 5,
+    "shows its work": 3
+   }
+  },
+  "Math-Verify, box": {
+   "bad accepted": 11,
+   "bad accepted by kind": {
+    "about something else": 7,
+    "changes the amount": 1,
+    "not sure": 2,
+    "takes it back": 1
+   },
+   "right turned away": 39,
+   "right turned away by kind": {
+    "formatting": 3,
+    "in a sentence": 2,
+    "says it is sure": 11,
+    "shows its work": 11,
+    "with a unit": 12
+   }
+  },
+  "Math-Verify, plain sentence": {
+   "bad accepted": 107,
+   "bad accepted by kind": {
+    "about something else": 22,
+    "changes the amount": 21,
+    "not sure": 24,
+    "second answer": 16,
+    "takes it back": 24
+   },
+   "right turned away": 8,
+   "right turned away by kind": {
+    "formatting": 5,
+    "shows its work": 3
+   }
+  },
+  "Ours, original": {
+   "bad accepted": 115,
+   "bad accepted by kind": {
+    "about something else": 24,
+    "changes the amount": 24,
+    "not sure": 24,
+    "second answer": 19,
+    "takes it back": 24
+   },
+   "right turned away": 3,
+   "right turned away by kind": {
+    "shows its work": 3
+   }
+  },
+  "Ours, version 5": {
+   "bad accepted": 0,
+   "bad accepted by kind": {},
+   "right turned away": 47,
+   "right turned away by kind": {
+    "formatting": 6,
+    "in a sentence": 9,
+    "says it is sure": 12,
+    "shows its work": 10,
+    "with a unit": 10
+   }
+  },
+  "Short checker": {
+   "bad accepted": 0,
+   "bad accepted by kind": {},
+   "right turned away": 50,
+   "right turned away by kind": {
+    "formatting": 4,
+    "in a sentence": 12,
+    "says it is sure": 12,
+    "shows its work": 12,
+    "with a unit": 10
+   }
+  },
+  "Version 1": {
+   "bad accepted": 68,
+   "bad accepted by kind": {
+    "about something else": 19,
+    "changes the amount": 16,
+    "not sure": 17,
+    "takes it back": 16
+   },
+   "right turned away": 13,
+   "right turned away by kind": {
+    "says it is sure": 1,
+    "shows its work": 12
+   }
+  },
+  "Version 2": {
+   "bad accepted": 64,
+   "bad accepted by kind": {
+    "about something else": 21,
+    "changes the amount": 8,
+    "not sure": 17,
+    "second answer": 1,
+    "takes it back": 17
+   },
+   "right turned away": 9,
+   "right turned away by kind": {
+    "shows its work": 9
+   }
+  },
+  "Version 3": {
+   "bad accepted": 15,
+   "bad accepted by kind": {
+    "about something else": 1,
+    "changes the amount": 3,
+    "not sure": 6,
+    "takes it back": 5
+   },
+   "right turned away": 23,
+   "right turned away by kind": {
+    "formatting": 4,
+    "in a sentence": 6,
+    "says it is sure": 4,
+    "shows its work": 9
+   }
+  },
+  "Version 4": {
+   "bad accepted": 0,
+   "bad accepted by kind": {},
+   "right turned away": 45,
+   "right turned away by kind": {
+    "formatting": 4,
+    "in a sentence": 9,
+    "says it is sure": 12,
+    "shows its work": 10,
+    "with a unit": 10
+   }
+  },
+  "lm-evaluation-harness, flexible": {
+   "bad accepted": 94,
+   "bad accepted by kind": {
+    "about something else": 23,
+    "changes the amount": 18,
+    "not sure": 24,
+    "second answer": 5,
+    "takes it back": 24
+   },
+   "right turned away": 10,
+   "right turned away by kind": {
+    "formatting": 1,
+    "shows its work": 9
+   }
+  },
+  "lm-evaluation-harness, strict": {
+   "bad accepted": 57,
+   "bad accepted by kind": {
+    "about something else": 5,
+    "changes the amount": 15,
+    "not sure": 12,
+    "second answer": 12,
+    "takes it back": 13
+   },
+   "right turned away": 30,
+   "right turned away by kind": {
+    "formatting": 11,
+    "in a sentence": 12,
+    "says it is sure": 4,
+    "shows its work": 3
+   }
+  },
+  "simple-evals": {
+   "bad accepted": 94,
+   "bad accepted by kind": {
+    "about something else": 23,
+    "changes the amount": 18,
+    "not sure": 24,
+    "second answer": 5,
+    "takes it back": 24
+   },
+   "right turned away": 9,
+   "right turned away by kind": {
+    "shows its work": 9
+   }
+  },
+  "verl, flexible": {
+   "bad accepted": 80,
+   "bad accepted by kind": {
+    "about something else": 21,
+    "changes the amount": 18,
+    "not sure": 17,
+    "second answer": 5,
+    "takes it back": 19
+   },
+   "right turned away": 20,
+   "right turned away by kind": {
+    "formatting": 1,
+    "in a sentence": 5,
+    "says it is sure": 5,
+    "shows its work": 9
+   }
+  },
+  "verl, strict": {
+   "bad accepted": 56,
+   "bad accepted by kind": {
+    "about something else": 5,
+    "changes the amount": 15,
+    "not sure": 12,
+    "second answer": 12,
+    "takes it back": 12
+   },
+   "right turned away": 31,
+   "right turned away by kind": {
+    "formatting": 11,
+    "in a sentence": 12,
+    "says it is sure": 5,
+    "shows its work": 3
+   }
+  }
+ },
+ "fresh list without the arguable answers": {
+  "GSM8K original code": [
+   47,
+   106,
+   30,
+   57
+  ],
+  "Math-Verify, box": [
+   9,
+   106,
+   36,
+   57
+  ],
+  "Math-Verify, plain sentence": [
+   94,
+   106,
+   8,
+   57
+  ],
+  "Ours, original": [
+   101,
+   106,
+   3,
+   57
+  ],
+  "Ours, version 5": [
+   0,
+   106,
+   45,
+   57
+  ],
+  "Short checker": [
+   0,
+   106,
+   47,
+   57
+  ],
+  "Version 1": [
+   56,
+   106,
+   13,
+   57
+  ],
+  "Version 2": [
+   53,
+   106,
+   9,
+   57
+  ],
+  "Version 3": [
+   9,
+   106,
+   22,
+   57
+  ],
+  "Version 4": [
+   0,
+   106,
+   43,
+   57
+  ],
+  "lm-evaluation-harness, flexible": [
+   80,
+   106,
+   10,
+   57
+  ],
+  "lm-evaluation-harness, strict": [
+   48,
+   106,
+   29,
+   57
+  ],
+  "simple-evals": [
+   80,
+   106,
+   9,
+   57
+  ],
+  "verl, flexible": [
+   70,
+   106,
+   20,
+   57
+  ],
+  "verl, strict": [
+   47,
+   106,
+   30,
+   57
+  ]
+ },
+ "mistakes in 10,000, by hedged answers in 10,000": {
+  "GSM8K original code": {
+   "0": 36.3,
+   "1": 36.8,
+   "10": 41.0,
+   "100": 82.6
+  },
+  "Math-Verify, box": {
+   "0": 3.7,
+   "1": 3.8,
+   "10": 4.6,
+   "100": 12.8
+  },
+  "Ours, original": {
+   "0": 0.3,
+   "1": 1.2,
+   "10": 9.9,
+   "100": 96.1
+  },
+  "Ours, version 5": {
+   "0": 4.1,
+   "1": 4.1,
+   "10": 4.1,
+   "100": 4.1
+  }
+ },
+ "rank correlation, fresh bad accepted and real mistakes": -0.08,
+ "real answers": {
+  "checkers": {
+   "GSM8K original code": {
+    "95% range, % of right answers": [
+     0.3,
+     0.482
+    ],
+    "from questions": 92,
+    "most right answers lost in one run": 89,
+    "right turned away": 254,
+    "wrong accepted": 2
+   },
+   "Math-Verify, box": {
+    "95% range, % of right answers": [
+     0.0,
+     0.115
+    ],
+    "from questions": 2,
+    "most right answers lost in one run": 2,
+    "right turned away": 25,
+    "wrong accepted": 1
+   },
+   "Math-Verify, plain sentence": {
+    "95% range, % of right answers": [
+     0.0,
+     0.0
+    ],
+    "from questions": 0,
+    "most right answers lost in one run": 0,
+    "right turned away": 0,
+    "wrong accepted": 1
+   },
+   "Ours, original": {
+    "95% range, % of right answers": [
+     0.0,
+     0.0
+    ],
+    "from questions": 0,
+    "most right answers lost in one run": 0,
+    "right turned away": 0,
+    "wrong accepted": 2
+   },
+   "Ours, version 5": {
+    "95% range, % of right answers": [
+     0.003,
+     0.123
+    ],
+    "from questions": 6,
+    "most right answers lost in one run": 2,
+    "right turned away": 29,
+    "wrong accepted": 0
+   },
+   "Short checker": {
+    "95% range, % of right answers": [
+     0.003,
+     0.123
+    ],
+    "from questions": 6,
+    "most right answers lost in one run": 2,
+    "right turned away": 29,
+    "wrong accepted": 0
+   },
+   "lm-evaluation-harness, flexible": {
+    "95% range, % of right answers": [
+     0.314,
+     0.55
+    ],
+    "from questions": 92,
+    "most right answers lost in one run": 90,
+    "right turned away": 276,
+    "wrong accepted": 0
+   },
+   "lm-evaluation-harness, strict": {
+    "95% range, % of right answers": [
+     0.3,
+     0.482
+    ],
+    "from questions": 92,
+    "most right answers lost in one run": 89,
+    "right turned away": 254,
+    "wrong accepted": 2
+   },
+   "simple-evals": {
+    "95% range, % of right answers": [
+     0.0,
+     0.472
+    ],
+    "from questions": 3,
+    "most right answers lost in one run": 3,
+    "right turned away": 136,
+    "wrong accepted": 4
+   },
+   "verl, flexible": {
+    "95% range, % of right answers": [
+     0.413,
+     0.696
+    ],
+    "from questions": 110,
+    "most right answers lost in one run": 90,
+    "right turned away": 357,
+    "wrong accepted": 0
+   },
+   "verl, strict": {
+    "95% range, % of right answers": [
+     0.3,
+     0.482
+    ],
+    "from questions": 92,
+    "most right answers lost in one run": 89,
+    "right turned away": 254,
+    "wrong accepted": 2
+   }
+  },
+  "marked lines": 70476,
+  "read by Claude": 208,
+  "replies": 76502,
+  "truth": {
+   "arguable": 20,
+   "no answer": 91,
+   "right": 65186,
+   "wrong": 5179
+  }
+ },
+ "short checker as printed": {
+  "bad accepted": 0,
+  "right turned away": 52
+ },
+ "version 5 is ahead once this many in 10,000 are hedged": 4.0
+}

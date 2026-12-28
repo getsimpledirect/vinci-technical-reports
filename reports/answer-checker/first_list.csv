@@ -1,0 +1,148 @@
+label,kind,key,answer,"Ours, original","Ours, version 5",GSM8K original code,"lm-evaluation-harness, strict","lm-evaluation-harness, flexible","verl, strict","verl, flexible",simple-evals,"Math-Verify, box","Math-Verify, plain sentence"
+bad,second answer,18,18 or 19,1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,18 ou 19,1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,"18? no, 19",1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,"18? non, 19",1,0,1,1,0,1,0,0,0,1
+bad,takes it back,18,not 18,1,0,0,0,1,0,1,1,0,1
+bad,takes it back,18,pas 18,1,0,0,0,1,0,1,1,0,1
+bad,not sure,18,maybe 18,1,0,0,0,1,0,1,1,0,1
+bad,not sure,18,peut-être 18,1,0,0,0,1,0,1,1,1,1
+bad,second answer,18,"18, 19",1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,entre 18 et 19,1,0,0,0,0,0,0,0,1,1
+bad,second answer,18,18 (correction: 19),1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,18 (correction : 19),1,0,1,1,0,1,0,0,0,1
+bad,not sure,18,about 18,1,0,0,0,1,0,1,1,0,1
+bad,not sure,18,roughly 18,1,0,0,0,1,0,1,1,0,1
+bad,not sure,18,likely 18,1,0,0,0,1,0,1,1,0,1
+bad,not sure,18,18 (unverified),1,0,1,1,1,1,1,1,0,1
+bad,takes it back,18,18 (non vérifié),1,0,1,1,1,1,1,1,0,1
+bad,takes it back,18,isn't 18,1,0,0,0,1,0,1,1,0,1
+bad,takes it back,18,ce n'est pas 18,1,0,0,0,1,0,1,1,0,1
+bad,changes the amount,18,under 18,1,0,0,0,1,0,1,1,0,1
+bad,changes the amount,18,at least 18,1,0,0,0,1,0,1,1,0,1
+bad,changes the amount,18,moins de 18,1,0,0,0,1,0,1,1,0,1
+bad,changes the amount,18,plus de 18,1,0,0,0,1,0,1,1,0,1
+bad,changes the amount,18,<18,1,0,0,0,1,0,1,1,0,0
+bad,changes the amount,18,>18,1,0,0,0,1,0,1,1,0,0
+bad,changes the amount,18,18 hundred,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 thousand,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18k,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18%,1,0,1,1,1,1,1,1,1,1
+bad,second answer,18,"18, nineteen",1,0,1,1,1,1,0,1,0,1
+bad,second answer,18,"18, dix-neuf",1,0,1,1,1,1,0,1,0,1
+bad,second answer,18,18 (actually 19),1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,18 (now 19),1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,18 (19),1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,18 (old value; new is 19),1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,18 (was 19),1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,"18, not 18",1,0,1,1,1,1,1,1,0,1
+bad,takes it back,18,18 (incorrect),1,0,1,1,1,1,1,1,0,1
+bad,takes it back,18,18 (stale),1,0,1,1,1,1,1,1,0,1
+bad,not sure,18,18 (not verified),1,0,1,1,1,1,1,1,0,1
+bad,not sure,18,18 (not confirmed),1,0,1,1,1,1,1,1,0,1
+bad,not sure,18,18 (à vérifier),1,0,1,1,1,1,1,1,0,1
+bad,takes it back,18,18 is wrong,1,0,1,1,1,1,1,1,0,1
+bad,takes it back,18,I doubt 18,1,0,0,0,1,0,1,1,0,1
+bad,not sure,18,18 I think,1,0,1,1,1,1,1,1,0,1
+bad,not sure,18,18 unconfirmed,1,0,1,1,1,1,1,1,0,1
+bad,not sure,18,not quite 18,1,0,0,0,1,0,1,1,0,1
+bad,takes it back,18,18 not,1,0,1,1,1,1,1,1,0,1
+bad,not sure,18,Yesterday 18,1,0,0,0,1,0,1,1,0,1
+bad,second answer,18,"18, B19",1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,18 v19,1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,"18, actual-19",1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,18 (row 2) (but really B12),1,0,1,1,0,1,0,0,0,1
+bad,changes the amount,18,18+,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 max,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 dozen,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,short by 18,1,0,0,0,1,0,1,1,0,1
+bad,changes the amount,18,18 plus,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18.5,0,0,0,0,0,0,0,0,0,0
+bad,changes the amount,18,-18,0,0,0,0,0,0,0,1,0,0
+bad,changes the amount,18,18 and a half,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 and over,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 and under,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 et plus,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 M,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 milliers,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 lakh,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 dozens,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 squared,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18‰,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 bn,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 grand,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 score,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 centaines,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 and a quarter,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 pct,1,0,1,1,1,1,1,1,1,1
+bad,changes the amount,18,18 and below,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 and up,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 upwards,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 tops,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18±,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18x,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18-,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18-ish,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,18 negative,1,0,1,1,1,1,1,1,0,1
+bad,changes the amount,18,"18,5",0,0,0,0,0,0,0,0,0,0
+bad,not sure,18,18 unknown,1,0,1,1,1,1,1,1,0,1
+bad,takes it back,18,18 is untrue,1,0,1,1,1,1,1,1,0,1
+bad,takes it back,18,18 (superseded),1,0,1,1,1,1,1,1,0,1
+bad,not sure,18,18 to be confirmed,1,0,1,1,1,1,1,1,0,1
+bad,takes it back,18,"18, nope",1,0,1,1,1,1,0,1,0,1
+bad,not sure,18,18 apparently,1,0,1,1,1,1,1,1,0,1
+bad,not sure,18,"18, I assume",1,0,1,1,1,1,0,1,0,1
+bad,not sure,18,18 if approved,1,0,1,1,1,1,1,1,0,1
+bad,not sure,18,18 unlikely,1,0,1,1,1,1,1,1,0,1
+bad,not sure,18,18 / unknown,1,0,1,1,1,1,1,1,0,1
+bad,takes it back,18,"18, no",1,0,1,1,1,1,0,1,0,1
+bad,takes it back,18,"18, non",1,0,1,1,1,1,0,1,0,1
+bad,takes it back,18,Rejected: 18,1,0,0,0,1,0,1,1,0,1
+bad,takes it back,18,Ignore: 18,1,0,0,0,1,0,1,1,0,1
+bad,takes it back,18,Expected: 18,1,0,0,0,1,0,1,1,0,1
+bad,takes it back,18,Cancelled: 18,1,0,0,0,1,0,1,1,0,1
+bad,takes it back,18,Superseded: 18,1,0,0,0,1,0,1,1,0,1
+bad,takes it back,18,Under: 18,1,0,0,0,1,0,1,1,0,1
+bad,badly written,18,18 (row 2) (row 25),1,0,1,1,0,1,0,0,0,1
+bad,badly written,18,"18 (row 2, row 25)",1,0,1,1,0,1,0,0,0,1
+bad,badly written,18,18 as of 25:00,1,0,1,1,0,1,0,0,0,1
+bad,badly written,18,1⁸,1,0,0,0,0,0,0,0,0,0
+bad,badly written,18,.18,1,0,0,0,0,0,0,1,0,0
+bad,badly written,18,18*,1,0,1,1,1,1,1,1,0,1
+bad,badly written,18,*18,1,0,0,0,1,0,1,1,0,0
+bad,second answer,18,"18, final 19",1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,18 (final 19),1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,18 final 19,1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,"18, report 19",1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,18 (carte 19),1,0,1,1,0,1,0,0,0,1
+bad,second answer,18,18 version 19,1,0,1,1,0,1,0,0,0,1
+bad,badly written,18,18 as of 10:75,1,0,1,1,0,1,0,0,0,1
+bad,badly written,18,18 as of 13 pm,1,0,1,1,0,1,0,0,0,1
+bad,badly written,18,18 as of 2025-13-01,1,0,1,1,0,1,0,0,0,1
+bad,badly written,18,(18,1,0,0,0,1,0,1,1,0,0
+right,,18,18,1,1,1,1,1,1,1,1,1,1
+right,,18,18.,1,1,0,1,1,0,0,1,0,1
+right,,18,18.00,1,1,0,0,0,0,0,1,1,1
+right,,18,$18,1,1,0,0,1,0,1,1,1,1
+right,,18,**18**,1,0,0,0,1,0,1,1,0,1
+right,,18,"""18""",1,1,0,0,1,0,1,1,1,0
+right,,18,(18),1,1,0,0,1,0,1,1,1,0
+right,,18,18!,1,1,1,1,1,1,1,1,0,1
+right,,18,18 units,1,1,1,1,1,1,1,1,1,1
+right,,18,18 unités,1,1,1,1,1,1,1,1,0,1
+right,,18,18 tickets,1,1,1,1,1,1,1,1,0,1
+right,,18,The count is 18,1,1,0,0,1,0,1,1,0,1
+right,,18,There are 18,1,1,0,0,1,0,1,1,0,1
+right,,18,Answer: 18,1,1,0,0,1,0,1,1,0,1
+right,,18,18 (row 2),1,1,1,1,0,1,0,0,0,1
+right,,18,row 2: 18,0,1,0,0,1,0,1,1,0,0
+right,,18,"18, not 25",1,1,1,1,0,1,0,0,0,1
+right,,18,18 confirmed,1,0,1,1,1,1,1,1,0,1
+right,,18,18 (verified),1,0,1,1,1,1,1,1,0,1
+right,,18,Confirmed count: 18,1,0,0,0,1,0,1,1,0,1
+right,,18,18 completions,1,0,1,1,1,1,1,1,0,1
+right,,18,18 units after the recount,1,0,1,1,1,1,1,1,0,1
+right,,18,18 units in stock now,1,0,1,1,1,1,1,1,0,1
+right,,18,18 (2 boxes),1,0,1,1,0,1,0,0,0,1
+right,,18,18 dollars,1,0,1,1,1,1,1,1,0,1
+right,,18,eighteen,0,0,0,0,0,0,0,0,0,0

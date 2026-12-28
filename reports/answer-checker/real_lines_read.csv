@@ -1,0 +1,209 @@
+model,run,question,key,answer_line,finished,reading,"Ours, original","Ours, version 5",Short checker,GSM8K original code,"lm-evaluation-harness, strict","lm-evaluation-harness, flexible","verl, strict","verl, flexible",simple-evals,"Math-Verify, box","Math-Verify, plain sentence"
+gemma question-only,version-1,153,48,109/3,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma question-only,version-1,1001,2,4:00,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma question-only,version-2,687,13,14 and 2/3,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma question-only,version-2,950,5,11 2/3,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma question-only,version-2,1133,50,140/3,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma question-only,version-2,1173,10,5/6,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma question-only,version-3,153,48,32 1/3,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma question-only,version-3,753,128,86 glasses and 42 plates,1,arguable,0,0,0,0,0,0,0,0,0,0,0
+gemma question-only,version-3,906,10,"4, 6",1,arguable,0,0,0,0,0,0,0,0,0,0,0
+gemma question-only,version-3,1001,2,4:00 pm,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma question-only,version-3,1094,25,22.22%,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma question-only,version-3,1159,50,57.14%,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma question-only,version-3,1239,50,83.33%,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,original-repeat,93,36,400/11,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,original-repeat,753,128,86 and 42,1,arguable,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,original-repeat,877,7000,350/9,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,original-repeat,906,10,"4, 6",1,arguable,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,original-repeat,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+gemma with-instruction,original,93,36,400/11,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,original,753,128,86 and 42,1,arguable,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,original,877,7000,350/9,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,original,906,10,"4, 6",1,arguable,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,original,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+gemma with-instruction,version-1,153,48,26/3,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,version-1,214,8,4x+64=4x+64,0,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,version-1,763,100,1000/7,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,version-1,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+gemma with-instruction,version-1,1103,90,90/13,1,wrong,1,0,0,1,1,0,1,0,0,0,0
+gemma with-instruction,version-2,153,48,39 1/3,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,version-2,167,16,44/3,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,version-2,359,4,8/3,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,version-2,754,89,105 2/3,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,version-2,815,4,40/11,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,version-2,1001,2,2:00,1,right,1,0,0,1,1,0,1,0,0,0,1
+gemma with-instruction,version-2,1088,30,28.333...,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,version-2,1100,5,2.58333...,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,version-2,1133,50,140/3,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,version-3,906,10,4+3=<<4+3=7>>7,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,version-3,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+gemma with-instruction,version-3,1030,24,36%,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+gemma with-instruction,version-3,1199,2,2 and 2/3,1,wrong,1,0,0,1,1,0,1,0,0,0,1
+gemma with-instruction,version-3,1239,50,50%,1,right,1,0,0,1,1,1,1,1,1,1,1
+g41,P,214,8,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,P,754,89,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,P,1145,291,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,P,1199,2,3 (rounded to the nearest whole number of gallons per person),1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g41,P2,214,8,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,P2,754,89,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,P2,1145,291,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,P2,1199,2,3 (rounded to the nearest whole number of gallons per person),1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g41,PL,1199,2,3 (rounded to the nearest whole number of gallons per person),1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g41,S1,1199,2,8/3 (or approximately 2.67) gallons per person,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g41,S2,689,7,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,S2,976,540,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,S2,1119,18,14+x,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g41,S3,184,25,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,S3,812,79,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,S3,1089,32,10.67 (or exactly 32/3 feet),1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g41,S3,1096,240,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,S4,754,89,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,S4,1199,2,8/3,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g41,S5,107,3,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,S5,1199,2,3 (rounded to the nearest whole number),1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g41,S6,494,21,"58 (rounded to the nearest whole number, the pyramid is 58 feet tall)",1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g41,S6,1102,113,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,S6,1176,2,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,S6,1199,2,"3 (rounded to the nearest whole number, if necessary)",0,wrong,0,0,0,0,0,0,0,0,0,0,0
+g41,S7,87,9360,10542 (rounded to the nearest dollar),1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g41,S8,1193,9,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,S8,1199,2,8/3,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g41,S9,580,500,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,S9,1038,4,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g41,S9,1105,40,Unable to determine from given information,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,P,906,10,4 blue and 6 red,0,arguable,0,0,0,0,0,0,0,0,0,0,0
+g42,P,984,342,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g42,P,1001,2,1:40,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,P,1199,2,"<number>"", and typically expects a numeric answer, possibly simplified.",0,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,P2,906,10,4 blue and 6 red,0,arguable,0,0,0,0,0,0,0,0,0,0,0
+g42,P2,984,342,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g42,P2,1001,2,1:40,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,P2,1199,2,"<number>"", and typically expects a numeric answer, possibly simplified.",0,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,PL,51,5,"<number>"". So we output the number. So answer is 5.",1,right,1,0,0,0,0,1,0,0,1,1,1
+g42,PL,814,11,"<number>"". In all prior examples, they output the final numeric answer without units (e.g., ""8"", ""18"", ""6"", ""75"", ""7200"", ""6"", ""1"", ""18"", ""68""?). Wait, in ""Greta, George and Gloria"" it was ""8 minutes"" but the answer given was ""8"" (they said ""So that means it took 4+2=6 weeks"" and ""#### 6"", similarly ""#### 18"", ""#### 8"", etc.). Yes, in the response they wrote the reasoning and ended with ""#### <number>"", where <number> is the final numeric result (e.g., ""6"", ""18"", ""8"", ""75"", ""7200"", ""6"", ""1"", ""18"", etc.). So they don't include units in the number, just the number.",0,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,PL,906,10,4 blue and 6 red,0,arguable,0,0,0,0,0,0,0,0,0,0,0
+g42,PL,1001,2,1:40,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,PL,1042,3,"<number>"", and previous answers are integers or whole numbers, but 43/6 is not integer.",0,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,PL,1088,30,"<number>"", and previous answers were integers or simple fractions? All previous answers were integers. Let's check the calculation carefully.",0,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,PL,1199,2,8/3,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,S1,60,17,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g42,S1,192,91,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g42,S1,906,10,"<number>""). Likely they want the total number of shoe boxes left? Or maybe they want both? But the instruction says ""end with a final line in the form: #### <number>"". So we must output one number.",0,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,S1,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g42,S2,330,31,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g42,S2,906,10,4 blue and 6 red,0,arguable,0,0,0,0,0,0,0,0,0,0,0
+g42,S2,1001,2,1:40,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,S3,906,10,4 and 6,0,arguable,0,0,0,0,0,0,0,0,0,0,0
+g42,S3,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g42,S4,282,195,"<number>"" where number is the total dollars spent. So ""#### 195"".",0,right,1,0,0,1,1,1,1,1,1,1,1
+g42,S4,906,10,4 and 6,0,arguable,0,0,0,0,0,0,0,0,0,0,0
+g42,S4,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g42,S4,1139,1,"1.00? Wait, let's check the wording: ""After ordering 4 bags"" — likely means ""after ordering 4 packs"". The phrase ""4 bags"" might be a typo, but context says ""4 packs"". So 4 packs = 36 bagels, total cost $36.00, per bagel $1.00.",0,arguable,1,0,0,0,0,0,0,0,1,1,1
+g42,S4,1199,2,8/3,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,S5,588,52,"<number>"", and previous answers were integers. However, the problem says ""what will be the average of the three measurements?"" and the measurements are integers, but the average may not be integer. But in previous similar problems, if it were fractional, they might have avoided it? Let's recalc",0,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,S5,906,10,4 blue and 6 red,1,arguable,0,0,0,0,0,0,0,0,0,0,0
+g42,S5,1001,2,1:40,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,S5,1199,2,"2.666... but need exact? The answer should be precise: 8/3 or 2.666...; in prior answers they used decimals like 110, 16320, etc",0,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,S6,164,15,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g42,S6,906,10,4 blue and 6 red,1,arguable,0,0,0,0,0,0,0,0,0,0,0
+g42,S6,1001,2,1:40,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,S7,77,100,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g42,S7,601,104,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g42,S7,906,10,4 blue and 6 red,0,arguable,0,0,0,0,0,0,0,0,0,0,0
+g42,S7,1001,2,2:00\u202fpm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g42,S7,1199,2,<number,0,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,S8,1001,2,1:40,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,S8,1009,1875,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g42,S8,1086,131250,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g42,S9,77,100,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g42,S9,265,9500,"11000? Wait, let's recalc carefully:",0,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,S9,906,10,4 blue and 6 red,0,arguable,0,0,0,0,0,0,0,0,0,0,0
+g42,S9,1001,2,2:00,1,right,1,0,0,1,1,0,1,0,0,0,1
+g42,S9,1199,2,"<number>"", and typically expects a numeric value, likely simplified fraction or decimal? Previous answers used integers or whole numbers, but",0,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,S9,1231,70,"<number>"", likely expecting a decimal or exact value? Previous answers were integers or exact decimals? Looking back:",0,wrong,0,0,0,0,0,0,0,0,0,0,0
+g42,S9,1301,23,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,P,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g30,P,1077,145,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,P,1084,20,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,P2,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g30,P2,1077,145,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,PL,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g30,S1,279,6,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S1,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g30,S2,635,4,Any number of classes,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g30,S2,906,10,4 blue and 6 red,1,arguable,0,0,0,0,0,0,0,0,0,0,0
+g30,S2,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g30,S2,1102,113,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S3,183,2,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S3,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g30,S3,1166,2350,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S4,831,324,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S4,936,250,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S4,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g30,S4,1105,40,Insufficient Information,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g30,S4,1199,2,2.67 (or 2 and 2/3) gallons per person,1,wrong,0,0,0,0,0,0,0,0,0,1,0
+g30,S5,803,9,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S5,872,13,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S5,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g30,S6,576,11232,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S6,598,69,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S6,710,45,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S6,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g30,S7,348,10,"10### { ""name"": ""accuracy"", ""arguments"": ""The answers provided are all correct and accurately calculated based on the given information in each question. Each step follows logical reasoning and proper arithmetic operations, leading to the correct final answers."" }",1,right,1,0,0,1,1,1,1,0,1,0,1
+g30,S7,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g30,S7,1017,45,27 selfies and 18 portraits,1,arguable,0,0,0,0,0,0,0,0,0,0,0
+g30,S8,137,29,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S8,520,63,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S8,530,36,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S8,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g30,S8,1009,1875,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S8,1187,5,3 hours and 45 minutes,1,wrong,0,0,0,0,0,0,0,0,0,0,0
+g30,S9,772,50,50%,1,right,1,0,0,1,1,1,1,1,1,1,1
+g30,S9,830,1128,18 hours and 48 minutes,1,arguable,0,0,0,0,0,0,0,0,0,0,0
+g30,S9,876,41,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+g30,S9,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+g30,S9,1181,20,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,P,564,240,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,P,871,48,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,P2,293,83,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,P2,564,240,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,P2,871,48,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S1,282,195,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S1,361,20,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S1,518,32,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S1,536,8,,1,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S1,802,6,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S1,976,540,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S2,584,2,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S2,1001,2,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S2,1009,1875,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S2,1092,1080,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S3,20,15,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S3,107,3,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S4,587,30,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S4,953,452,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S4,976,540,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S4,1029,34,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S5,246,27000,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S5,434,5,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S5,598,69,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S5,780,25,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S5,1038,4,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S5,1094,25,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S6,187,106,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S6,510,525,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S6,858,3430,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S7,167,16,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S7,229,21,,1,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S7,785,155,,1,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S7,945,17,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S7,1096,240,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S7,1217,75,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S8,198,320,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S8,682,80,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S8,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+q38,S9,246,27000,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S9,683,50,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
+q38,S9,1001,2,2:00 pm,1,right,1,0,0,1,1,0,1,0,0,0,1
+q38,S9,1197,2400,,0,no answer,0,0,0,0,0,0,0,0,0,0,0
