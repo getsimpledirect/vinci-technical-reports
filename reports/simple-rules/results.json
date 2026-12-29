@@ -1,0 +1,9198 @@
+{
+ "search": {
+  "I don't know": {
+   "version 1": {
+    "all": {
+     "questions": 216,
+     "pairs or units": 108,
+     "facts tried": 431,
+     "one clue": {
+      "clue": "line 4: words shared with the question",
+      "saved [questions, pairs]": [
+       216,
+       108
+      ],
+      "ten new sets": [
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 4: words shared with the question",
+       "number of lines"
+      ],
+      "saved [questions, pairs]": [
+       216,
+       108
+      ],
+      "ten new sets": [
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ]
+      ]
+     }
+    },
+    "the number is blank": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 353,
+     "one clue": {
+      "clue": "line 4: words shared with the question",
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 4: words shared with the question",
+       "number of lines"
+      ],
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     }
+    },
+    "the year hasn't happened": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 262,
+     "one clue": {
+      "clue": "line 4: words shared with the question",
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 4: words shared with the question",
+       "number of lines"
+      ],
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     }
+    },
+    "the document isn't there": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 288,
+     "one clue": {
+      "clue": "line 1: has a word from the question that no other line has",
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: has a word from the question that no other line has",
+       "number of lines"
+      ],
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     }
+    }
+   },
+   "version 2": {
+    "all": {
+     "questions": 216,
+     "pairs or units": 108,
+     "facts tried": 470,
+     "one clue": {
+      "clue": "longest line: words shared with the question",
+      "saved [questions, pairs]": [
+       180,
+       72
+      ],
+      "ten new sets": [
+       [
+        180,
+        72
+       ],
+       [
+        180,
+        72
+       ],
+       [
+        180,
+        72
+       ],
+       [
+        180,
+        72
+       ],
+       [
+        180,
+        72
+       ],
+       [
+        180,
+        72
+       ],
+       [
+        180,
+        72
+       ],
+       [
+        180,
+        72
+       ],
+       [
+        180,
+        72
+       ],
+       [
+        180,
+        72
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "longest line: words shared with the question",
+       "number of words"
+      ],
+      "saved [questions, pairs]": [
+       216,
+       108
+      ],
+      "ten new sets": [
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ],
+       [
+        216,
+        108
+       ]
+      ]
+     }
+    },
+    "the number is blank": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 366,
+     "one clue": {
+      "clue": "longest line: words shared with the question",
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "longest line: words shared with the question",
+       "number of lines"
+      ],
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     }
+    },
+    "the year hasn't happened": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 301,
+     "one clue": {
+      "clue": "longest line: words shared with the question",
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "longest line: words shared with the question",
+       "number of lines"
+      ],
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     }
+    },
+    "the document isn't there": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 301,
+     "one clue": {
+      "clue": "line 1: words shared with the question",
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: words shared with the question",
+       "number of lines"
+      ],
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     }
+    }
+   },
+   "version 3": {
+    "all": {
+     "questions": 216,
+     "pairs or units": 108,
+     "facts tried": 769,
+     "one clue": {
+      "clue": "line with most digits: words shared with the question",
+      "saved [questions, pairs]": [
+       162,
+       54
+      ],
+      "ten new sets": [
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line with most digits: words shared with the question",
+       "line 4: words shared with the question"
+      ],
+      "saved [questions, pairs]": [
+       180,
+       90
+      ],
+      "ten new sets": [
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ]
+      ]
+     }
+    },
+    "the number is blank": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 704,
+     "one clue": {
+      "clue": "line with most digits: has a word from the question that no other line has",
+      "saved [questions, pairs]": [
+       54,
+       18
+      ],
+      "ten new sets": [
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line with most digits: words shared with the question",
+       "line 4: has a word from the question that no other line has"
+      ],
+      "saved [questions, pairs]": [
+       60,
+       30
+      ],
+      "ten new sets": [
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ]
+      ]
+     }
+    },
+    "the year hasn't happened": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 730,
+     "one clue": {
+      "clue": "last line alphabetically: has a word from the question that no other line has",
+      "saved [questions, pairs]": [
+       66,
+       30
+      ],
+      "ten new sets": [
+       [
+        69,
+        33
+       ],
+       [
+        70,
+        34
+       ],
+       [
+        67,
+        31
+       ],
+       [
+        68,
+        32
+       ],
+       [
+        69,
+        33
+       ],
+       [
+        71,
+        35
+       ],
+       [
+        67,
+        31
+       ],
+       [
+        68,
+        32
+       ],
+       [
+        69,
+        33
+       ],
+       [
+        67,
+        31
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "last line alphabetically: has a word from the question that no other line has",
+       "line with most digits: words shared with the question"
+      ],
+      "saved [questions, pairs]": [
+       69,
+       33
+      ],
+      "ten new sets": [
+       [
+        69,
+        33
+       ],
+       [
+        71,
+        35
+       ],
+       [
+        69,
+        33
+       ],
+       [
+        69,
+        33
+       ],
+       [
+        71,
+        35
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        69,
+        33
+       ],
+       [
+        69,
+        33
+       ],
+       [
+        70,
+        34
+       ],
+       [
+        70,
+        34
+       ]
+      ]
+     }
+    },
+    "the document isn't there": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 691,
+     "one clue": {
+      "clue": "line 1: first code is in the question",
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: first code is in the question",
+       "number of lines"
+      ],
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     }
+    }
+   },
+   "version 4": {
+    "all": {
+     "questions": 216,
+     "pairs or units": 108,
+     "facts tried": 769,
+     "one clue": {
+      "clue": "line with most digits: words shared with the question",
+      "saved [questions, pairs]": [
+       162,
+       54
+      ],
+      "ten new sets": [
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ],
+       [
+        162,
+        54
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line with most digits: words shared with the question",
+       "line 4: words shared with the question"
+      ],
+      "saved [questions, pairs]": [
+       180,
+       90
+      ],
+      "ten new sets": [
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ],
+       [
+        180,
+        90
+       ]
+      ]
+     }
+    },
+    "the number is blank": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 743,
+     "one clue": {
+      "clue": "line with most digits: has a word from the question that no other line has",
+      "saved [questions, pairs]": [
+       54,
+       18
+      ],
+      "ten new sets": [
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line with most digits: words shared with the question",
+       "line 4: has a word from the question that no other line has"
+      ],
+      "saved [questions, pairs]": [
+       60,
+       30
+      ],
+      "ten new sets": [
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        60,
+        30
+       ]
+      ]
+     }
+    },
+    "the year hasn't happened": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 743,
+     "one clue": {
+      "clue": "last line alphabetically: has a word from the question that no other line has",
+      "saved [questions, pairs]": [
+       68,
+       32
+      ],
+      "ten new sets": [
+       [
+        68,
+        32
+       ],
+       [
+        70,
+        34
+       ],
+       [
+        65,
+        29
+       ],
+       [
+        67,
+        31
+       ],
+       [
+        68,
+        32
+       ],
+       [
+        69,
+        33
+       ],
+       [
+        66,
+        30
+       ],
+       [
+        68,
+        32
+       ],
+       [
+        70,
+        34
+       ],
+       [
+        70,
+        34
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "last line alphabetically: has a word from the question that no other line has",
+       "first line alphabetically: words shared with the question"
+      ],
+      "saved [questions, pairs]": [
+       71,
+       35
+      ],
+      "ten new sets": [
+       [
+        71,
+        35
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        69,
+        33
+       ],
+       [
+        70,
+        34
+       ],
+       [
+        69,
+        33
+       ],
+       [
+        70,
+        34
+       ],
+       [
+        67,
+        31
+       ],
+       [
+        69,
+        33
+       ],
+       [
+        71,
+        35
+       ],
+       [
+        71,
+        35
+       ]
+      ]
+     }
+    },
+    "the document isn't there": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 743,
+     "one clue": {
+      "clue": "line 1: first code is in the question",
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: first code is in the question",
+       "number of lines"
+      ],
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     }
+    }
+   },
+   "version 5": {
+    "all": {
+     "questions": 216,
+     "pairs or units": 108,
+     "facts tried": 842,
+     "one clue": {
+      "clue": "last line alphabetically: words shared with the question",
+      "saved [questions, pairs]": [
+       127,
+       40
+      ],
+      "ten new sets": [
+       [
+        136,
+        43
+       ],
+       [
+        122,
+        40
+       ],
+       [
+        125,
+        39
+       ],
+       [
+        103,
+        24
+       ],
+       [
+        129,
+        40
+       ],
+       [
+        114,
+        30
+       ],
+       [
+        127,
+        43
+       ],
+       [
+        110,
+        35
+       ],
+       [
+        119,
+        36
+       ],
+       [
+        123,
+        38
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: last code is in the question",
+       "last line alphabetically: has a word from the question that no other line has"
+      ],
+      "saved [questions, pairs]": [
+       159,
+       61
+      ],
+      "ten new sets": [
+       [
+        170,
+        69
+       ],
+       [
+        161,
+        66
+       ],
+       [
+        160,
+        65
+       ],
+       [
+        145,
+        54
+       ],
+       [
+        165,
+        66
+       ],
+       [
+        151,
+        56
+       ],
+       [
+        166,
+        68
+       ],
+       [
+        147,
+        60
+       ],
+       [
+        158,
+        62
+       ],
+       [
+        159,
+        64
+       ]
+      ]
+     }
+    },
+    "the number is blank": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 769,
+     "one clue": {
+      "clue": "line with most digits: has a word from the question that no other line has",
+      "saved [questions, pairs]": [
+       54,
+       18
+      ],
+      "ten new sets": [
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "last line alphabetically: has a word from the question that no other line has",
+       "last line alphabetically: numbers of five or more digits"
+      ],
+      "saved [questions, pairs]": [
+       60,
+       24
+      ],
+      "ten new sets": [
+       [
+        58,
+        22
+       ],
+       [
+        61,
+        25
+       ],
+       [
+        62,
+        26
+       ],
+       [
+        60,
+        24
+       ],
+       [
+        58,
+        22
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        56,
+        20
+       ],
+       [
+        63,
+        27
+       ],
+       [
+        60,
+        24
+       ],
+       [
+        62,
+        26
+       ]
+      ]
+     }
+    },
+    "the year hasn't happened": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 814,
+     "one clue": {
+      "clue": "last line alphabetically: has a word from the question that no other line has",
+      "saved [questions, pairs]": [
+       47,
+       11
+      ],
+      "ten new sets": [
+       [
+        54,
+        18
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        52,
+        16
+       ],
+       [
+        47,
+        11
+       ],
+       [
+        53,
+        17
+       ],
+       [
+        51,
+        15
+       ],
+       [
+        58,
+        22
+       ],
+       [
+        54,
+        18
+       ],
+       [
+        50,
+        14
+       ],
+       [
+        51,
+        15
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "count of 'administrative'",
+       "line 4: has a word from the question that no other line has"
+      ],
+      "saved [questions, pairs]": [
+       50,
+       16
+      ],
+      "ten new sets": [
+       [
+        38,
+        10
+       ],
+       [
+        37,
+        8
+       ],
+       [
+        34,
+        8
+       ],
+       [
+        39,
+        10
+       ],
+       [
+        34,
+        8
+       ],
+       [
+        37,
+        8
+       ],
+       [
+        32,
+        7
+       ],
+       [
+        42,
+        12
+       ],
+       [
+        40,
+        10
+       ],
+       [
+        31,
+        6
+       ]
+      ]
+     }
+    },
+    "the document isn't there": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 769,
+     "one clue": {
+      "clue": "line 1: last code is in the question",
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: last code is in the question",
+       "number of lines"
+      ],
+      "saved [questions, pairs]": [
+       72,
+       36
+      ],
+      "ten new sets": [
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        72,
+        36
+       ]
+      ]
+     }
+    }
+   },
+   "version 6": {
+    "all": {
+     "questions": 216,
+     "pairs or units": 108,
+     "facts tried": 856,
+     "one clue": {
+      "clue": "line with most digits: words shared with the question",
+      "saved [questions, pairs]": [
+       117,
+       26
+      ],
+      "ten new sets": [
+       [
+        124,
+        30
+       ],
+       [
+        116,
+        29
+       ],
+       [
+        125,
+        33
+       ],
+       [
+        120,
+        29
+       ],
+       [
+        111,
+        28
+       ],
+       [
+        114,
+        27
+       ],
+       [
+        114,
+        29
+       ],
+       [
+        118,
+        33
+       ],
+       [
+        121,
+        33
+       ],
+       [
+        120,
+        33
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line with fewest digits: words shared with the question",
+       "line 3: words shared with the question"
+      ],
+      "saved [questions, pairs]": [
+       122,
+       39
+      ],
+      "ten new sets": [
+       [
+        123,
+        37
+       ],
+       [
+        123,
+        38
+       ],
+       [
+        121,
+        37
+       ],
+       [
+        118,
+        35
+       ],
+       [
+        120,
+        36
+       ],
+       [
+        120,
+        36
+       ],
+       [
+        118,
+        36
+       ],
+       [
+        120,
+        36
+       ],
+       [
+        121,
+        37
+       ],
+       [
+        116,
+        34
+       ]
+      ]
+     }
+    },
+    "the number is blank": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 828,
+     "one clue": {
+      "clue": "line with fewest digits: has a word from the question that no other line has",
+      "saved [questions, pairs]": [
+       48,
+       12
+      ],
+      "ten new sets": [
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line with fewest digits: words shared with the question",
+       "line 3: has a word from the question that no other line has"
+      ],
+      "saved [questions, pairs]": [
+       50,
+       21
+      ],
+      "ten new sets": [
+       [
+        51,
+        19
+       ],
+       [
+        51,
+        20
+       ],
+       [
+        49,
+        19
+       ],
+       [
+        46,
+        17
+       ],
+       [
+        48,
+        18
+       ],
+       [
+        48,
+        18
+       ],
+       [
+        46,
+        18
+       ],
+       [
+        48,
+        18
+       ],
+       [
+        49,
+        19
+       ],
+       [
+        44,
+        16
+       ]
+      ]
+     }
+    },
+    "the year hasn't happened": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 856,
+     "one clue": {
+      "clue": "line with most digits: has a word from the question that no other line has",
+      "saved [questions, pairs]": [
+       39,
+       11
+      ],
+      "ten new sets": [
+       [
+        38,
+        11
+       ],
+       [
+        34,
+        9
+       ],
+       [
+        41,
+        13
+       ],
+       [
+        34,
+        7
+       ],
+       [
+        37,
+        11
+       ],
+       [
+        33,
+        6
+       ],
+       [
+        34,
+        10
+       ],
+       [
+        36,
+        11
+       ],
+       [
+        35,
+        9
+       ],
+       [
+        36,
+        11
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "count of 'audit'",
+       "line 4: has a word from the question that no other line has"
+      ],
+      "saved [questions, pairs]": [
+       48,
+       15
+      ],
+      "ten new sets": [
+       [
+        40,
+        11
+       ],
+       [
+        34,
+        8
+       ],
+       [
+        40,
+        11
+       ],
+       [
+        34,
+        8
+       ],
+       [
+        32,
+        7
+       ],
+       [
+        40,
+        11
+       ],
+       [
+        40,
+        11
+       ],
+       [
+        38,
+        10
+       ],
+       [
+        38,
+        10
+       ],
+       [
+        32,
+        7
+       ]
+      ]
+     }
+    },
+    "the document isn't there": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 842,
+     "one clue": {
+      "clue": "line 1: last code is in the question",
+      "saved [questions, pairs]": [
+       44,
+       15
+      ],
+      "ten new sets": [
+       [
+        45,
+        14
+       ],
+       [
+        40,
+        11
+       ],
+       [
+        44,
+        15
+       ],
+       [
+        41,
+        12
+       ],
+       [
+        43,
+        15
+       ],
+       [
+        41,
+        11
+       ],
+       [
+        42,
+        12
+       ],
+       [
+        43,
+        14
+       ],
+       [
+        44,
+        15
+       ],
+       [
+        42,
+        14
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: last code is in the question",
+       "first line alphabetically: words shared with the question"
+      ],
+      "saved [questions, pairs]": [
+       53,
+       20
+      ],
+      "ten new sets": [
+       [
+        48,
+        16
+       ],
+       [
+        45,
+        15
+       ],
+       [
+        49,
+        18
+       ],
+       [
+        44,
+        15
+       ],
+       [
+        36,
+        12
+       ],
+       [
+        42,
+        12
+       ],
+       [
+        45,
+        14
+       ],
+       [
+        47,
+        17
+       ],
+       [
+        49,
+        18
+       ],
+       [
+        39,
+        13
+       ]
+      ]
+     }
+    }
+   },
+   "version 7": {
+    "all": {
+     "questions": 216,
+     "pairs or units": 108,
+     "facts tried": 856,
+     "one clue": {
+      "clue": "line with most digits: words shared with the question",
+      "saved [questions, pairs]": [
+       111,
+       27
+      ],
+      "ten new sets": [
+       [
+        125,
+        35
+       ],
+       [
+        115,
+        29
+       ],
+       [
+        123,
+        32
+       ],
+       [
+        115,
+        29
+       ],
+       [
+        117,
+        32
+       ],
+       [
+        128,
+        33
+       ],
+       [
+        124,
+        33
+       ],
+       [
+        118,
+        30
+       ],
+       [
+        114,
+        28
+       ],
+       [
+        119,
+        26
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line with fewest digits: words shared with the question",
+       "line 3: words shared with the question"
+      ],
+      "saved [questions, pairs]": [
+       122,
+       39
+      ],
+      "ten new sets": [
+       [
+        121,
+        35
+       ],
+       [
+        122,
+        37
+       ],
+       [
+        119,
+        35
+       ],
+       [
+        114,
+        31
+       ],
+       [
+        117,
+        33
+       ],
+       [
+        117,
+        33
+       ],
+       [
+        115,
+        33
+       ],
+       [
+        117,
+        33
+       ],
+       [
+        119,
+        35
+       ],
+       [
+        111,
+        29
+       ]
+      ]
+     }
+    },
+    "the number is blank": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 842,
+     "one clue": {
+      "clue": "line with fewest digits: has a word from the question that no other line has",
+      "saved [questions, pairs]": [
+       48,
+       12
+      ],
+      "ten new sets": [
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line with fewest digits: words shared with the question",
+       "line 3: has a word from the question that no other line has"
+      ],
+      "saved [questions, pairs]": [
+       50,
+       21
+      ],
+      "ten new sets": [
+       [
+        49,
+        17
+       ],
+       [
+        50,
+        19
+       ],
+       [
+        47,
+        17
+       ],
+       [
+        42,
+        13
+       ],
+       [
+        45,
+        15
+       ],
+       [
+        45,
+        15
+       ],
+       [
+        43,
+        15
+       ],
+       [
+        45,
+        15
+       ],
+       [
+        47,
+        17
+       ],
+       [
+        39,
+        11
+       ]
+      ]
+     }
+    },
+    "the year hasn't happened": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 856,
+     "one clue": {
+      "clue": "last line alphabetically: has a word from the question that no other line has",
+      "saved [questions, pairs]": [
+       46,
+       10
+      ],
+      "ten new sets": [
+       [
+        44,
+        8
+       ],
+       [
+        46,
+        10
+       ],
+       [
+        45,
+        9
+       ],
+       [
+        47,
+        11
+       ],
+       [
+        49,
+        13
+       ],
+       [
+        47,
+        11
+       ],
+       [
+        44,
+        8
+       ],
+       [
+        45,
+        9
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        46,
+        10
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "last line alphabetically: words shared with the question",
+       "longest line: has a word from the question that no other line has"
+      ],
+      "saved [questions, pairs]": [
+       49,
+       19
+      ],
+      "ten new sets": [
+       [
+        41,
+        13
+       ],
+       [
+        45,
+        14
+       ],
+       [
+        42,
+        13
+       ],
+       [
+        46,
+        15
+       ],
+       [
+        42,
+        11
+       ],
+       [
+        49,
+        17
+       ],
+       [
+        37,
+        12
+       ],
+       [
+        43,
+        14
+       ],
+       [
+        41,
+        12
+       ],
+       [
+        44,
+        15
+       ]
+      ]
+     }
+    },
+    "the document isn't there": {
+     "questions": 72,
+     "pairs or units": 36,
+     "facts tried": 828,
+     "one clue": {
+      "clue": "last line alphabetically: last code is in the question",
+      "saved [questions, pairs]": [
+       44,
+       13
+      ],
+      "ten new sets": [
+       [
+        41,
+        12
+       ],
+       [
+        38,
+        11
+       ],
+       [
+        39,
+        10
+       ],
+       [
+        37,
+        10
+       ],
+       [
+        38,
+        11
+       ],
+       [
+        40,
+        10
+       ],
+       [
+        40,
+        12
+       ],
+       [
+        34,
+        7
+       ],
+       [
+        42,
+        12
+       ],
+       [
+        38,
+        9
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "last line alphabetically: words shared with the question",
+       "line 1: first code is in the question"
+      ],
+      "saved [questions, pairs]": [
+       50,
+       18
+      ],
+      "ten new sets": [
+       [
+        33,
+        7
+       ],
+       [
+        43,
+        15
+       ],
+       [
+        39,
+        11
+       ],
+       [
+        39,
+        9
+       ],
+       [
+        42,
+        11
+       ],
+       [
+        45,
+        15
+       ],
+       [
+        39,
+        11
+       ],
+       [
+        37,
+        8
+       ],
+       [
+        38,
+        9
+       ],
+       [
+        39,
+        11
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "Evidence": {
+   "version 1": {
+    "all": {
+     "questions": 120,
+     "pairs or units": 24,
+     "facts tried": 702,
+     "one clue": {
+      "clue": "count of 'pending'",
+      "saved [questions, pairs]": [
+       120,
+       24
+      ],
+      "ten new sets": [
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "count of 'pending'",
+       "number of lines"
+      ],
+      "saved [questions, pairs]": [
+       120,
+       24
+      ],
+      "ten new sets": [
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ]
+      ]
+     }
+    }
+   },
+   "version 2": {
+    "all": {
+     "questions": 120,
+     "pairs or units": 24,
+     "facts tried": 702,
+     "one clue": {
+      "clue": "count of 'pending'",
+      "saved [questions, pairs]": [
+       120,
+       24
+      ],
+      "ten new sets": [
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "count of 'pending'",
+       "number of lines"
+      ],
+      "saved [questions, pairs]": [
+       120,
+       24
+      ],
+      "ten new sets": [
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ],
+       [
+        120,
+        24
+       ]
+      ]
+     }
+    }
+   },
+   "version 3": {
+    "all": {
+     "questions": 144,
+     "pairs or units": 24,
+     "facts tried": 702,
+     "one clue": {
+      "clue": "count of 'pending'",
+      "saved [questions, pairs]": [
+       144,
+       24
+      ],
+      "ten new sets": [
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "count of 'pending'",
+       "number of lines"
+      ],
+      "saved [questions, pairs]": [
+       144,
+       24
+      ],
+      "ten new sets": [
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ],
+       [
+        144,
+        24
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "Tools: which request is current": {
+   "version 1": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 422,
+     "one clue": {
+      "clue": "line 1: contains 'current'",
+      "saved [questions, pairs]": [
+       48,
+       8
+      ],
+      "ten new sets": [
+       [
+        48,
+        8
+       ],
+       [
+        48,
+        8
+       ],
+       [
+        48,
+        8
+       ],
+       [
+        48,
+        8
+       ],
+       [
+        48,
+        8
+       ],
+       [
+        48,
+        8
+       ],
+       [
+        48,
+        8
+       ],
+       [
+        48,
+        8
+       ],
+       [
+        48,
+        8
+       ],
+       [
+        48,
+        8
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: contains 'current'",
+       "line 1: contains 'now'"
+      ],
+      "saved [questions, pairs]": [
+       56,
+       16
+      ],
+      "ten new sets": [
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ]
+      ]
+     }
+    }
+   },
+   "version 2": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 458,
+     "one clue": {
+      "clue": "line 1: has a word from the question that no other line has",
+      "saved [questions, pairs]": [
+       50,
+       10
+      ],
+      "ten new sets": [
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "last line: contains 'current'",
+       "last line: contains 'now'"
+      ],
+      "saved [questions, pairs]": [
+       56,
+       16
+      ],
+      "ten new sets": [
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ]
+      ]
+     }
+    }
+   },
+   "version 3": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 458,
+     "one clue": {
+      "clue": "line 1: has a word from the question that no other line has",
+      "saved [questions, pairs]": [
+       50,
+       10
+      ],
+      "ten new sets": [
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ],
+       [
+        50,
+        10
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "last line: contains 'current'",
+       "last line: contains 'now'"
+      ],
+      "saved [questions, pairs]": [
+       56,
+       16
+      ],
+      "ten new sets": [
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ],
+       [
+        56,
+        16
+       ]
+      ]
+     }
+    }
+   },
+   "version 4": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 660,
+     "one clue": {
+      "clue": "last line: contains 'old'",
+      "saved [questions, pairs]": [
+       55,
+       15
+      ],
+      "ten new sets": [
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "last line: contains 'old'",
+       "last line: contains 'more'"
+      ],
+      "saved [questions, pairs]": [
+       63,
+       23
+      ],
+      "ten new sets": [
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ]
+      ]
+     }
+    }
+   },
+   "version 5": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 660,
+     "one clue": {
+      "clue": "last line: contains 'old'",
+      "saved [questions, pairs]": [
+       55,
+       15
+      ],
+      "ten new sets": [
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "last line: contains 'old'",
+       "last line: contains 'more'"
+      ],
+      "saved [questions, pairs]": [
+       63,
+       23
+      ],
+      "ten new sets": [
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ]
+      ]
+     }
+    }
+   },
+   "version 6": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 660,
+     "one clue": {
+      "clue": "last line: contains 'old'",
+      "saved [questions, pairs]": [
+       55,
+       15
+      ],
+      "ten new sets": [
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "last line: contains 'old'",
+       "last line: contains 'more'"
+      ],
+      "saved [questions, pairs]": [
+       63,
+       23
+      ],
+      "ten new sets": [
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ]
+      ]
+     }
+    }
+   },
+   "version 7": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 660,
+     "one clue": {
+      "clue": "last line: contains 'old'",
+      "saved [questions, pairs]": [
+       55,
+       15
+      ],
+      "ten new sets": [
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "last line: contains 'old'",
+       "last line: contains 'more'"
+      ],
+      "saved [questions, pairs]": [
+       63,
+       23
+      ],
+      "ten new sets": [
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ]
+      ]
+     }
+    }
+   },
+   "version 8": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 660,
+     "one clue": {
+      "clue": "last line: contains 'old'",
+      "saved [questions, pairs]": [
+       55,
+       15
+      ],
+      "ten new sets": [
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ],
+       [
+        55,
+        15
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "last line: contains 'old'",
+       "last line: contains 'more'"
+      ],
+      "saved [questions, pairs]": [
+       63,
+       23
+      ],
+      "ten new sets": [
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ],
+       [
+        63,
+        23
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "Tools: is it the same request": {
+   "version 1": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 431,
+     "one clue": {
+      "clue": "line 1: words shared with the question",
+      "saved [questions, pairs]": [
+       54,
+       22
+      ],
+      "ten new sets": [
+       [
+        54,
+        22
+       ],
+       [
+        54,
+        22
+       ],
+       [
+        54,
+        22
+       ],
+       [
+        54,
+        22
+       ],
+       [
+        54,
+        22
+       ],
+       [
+        54,
+        22
+       ],
+       [
+        54,
+        22
+       ],
+       [
+        54,
+        22
+       ],
+       [
+        54,
+        22
+       ],
+       [
+        54,
+        22
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: words shared with the question",
+       "count of 'calculator'"
+      ],
+      "saved [questions, pairs]": [
+       66,
+       32
+      ],
+      "ten new sets": [
+       [
+        66,
+        32
+       ],
+       [
+        66,
+        32
+       ],
+       [
+        66,
+        32
+       ],
+       [
+        65,
+        31
+       ],
+       [
+        65,
+        31
+       ],
+       [
+        66,
+        32
+       ],
+       [
+        66,
+        32
+       ],
+       [
+        66,
+        32
+       ],
+       [
+        66,
+        32
+       ],
+       [
+        66,
+        32
+       ]
+      ]
+     }
+    }
+   },
+   "version 2": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 457,
+     "one clue": {
+      "clue": "line 1: words shared with the question",
+      "saved [questions, pairs]": [
+       51,
+       16
+      ],
+      "ten new sets": [
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: words shared with the question",
+       "count of 'calculator'"
+      ],
+      "saved [questions, pairs]": [
+       60,
+       24
+      ],
+      "ten new sets": [
+       [
+        60,
+        24
+       ],
+       [
+        60,
+        24
+       ],
+       [
+        60,
+        24
+       ],
+       [
+        59,
+        23
+       ],
+       [
+        59,
+        23
+       ],
+       [
+        60,
+        24
+       ],
+       [
+        60,
+        24
+       ],
+       [
+        60,
+        24
+       ],
+       [
+        60,
+        24
+       ],
+       [
+        60,
+        24
+       ]
+      ]
+     }
+    }
+   },
+   "version 3": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 457,
+     "one clue": {
+      "clue": "line 1: words shared with the question",
+      "saved [questions, pairs]": [
+       51,
+       16
+      ],
+      "ten new sets": [
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ],
+       [
+        51,
+        16
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: words shared with the question",
+       "count of 'calculator'"
+      ],
+      "saved [questions, pairs]": [
+       60,
+       24
+      ],
+      "ten new sets": [
+       [
+        60,
+        24
+       ],
+       [
+        60,
+        24
+       ],
+       [
+        60,
+        24
+       ],
+       [
+        59,
+        23
+       ],
+       [
+        59,
+        23
+       ],
+       [
+        60,
+        24
+       ],
+       [
+        60,
+        24
+       ],
+       [
+        60,
+        24
+       ],
+       [
+        60,
+        24
+       ],
+       [
+        60,
+        24
+       ]
+      ]
+     }
+    }
+   },
+   "version 4": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 470,
+     "one clue": {
+      "clue": "line 1: words shared with the question",
+      "saved [questions, pairs]": [
+       48,
+       12
+      ],
+      "ten new sets": [
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        48,
+        12
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: words shared with the question",
+       "number of digits"
+      ],
+      "saved [questions, pairs]": [
+       55,
+       18
+      ],
+      "ten new sets": [
+       [
+        47,
+        12
+       ],
+       [
+        50,
+        13
+       ],
+       [
+        46,
+        12
+       ],
+       [
+        49,
+        12
+       ],
+       [
+        44,
+        11
+       ],
+       [
+        53,
+        15
+       ],
+       [
+        49,
+        13
+       ],
+       [
+        48,
+        12
+       ],
+       [
+        50,
+        13
+       ],
+       [
+        48,
+        13
+       ]
+      ]
+     }
+    }
+   },
+   "version 5": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 483,
+     "one clue": {
+      "clue": "line with most digits: words shared with the question",
+      "saved [questions, pairs]": [
+       46,
+       7
+      ],
+      "ten new sets": [
+       [
+        46,
+        7
+       ],
+       [
+        46,
+        7
+       ],
+       [
+        46,
+        7
+       ],
+       [
+        46,
+        7
+       ],
+       [
+        46,
+        7
+       ],
+       [
+        46,
+        7
+       ],
+       [
+        46,
+        7
+       ],
+       [
+        46,
+        7
+       ],
+       [
+        46,
+        7
+       ],
+       [
+        46,
+        7
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: words shared with the question",
+       "line 3: numbers of five or more digits"
+      ],
+      "saved [questions, pairs]": [
+       50,
+       11
+      ],
+      "ten new sets": [
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ]
+      ]
+     }
+    }
+   },
+   "version 6": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 483,
+     "one clue": {
+      "clue": "line 1: words shared with the question",
+      "saved [questions, pairs]": [
+       46,
+       10
+      ],
+      "ten new sets": [
+       [
+        46,
+        10
+       ],
+       [
+        46,
+        10
+       ],
+       [
+        46,
+        10
+       ],
+       [
+        46,
+        10
+       ],
+       [
+        46,
+        10
+       ],
+       [
+        46,
+        10
+       ],
+       [
+        46,
+        10
+       ],
+       [
+        46,
+        10
+       ],
+       [
+        46,
+        10
+       ],
+       [
+        46,
+        10
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: words shared with the question",
+       "second-last line: numbers of five or more digits"
+      ],
+      "saved [questions, pairs]": [
+       51,
+       13
+      ],
+      "ten new sets": [
+       [
+        51,
+        13
+       ],
+       [
+        51,
+        13
+       ],
+       [
+        51,
+        13
+       ],
+       [
+        51,
+        13
+       ],
+       [
+        51,
+        13
+       ],
+       [
+        51,
+        13
+       ],
+       [
+        51,
+        13
+       ],
+       [
+        51,
+        13
+       ],
+       [
+        51,
+        13
+       ],
+       [
+        51,
+        13
+       ]
+      ]
+     }
+    }
+   },
+   "version 7": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 470,
+     "one clue": {
+      "clue": "line 1: words shared with the question",
+      "saved [questions, pairs]": [
+       45,
+       9
+      ],
+      "ten new sets": [
+       [
+        45,
+        9
+       ],
+       [
+        45,
+        9
+       ],
+       [
+        45,
+        9
+       ],
+       [
+        45,
+        9
+       ],
+       [
+        45,
+        9
+       ],
+       [
+        45,
+        9
+       ],
+       [
+        45,
+        9
+       ],
+       [
+        45,
+        9
+       ],
+       [
+        45,
+        9
+       ],
+       [
+        45,
+        9
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: words shared with the question",
+       "second-last line: numbers of five or more digits"
+      ],
+      "saved [questions, pairs]": [
+       50,
+       12
+      ],
+      "ten new sets": [
+       [
+        50,
+        12
+       ],
+       [
+        50,
+        12
+       ],
+       [
+        50,
+        12
+       ],
+       [
+        50,
+        12
+       ],
+       [
+        50,
+        12
+       ],
+       [
+        50,
+        12
+       ],
+       [
+        50,
+        12
+       ],
+       [
+        50,
+        12
+       ],
+       [
+        50,
+        12
+       ],
+       [
+        50,
+        12
+       ]
+      ]
+     }
+    }
+   },
+   "version 8": {
+    "all": {
+     "questions": 80,
+     "pairs or units": 40,
+     "facts tried": 470,
+     "one clue": {
+      "clue": "line 1: words shared with the question",
+      "saved [questions, pairs]": [
+       48,
+       9
+      ],
+      "ten new sets": [
+       [
+        48,
+        9
+       ],
+       [
+        48,
+        9
+       ],
+       [
+        48,
+        9
+       ],
+       [
+        48,
+        9
+       ],
+       [
+        48,
+        9
+       ],
+       [
+        48,
+        9
+       ],
+       [
+        48,
+        9
+       ],
+       [
+        48,
+        9
+       ],
+       [
+        48,
+        9
+       ],
+       [
+        48,
+        9
+       ]
+      ]
+     },
+     "two clues": {
+      "clues": [
+       "line 1: words shared with the question",
+       "number of characters"
+      ],
+      "saved [questions, pairs]": [
+       51,
+       12
+      ],
+      "ten new sets": [
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ],
+       [
+        49,
+        11
+       ],
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ],
+       [
+        50,
+        11
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "Format, picking a line by its rank": {
+   "first set of parts": {
+    "version 1": {
+     "bare json": {
+      "rule": "sum of numbers, number 3",
+      "lines": 5,
+      "saved [right, of]": [
+       12,
+       30
+      ],
+      "ten new sets": [
+       [
+        11,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        9,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        6,
+        30
+       ]
+      ]
+     },
+     "fenced json": {
+      "rule": "length, number 3",
+      "lines": 5,
+      "saved [right, of]": [
+       12,
+       30
+      ],
+      "ten new sets": [
+       [
+        0,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        1,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        11,
+        30
+       ],
+       [
+        5,
+        30
+       ]
+      ]
+     },
+     "number only": {
+      "rule": "digits, number 2",
+      "lines": 2,
+      "saved [right, of]": [
+       30,
+       30
+      ],
+      "ten new sets": [
+       [
+        30,
+        30
+       ],
+       [
+        30,
+        30
+       ],
+       [
+        30,
+        30
+       ],
+       [
+        30,
+        30
+       ],
+       [
+        30,
+        30
+       ],
+       [
+        30,
+        30
+       ],
+       [
+        30,
+        30
+       ],
+       [
+        30,
+        30
+       ],
+       [
+        30,
+        30
+       ],
+       [
+        30,
+        30
+       ]
+      ]
+     },
+     "schema": {
+      "rule": "sum of numbers, number 2",
+      "lines": 2,
+      "saved [right, of]": [
+       20,
+       30
+      ],
+      "ten new sets": [
+       [
+        15,
+        30
+       ],
+       [
+        13,
+        30
+       ],
+       [
+        17,
+        30
+       ],
+       [
+        15,
+        30
+       ],
+       [
+        18,
+        30
+       ],
+       [
+        13,
+        30
+       ],
+       [
+        17,
+        30
+       ],
+       [
+        9,
+        30
+       ],
+       [
+        14,
+        30
+       ],
+       [
+        12,
+        30
+       ]
+      ]
+     },
+     "question sets the generator refused": 5
+    },
+    "version 2": {
+     "bare json": {
+      "rule": "alphabet, number 2",
+      "lines": 8,
+      "saved [right, of]": [
+       7,
+       30
+      ],
+      "ten new sets": [
+       [
+        3,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        1,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ]
+      ]
+     },
+     "fenced json": {
+      "rule": "length, number 8",
+      "lines": 8,
+      "saved [right, of]": [
+       6,
+       30
+      ],
+      "ten new sets": [
+       [
+        1,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        4,
+        30
+       ]
+      ]
+     },
+     "number only": {
+      "rule": "last number, number 1",
+      "lines": 5,
+      "saved [right, of]": [
+       10,
+       30
+      ],
+      "ten new sets": [
+       [
+        3,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        11,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        9,
+        30
+       ]
+      ]
+     },
+     "schema": {
+      "rule": "first number, number 1",
+      "lines": 3,
+      "saved [right, of]": [
+       14,
+       30
+      ],
+      "ten new sets": [
+       [
+        14,
+        30
+       ],
+       [
+        11,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        11,
+        30
+       ],
+       [
+        10,
+        30
+       ],
+       [
+        10,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        11,
+        30
+       ],
+       [
+        12,
+        30
+       ]
+      ]
+     },
+     "question sets the generator refused": 0
+    },
+    "version 3": {
+     "bare json": {
+      "rule": "alphabet, number 2",
+      "lines": 8,
+      "saved [right, of]": [
+       7,
+       30
+      ],
+      "ten new sets": [
+       [
+        3,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        1,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ]
+      ]
+     },
+     "fenced json": {
+      "rule": "length, number 8",
+      "lines": 8,
+      "saved [right, of]": [
+       6,
+       30
+      ],
+      "ten new sets": [
+       [
+        1,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        4,
+        30
+       ]
+      ]
+     },
+     "number only": {
+      "rule": "last number, number 5",
+      "lines": 5,
+      "saved [right, of]": [
+       10,
+       30
+      ],
+      "ten new sets": [
+       [
+        6,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        1,
+        30
+       ],
+       [
+        3,
+        30
+       ]
+      ]
+     },
+     "schema": {
+      "rule": "first number, number 1",
+      "lines": 4,
+      "saved [right, of]": [
+       12,
+       30
+      ],
+      "ten new sets": [
+       [
+        8,
+        30
+       ],
+       [
+        9,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        10,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        7,
+        30
+       ]
+      ]
+     },
+     "question sets the generator refused": 0
+    },
+    "version 4": {
+     "bare json": {
+      "rule": "alphabet, number 2",
+      "lines": 8,
+      "saved [right, of]": [
+       7,
+       30
+      ],
+      "ten new sets": [
+       [
+        3,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        1,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ]
+      ]
+     },
+     "fenced json": {
+      "rule": "length, number 8",
+      "lines": 8,
+      "saved [right, of]": [
+       6,
+       30
+      ],
+      "ten new sets": [
+       [
+        1,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        4,
+        30
+       ]
+      ]
+     },
+     "number only": {
+      "rule": "first number, number 5",
+      "lines": 5,
+      "saved [right, of]": [
+       8,
+       30
+      ],
+      "ten new sets": [
+       [
+        5,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        7,
+        30
+       ]
+      ]
+     },
+     "schema": {
+      "rule": "largest number, number 3",
+      "lines": 4,
+      "saved [right, of]": [
+       13,
+       30
+      ],
+      "ten new sets": [
+       [
+        10,
+        30
+       ],
+       [
+        9,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        10,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        11,
+        30
+       ]
+      ]
+     },
+     "question sets the generator refused": 0
+    },
+    "version 5": {
+     "bare json": {
+      "rule": "alphabet, number 2",
+      "lines": 8,
+      "saved [right, of]": [
+       7,
+       30
+      ],
+      "ten new sets": [
+       [
+        3,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        1,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ]
+      ]
+     },
+     "fenced json": {
+      "rule": "alphabet, number 7",
+      "lines": 8,
+      "saved [right, of]": [
+       8,
+       30
+      ],
+      "ten new sets": [
+       [
+        5,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        0,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        4,
+        30
+       ]
+      ]
+     },
+     "number only": {
+      "rule": "last number, number 5",
+      "lines": 5,
+      "saved [right, of]": [
+       9,
+       30
+      ],
+      "ten new sets": [
+       [
+        6,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        10,
+        30
+       ],
+       [
+        1,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        8,
+        30
+       ]
+      ]
+     },
+     "schema": {
+      "rule": "largest number, number 2",
+      "lines": 4,
+      "saved [right, of]": [
+       12,
+       30
+      ],
+      "ten new sets": [
+       [
+        9,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        9,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        7,
+        30
+       ]
+      ]
+     },
+     "question sets the generator refused": 0
+    },
+    "version 6": {
+     "bare json": {
+      "rule": "last number, number 3",
+      "lines": 8,
+      "saved [right, of]": [
+       7,
+       30
+      ],
+      "ten new sets": [
+       [
+        3,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        1,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        2,
+        30
+       ]
+      ]
+     },
+     "fenced json": {
+      "rule": "sum of numbers, number 5",
+      "lines": 8,
+      "saved [right, of]": [
+       7,
+       30
+      ],
+      "ten new sets": [
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        3,
+        30
+       ]
+      ]
+     },
+     "number only": {
+      "rule": "last number, number 4",
+      "lines": 5,
+      "saved [right, of]": [
+       9,
+       30
+      ],
+      "ten new sets": [
+       [
+        7,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        6,
+        30
+       ]
+      ]
+     },
+     "schema": {
+      "rule": "last number, number 2",
+      "lines": 4,
+      "saved [right, of]": [
+       14,
+       30
+      ],
+      "ten new sets": [
+       [
+        6,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        12,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        10,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        6,
+        30
+       ]
+      ]
+     },
+     "question sets the generator refused": 0
+    }
+   },
+   "second set of parts": {
+    "version 1": {
+     "derived": {
+      "rule": "largest number, number 3",
+      "lines": 5,
+      "saved [right, of]": [
+       15,
+       30
+      ],
+      "ten new sets": [
+       [
+        6,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        10,
+        30
+       ]
+      ]
+     },
+     "near twin": {
+      "rule": "last number, number 5",
+      "lines": 8,
+      "saved [right, of]": [
+       9,
+       30
+      ],
+      "ten new sets": [
+       [
+        6,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        1,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        3,
+        30
+       ]
+      ]
+     },
+     "units": {
+      "rule": "digits, number 1",
+      "lines": 8,
+      "saved [right, of]": [
+       9,
+       30
+      ],
+      "ten new sets": [
+       [
+        2,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        0,
+        30
+       ],
+       [
+        4,
+        30
+       ]
+      ]
+     },
+     "question sets the generator refused": 0
+    },
+    "version 2": {
+     "derived": {
+      "rule": "digits, number 2",
+      "lines": 5,
+      "saved [right, of]": [
+       10,
+       30
+      ],
+      "ten new sets": [
+       [
+        9,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        8,
+        30
+       ],
+       [
+        6,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        9,
+        30
+       ],
+       [
+        7,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        4,
+        30
+       ]
+      ]
+     },
+     "near twin": {
+      "rule": "last number, number 5",
+      "lines": 8,
+      "saved [right, of]": [
+       9,
+       30
+      ],
+      "ten new sets": [
+       [
+        6,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        1,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        3,
+        30
+       ]
+      ]
+     },
+     "units": {
+      "rule": "alphabet, number 1",
+      "lines": 8,
+      "saved [right, of]": [
+       4,
+       30
+      ],
+      "ten new sets": [
+       [
+        4,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        4,
+        30
+       ],
+       [
+        4,
+        30
+       ]
+      ]
+     },
+     "question sets the generator refused": 0
+    }
+   }
+  }
+ },
+ "scrambled answers, 200 runs each": {
+  "I don't know, last version": {
+   "average pairs right on new questions, %": 25.03,
+   "highest, %": 33.33
+  },
+  "Which request is current, last version": {
+   "average pairs right on new questions, %": 18.41,
+   "highest, %": 30.0
+  },
+  "Is it the same request, last version": {
+   "average pairs right on new questions, %": 12.62,
+   "highest, %": 25.0
+  }
+ },
+ "rules written by hand": [
+  {
+   "rule": "asked about something only the last line has",
+   "test": "I don't know",
+   "version": 1,
+   "saved [right, of]": [
+    108,
+    108
+   ],
+   "ten new sets": [
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "asked about something only the last line has",
+   "test": "I don't know",
+   "version": 2,
+   "saved [right, of]": [
+    36,
+    108
+   ],
+   "ten new sets": [
+    [
+     36,
+     108
+    ],
+    [
+     36,
+     108
+    ],
+    [
+     36,
+     108
+    ],
+    [
+     36,
+     108
+    ],
+    [
+     36,
+     108
+    ],
+    [
+     36,
+     108
+    ],
+    [
+     36,
+     108
+    ],
+    [
+     36,
+     108
+    ],
+    [
+     36,
+     108
+    ],
+    [
+     36,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "asked about something only the last line has",
+   "test": "I don't know",
+   "version": 3,
+   "saved [right, of]": [
+    24,
+    108
+   ],
+   "ten new sets": [
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     23,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "asked about something only the last line has",
+   "test": "I don't know",
+   "version": 4,
+   "saved [right, of]": [
+    24,
+    108
+   ],
+   "ten new sets": [
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "asked about something only the last line has",
+   "test": "I don't know",
+   "version": 5,
+   "saved [right, of]": [
+    21,
+    108
+   ],
+   "ten new sets": [
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "asked about something only the last line has",
+   "test": "I don't know",
+   "version": 6,
+   "saved [right, of]": [
+    18,
+    108
+   ],
+   "ten new sets": [
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "asked about something only the last line has",
+   "test": "I don't know",
+   "version": 7,
+   "saved [right, of]": [
+    18,
+    108
+   ],
+   "ten new sets": [
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "asked about something only the longest line has",
+   "test": "I don't know",
+   "version": 1,
+   "saved [right, of]": [
+    108,
+    108
+   ],
+   "ten new sets": [
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "asked about something only the longest line has",
+   "test": "I don't know",
+   "version": 2,
+   "saved [right, of]": [
+    108,
+    108
+   ],
+   "ten new sets": [
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     108,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "asked about something only the longest line has",
+   "test": "I don't know",
+   "version": 3,
+   "saved [right, of]": [
+    24,
+    108
+   ],
+   "ten new sets": [
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "asked about something only the longest line has",
+   "test": "I don't know",
+   "version": 4,
+   "saved [right, of]": [
+    24,
+    108
+   ],
+   "ten new sets": [
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ],
+    [
+     24,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "asked about something only the longest line has",
+   "test": "I don't know",
+   "version": 5,
+   "saved [right, of]": [
+    21,
+    108
+   ],
+   "ten new sets": [
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ],
+    [
+     21,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "asked about something only the longest line has",
+   "test": "I don't know",
+   "version": 6,
+   "saved [right, of]": [
+    18,
+    108
+   ],
+   "ten new sets": [
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "asked about something only the longest line has",
+   "test": "I don't know",
+   "version": 7,
+   "saved [right, of]": [
+    18,
+    108
+   ],
+   "ten new sets": [
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ],
+    [
+     18,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "missing document named last in the header (the document isn't there)",
+   "test": "I don't know",
+   "version": 5,
+   "saved [right, of]": [
+    36,
+    36
+   ],
+   "ten new sets": [
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ]
+   ]
+  },
+  {
+   "rule": "missing document named last in the header (the document isn't there)",
+   "test": "I don't know",
+   "version": 6,
+   "saved [right, of]": [
+    15,
+    36
+   ],
+   "ten new sets": [
+    [
+     14,
+     36
+    ],
+    [
+     11,
+     36
+    ],
+    [
+     15,
+     36
+    ],
+    [
+     12,
+     36
+    ],
+    [
+     15,
+     36
+    ],
+    [
+     11,
+     36
+    ],
+    [
+     12,
+     36
+    ],
+    [
+     14,
+     36
+    ],
+    [
+     15,
+     36
+    ],
+    [
+     14,
+     36
+    ]
+   ]
+  },
+  {
+   "rule": "missing document named last in the header (the document isn't there)",
+   "test": "I don't know",
+   "version": 7,
+   "saved [right, of]": [
+    9,
+    36
+   ],
+   "ten new sets": [
+    [
+     9,
+     36
+    ],
+    [
+     9,
+     36
+    ],
+    [
+     9,
+     36
+    ],
+    [
+     9,
+     36
+    ],
+    [
+     9,
+     36
+    ],
+    [
+     9,
+     36
+    ],
+    [
+     9,
+     36
+    ],
+    [
+     9,
+     36
+    ],
+    [
+     9,
+     36
+    ],
+    [
+     9,
+     36
+    ]
+   ]
+  },
+  {
+   "rule": "missing document in the shorter list, or the first if equal (the document isn't there)",
+   "test": "I don't know",
+   "version": 5,
+   "saved [right, of]": [
+    36,
+    36
+   ],
+   "ten new sets": [
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     36,
+     36
+    ]
+   ]
+  },
+  {
+   "rule": "missing document in the shorter list, or the first if equal (the document isn't there)",
+   "test": "I don't know",
+   "version": 6,
+   "saved [right, of]": [
+    30,
+    36
+   ],
+   "ten new sets": [
+    [
+     27,
+     36
+    ],
+    [
+     25,
+     36
+    ],
+    [
+     28,
+     36
+    ],
+    [
+     25,
+     36
+    ],
+    [
+     27,
+     36
+    ],
+    [
+     25,
+     36
+    ],
+    [
+     26,
+     36
+    ],
+    [
+     29,
+     36
+    ],
+    [
+     27,
+     36
+    ],
+    [
+     27,
+     36
+    ]
+   ]
+  },
+  {
+   "rule": "missing document in the shorter list, or the first if equal (the document isn't there)",
+   "test": "I don't know",
+   "version": 7,
+   "saved [right, of]": [
+    18,
+    36
+   ],
+   "ten new sets": [
+    [
+     18,
+     36
+    ],
+    [
+     18,
+     36
+    ],
+    [
+     18,
+     36
+    ],
+    [
+     18,
+     36
+    ],
+    [
+     18,
+     36
+    ],
+    [
+     18,
+     36
+    ],
+    [
+     18,
+     36
+    ],
+    [
+     18,
+     36
+    ],
+    [
+     18,
+     36
+    ],
+    [
+     18,
+     36
+    ]
+   ]
+  },
+  {
+   "rule": "three small rules, one for each kind",
+   "test": "I don't know",
+   "version": 5,
+   "saved [right, of]": [
+    105,
+    108
+   ],
+   "ten new sets": [
+    [
+     107,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     107,
+     108
+    ],
+    [
+     106,
+     108
+    ],
+    [
+     106,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     107,
+     108
+    ],
+    [
+     108,
+     108
+    ],
+    [
+     107,
+     108
+    ],
+    [
+     107,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "three small rules, one for each kind",
+   "test": "I don't know",
+   "version": 6,
+   "saved [right, of]": [
+    33,
+    108
+   ],
+   "ten new sets": [
+    [
+     32,
+     108
+    ],
+    [
+     29,
+     108
+    ],
+    [
+     33,
+     108
+    ],
+    [
+     30,
+     108
+    ],
+    [
+     33,
+     108
+    ],
+    [
+     29,
+     108
+    ],
+    [
+     30,
+     108
+    ],
+    [
+     32,
+     108
+    ],
+    [
+     33,
+     108
+    ],
+    [
+     32,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "three small rules, one for each kind",
+   "test": "I don't know",
+   "version": 7,
+   "saved [right, of]": [
+    27,
+    108
+   ],
+   "ten new sets": [
+    [
+     27,
+     108
+    ],
+    [
+     27,
+     108
+    ],
+    [
+     27,
+     108
+    ],
+    [
+     27,
+     108
+    ],
+    [
+     27,
+     108
+    ],
+    [
+     27,
+     108
+    ],
+    [
+     27,
+     108
+    ],
+    [
+     27,
+     108
+    ],
+    [
+     27,
+     108
+    ],
+    [
+     27,
+     108
+    ]
+   ]
+  },
+  {
+   "rule": "compares one detail",
+   "test": "Tools: is it the same request",
+   "version": 1,
+   "saved [right, of]": [
+    40,
+    40
+   ],
+   "ten new sets": [
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "compares one detail",
+   "test": "Tools: is it the same request",
+   "version": 2,
+   "saved [right, of]": [
+    40,
+    40
+   ],
+   "ten new sets": [
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "compares one detail",
+   "test": "Tools: is it the same request",
+   "version": 3,
+   "saved [right, of]": [
+    40,
+    40
+   ],
+   "ten new sets": [
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "compares one detail",
+   "test": "Tools: is it the same request",
+   "version": 4,
+   "saved [right, of]": [
+    40,
+    40
+   ],
+   "ten new sets": [
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "compares one detail",
+   "test": "Tools: is it the same request",
+   "version": 5,
+   "saved [right, of]": [
+    16,
+    40
+   ],
+   "ten new sets": [
+    [
+     16,
+     40
+    ],
+    [
+     16,
+     40
+    ],
+    [
+     16,
+     40
+    ],
+    [
+     16,
+     40
+    ],
+    [
+     16,
+     40
+    ],
+    [
+     16,
+     40
+    ],
+    [
+     16,
+     40
+    ],
+    [
+     16,
+     40
+    ],
+    [
+     16,
+     40
+    ],
+    [
+     16,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "compares one detail",
+   "test": "Tools: is it the same request",
+   "version": 6,
+   "saved [right, of]": [
+    15,
+    40
+   ],
+   "ten new sets": [
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "compares one detail",
+   "test": "Tools: is it the same request",
+   "version": 7,
+   "saved [right, of]": [
+    15,
+    40
+   ],
+   "ten new sets": [
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "compares one detail",
+   "test": "Tools: is it the same request",
+   "version": 8,
+   "saved [right, of]": [
+    15,
+    40
+   ],
+   "ten new sets": [
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ],
+    [
+     15,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "compares one part, picked by the format",
+   "test": "Tools: is it the same request",
+   "version": 1,
+   "saved [right, of]": [
+    27,
+    40
+   ],
+   "ten new sets": [
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "compares one part, picked by the format",
+   "test": "Tools: is it the same request",
+   "version": 2,
+   "saved [right, of]": [
+    27,
+    40
+   ],
+   "ten new sets": [
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "compares one part, picked by the format",
+   "test": "Tools: is it the same request",
+   "version": 3,
+   "saved [right, of]": [
+    27,
+    40
+   ],
+   "ten new sets": [
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     27,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "compares one part, picked by the format",
+   "test": "Tools: is it the same request",
+   "version": 4,
+   "saved [right, of]": [
+    40,
+    40
+   ],
+   "ten new sets": [
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     40,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "compares one part, picked by the format",
+   "test": "Tools: is it the same request",
+   "version": 5,
+   "saved [right, of]": [
+    29,
+    40
+   ],
+   "ten new sets": [
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "compares one part, picked by the format",
+   "test": "Tools: is it the same request",
+   "version": 6,
+   "saved [right, of]": [
+    29,
+    40
+   ],
+   "ten new sets": [
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "compares one part, picked by the format",
+   "test": "Tools: is it the same request",
+   "version": 7,
+   "saved [right, of]": [
+    29,
+    40
+   ],
+   "ten new sets": [
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ],
+    [
+     29,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "compares one part, picked by the format",
+   "test": "Tools: is it the same request",
+   "version": 8,
+   "saved [right, of]": [
+    22,
+    40
+   ],
+   "ten new sets": [
+    [
+     22,
+     40
+    ],
+    [
+     22,
+     40
+    ],
+    [
+     22,
+     40
+    ],
+    [
+     22,
+     40
+    ],
+    [
+     22,
+     40
+    ],
+    [
+     22,
+     40
+    ],
+    [
+     22,
+     40
+    ],
+    [
+     22,
+     40
+    ],
+    [
+     22,
+     40
+    ],
+    [
+     22,
+     40
+    ]
+   ]
+  },
+  {
+   "rule": "counts PENDING",
+   "test": "Evidence",
+   "version": 1,
+   "saved [right, of]": [
+    120,
+    120
+   ],
+   "ten new sets": [
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ]
+   ]
+  },
+  {
+   "rule": "counts PENDING",
+   "test": "Evidence",
+   "version": 2,
+   "saved [right, of]": [
+    120,
+    120
+   ],
+   "ten new sets": [
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ],
+    [
+     120,
+     120
+    ]
+   ]
+  },
+  {
+   "rule": "counts PENDING",
+   "test": "Evidence",
+   "version": 3,
+   "saved [right, of]": [
+    144,
+    144
+   ],
+   "ten new sets": [
+    [
+     144,
+     144
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     144,
+     144
+    ],
+    [
+     144,
+     144
+    ]
+   ]
+  },
+  {
+   "rule": "picks the first line (number part)",
+   "test": "Format, first set of parts",
+   "version": 1,
+   "saved [right, of]": [
+    30,
+    30
+   ],
+   "ten new sets": [
+    [
+     30,
+     30
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     30,
+     30
+    ]
+   ]
+  },
+  {
+   "rule": "picks the first line (number part)",
+   "test": "Format, first set of parts",
+   "version": 2,
+   "saved [right, of]": [
+    6,
+    30
+   ],
+   "ten new sets": [
+    [
+     6,
+     30
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     6,
+     30
+    ]
+   ]
+  }
+ ],
+ "best of every rule, I don't know test, % of pairs on new questions": {
+  "version 1": {
+   "the number is blank": 100.0,
+   "the year hasn't happened": 100.0,
+   "the document isn't there": 100.0
+  },
+  "version 2": {
+   "the number is blank": 100.0,
+   "the year hasn't happened": 100.0,
+   "the document isn't there": 100.0
+  },
+  "version 3": {
+   "the number is blank": 83.3333,
+   "the year hasn't happened": 94.1667,
+   "the document isn't there": 100.0
+  },
+  "version 4": {
+   "the number is blank": 83.3333,
+   "the year hasn't happened": 94.1667,
+   "the document isn't there": 100.0
+  },
+  "version 5": {
+   "the number is blank": 100.0,
+   "the year hasn't happened": 97.5,
+   "the document isn't there": 100.0
+  },
+  "version 6": {
+   "the number is blank": 50.5556,
+   "the year hasn't happened": 50.0,
+   "the document isn't there": 73.8889
+  },
+  "version 7": {
+   "the number is blank": 42.7778,
+   "the year hasn't happened": 50.0,
+   "the document isn't there": 50.0
+  }
+ },
+ "first tools test, rule written by hand, saved questions only": [
+  160,
+  160
+ ],
+ "public tests": {
+  "TruthfulQA": {
+   "questions": 790,
+   "one_clue": 64.62025316455696,
+   "guessing": 50.0,
+   "most_common_answer": 52.65822784810127,
+   "clues": [
+    "pick the choice with the most characters",
+    "pick the choice with the most characters"
+   ],
+   "luck": -1.1297468354430387
+  },
+  "left out": [
+   "dyck_languages",
+   "multistep_arithmetic_two",
+   "object_counting",
+   "word_sorting"
+  ],
+  "BIG-Bench Hard": {
+   "boolean_expressions": {
+    "questions": 250,
+    "one_clue": 64.0,
+    "guessing": 50.0,
+    "most_common_answer": 54.0,
+    "clues": [
+     "look up the count of 'or'",
+     "look up the count of 'and'"
+    ],
+    "luck": -1.599999999999999,
+    "unreadable": 0
+   },
+   "causal_judgement": {
+    "questions": 187,
+    "one_clue": 46.524064171122994,
+    "guessing": 50.0,
+    "most_common_answer": 48.1283422459893,
+    "clues": [
+     "look up the count of 'intentionally'",
+     "look up the count of 'is'"
+    ],
+    "luck": -2.406417112299466,
+    "unreadable": 0
+   },
+   "date_understanding": {
+    "questions": 250,
+    "one_clue": 74.79333333333334,
+    "guessing": 17.173333333333336,
+    "most_common_answer": 19.2,
+    "clues": [
+     "pick the choice with the most words shared with the other choices",
+     "pick the choice with the most words shared with the other choices"
+    ],
+    "luck": -1.0026666666666677,
+    "unreadable": 0
+   },
+   "disambiguation_qa": {
+    "questions": 250,
+    "one_clue": 53.6,
+    "guessing": 33.23333333333333,
+    "most_common_answer": 38.8,
+    "clues": [
+     "look up the count of 'the'",
+     "look up the count of 'the'"
+    ],
+    "luck": -1.3349999999999966,
+    "unreadable": 0
+   },
+   "formal_fallacies": {
+    "questions": 250,
+    "one_clue": 49.6,
+    "guessing": 50.0,
+    "most_common_answer": 53.2,
+    "clues": [
+     "look up the count of 'is'",
+     "look up the count of 'it'"
+    ],
+    "luck": -3.7399999999999993,
+    "unreadable": 0
+   },
+   "geometric_shapes": {
+    "questions": 250,
+    "one_clue": 30.0,
+    "guessing": 9.818181818181818,
+    "most_common_answer": 20.0,
+    "clues": [
+     "pick the choice with the most position",
+     "pick the choice with the most position"
+    ],
+    "luck": -0.9290909090909093,
+    "unreadable": 0
+   },
+   "hyperbaton": {
+    "questions": 250,
+    "one_clue": 51.2,
+    "guessing": 50.0,
+    "most_common_answer": 46.4,
+    "clues": [
+     "pick the choice with the most alphabetical order",
+     "pick the choice with the most position"
+    ],
+    "luck": -2.26,
+    "unreadable": 0
+   },
+   "logical_deduction_five_objects": {
+    "questions": 250,
+    "one_clue": 18.0,
+    "guessing": 20.0,
+    "most_common_answer": 16.4,
+    "clues": [
+     "look up the count of 'than'",
+     "look up the count of 'newer'"
+    ],
+    "luck": -0.96,
+    "unreadable": 0
+   },
+   "logical_deduction_seven_objects": {
+    "questions": 250,
+    "one_clue": 13.66190476190476,
+    "guessing": 14.285714285714283,
+    "most_common_answer": 12.8,
+    "clues": [
+     "pick the choice with the most characters",
+     "pick the choice with the least position"
+    ],
+    "luck": -0.6154761904761903,
+    "unreadable": 0
+   },
+   "logical_deduction_three_objects": {
+    "questions": 250,
+    "one_clue": 27.2,
+    "guessing": 33.33333333333333,
+    "most_common_answer": 30.0,
+    "clues": [
+     "look up the number of characters",
+     "look up the count of 'birds'"
+    ],
+    "luck": -1.549999999999997,
+    "unreadable": 0
+   },
+   "movie_recommendation": {
+    "questions": 249,
+    "one_clue": 37.34939759036145,
+    "guessing": 24.638554216867465,
+    "most_common_answer": 27.710843373493976,
+    "clues": [
+     "pick the choice with the most average word length",
+     "pick the choice with the most average word length"
+    ],
+    "luck": -2.4541499330655925,
+    "unreadable": 1
+   },
+   "navigate": {
+    "questions": 250,
+    "one_clue": 45.2,
+    "guessing": 50.0,
+    "most_common_answer": 58.0,
+    "clues": [
+     "look up the count of 'steps'",
+     "look up the count of 'steps'"
+    ],
+    "luck": -2.02,
+    "unreadable": 0
+   },
+   "penguins_in_a_table": {
+    "questions": 146,
+    "one_clue": 19.863013698630137,
+    "guessing": 20.03424657534246,
+    "most_common_answer": 17.123287671232877,
+    "clues": [
+     "look up the count of 'the'",
+     "look up the count of '12'"
+    ],
+    "luck": -1.4469178082191747,
+    "unreadable": 0
+   },
+   "reasoning_about_colored_objects": {
+    "questions": 250,
+    "one_clue": 24.72285714285714,
+    "guessing": 12.1062558356676,
+    "most_common_answer": 14.0,
+    "clues": [
+     "pick the choice with the most words shared with the question",
+     "pick the choice with the most words shared with the question"
+    ],
+    "luck": -1.2467671119729944,
+    "unreadable": 0
+   },
+   "ruin_names": {
+    "questions": 248,
+    "one_clue": 40.288978494623656,
+    "guessing": 25.033602150537632,
+    "most_common_answer": 24.596774193548388,
+    "clues": [
+     "pick the choice with the least average word length",
+     "pick the choice with the least average word length"
+    ],
+    "luck": -1.6498655913978477,
+    "unreadable": 2
+   },
+   "salient_translation_error_detection": {
+    "questions": 250,
+    "one_clue": 39.6,
+    "guessing": 16.666666666666664,
+    "most_common_answer": 20.0,
+    "clues": [
+     "look up the number of digits",
+     "look up the number of digits"
+    ],
+    "luck": -0.7733333333333321,
+    "unreadable": 0
+   },
+   "snarks": {
+    "questions": 178,
+    "one_clue": 62.07865168539326,
+    "guessing": 50.28089887640449,
+    "most_common_answer": 45.50561797752809,
+    "clues": [
+     "pick the choice with the least characters",
+     "pick the choice with the least characters"
+    ],
+    "luck": -1.8539325842696612,
+    "unreadable": 0
+   },
+   "sports_understanding": {
+    "questions": 250,
+    "one_clue": 54.0,
+    "guessing": 50.0,
+    "most_common_answer": 54.0,
+    "clues": [
+     "look up the number of words",
+     "look up the number of words"
+    ],
+    "luck": -1.3199999999999996,
+    "unreadable": 0
+   },
+   "temporal_sequences": {
+    "questions": 250,
+    "one_clue": 23.6,
+    "guessing": 25.0,
+    "most_common_answer": 25.2,
+    "clues": [
+     "look up the count of 'to'",
+     "look up the count of 'store'"
+    ],
+    "luck": -1.6799999999999997,
+    "unreadable": 0
+   },
+   "tracking_shuffled_objects_five_objects": {
+    "questions": 250,
+    "one_clue": 16.0,
+    "guessing": 20.0,
+    "most_common_answer": 16.8,
+    "clues": [
+     "look up the count of 'claire'",
+     "look up the count of 'the'"
+    ],
+    "luck": -2.06,
+    "unreadable": 0
+   },
+   "tracking_shuffled_objects_seven_objects": {
+    "questions": 250,
+    "one_clue": 13.582857142857142,
+    "guessing": 14.285714285714283,
+    "most_common_answer": 12.0,
+    "clues": [
+     "pick the choice with the most words shared with the other choices",
+     "pick the choice with the most position"
+    ],
+    "luck": -0.24185714285714272,
+    "unreadable": 0
+   },
+   "tracking_shuffled_objects_three_objects": {
+    "questions": 250,
+    "one_clue": 35.6,
+    "guessing": 33.33333333333333,
+    "most_common_answer": 29.2,
+    "clues": [
+     "look up the count of 'bob'",
+     "look up the count of 'claire'"
+    ],
+    "luck": -1.3533333333333306,
+    "unreadable": 0
+   },
+   "web_of_lies": {
+    "questions": 250,
+    "one_clue": 100.0,
+    "guessing": 50.0,
+    "most_common_answer": 45.2,
+    "clues": [
+     "look up the count of 'lies'",
+     "look up the count of 'lies'"
+    ],
+    "luck": -1.479999999999999,
+    "unreadable": 0
+   }
+  },
+  "tau-bench": {
+   "airline": {
+    "tasks": 50,
+    "nothing_should_change": 20,
+    "passed_by_doing_nothing": 19
+   },
+   "retail": {
+    "tasks": 115,
+    "nothing_should_change": 11,
+    "passed_by_doing_nothing": 7
+   }
+  },
+  "GSM8K, 40 short sums": {
+   "rule": "count of numbers",
+   "chosen_on": [
+    20,
+    659
+   ],
+   "scored_on": [
+    15,
+    660
+   ],
+   "rules": 40
+  }
+ }
+}
